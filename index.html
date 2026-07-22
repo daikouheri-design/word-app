@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>英単語学習アプリ</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header class="header">
+        <p class="mode-label">現在のモード：</p>
+        <h1 id="modeText">ランダム出題</h1>
+        <p id="wrongCountText" class="wrong-count">間違えた単語：0語</p>
+      </header>
+
+      <section class="card">
+        <p class="section-label">英単語</p>
+        <h2 id="wordText">読み込み中...</h2>
+        <p id="wordMeta" class="meta">単語ID：-</p>
+
+        <p id="errorText" class="error hidden"></p>
+        <p id="answerText" class="answer hidden">日本語の意味がここに表示されます。</p>
+
+        <button id="showAnswerBtn" class="primary">答えを見る</button>
+      </section>
+
+      <div class="buttons">
+        <button id="correctBtn" class="action correct">正解</button>
+        <button id="wrongBtn" class="action wrong">不正解</button>
+        <button id="dontKnowBtn" class="action unknown">わからない</button>
+      </div>
+
+      <section class="review-section">
+        <h3>復習</h3>
+        <div class="review-grid">
+          <button class="review-btn secondary" data-mode="random">ランダム出題</button>
+          <button class="review-btn secondary" data-mode="day">1日後の復習</button>
+          <button class="review-btn secondary" data-mode="week">1週間後の復習</button>
+          <button class="review-btn secondary" data-mode="month">1か月後の復習</button>
+          <button class="review-btn secondary" data-mode="all">今まで間違えた単語</button>
+        </div>
+
+        <div class="review-actions">
+          <button id="removeWrongBtn" class="secondary hidden">間違えた単語から削除</button>
+          <button id="undoBtn" class="secondary">1つ前に戻す</button>
+          <button id="resetBtn" class="secondary">間違えた単語をリセット</button>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>

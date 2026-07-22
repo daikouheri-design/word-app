@@ -1,0 +1,11502 @@
+[
+  {
+    "id": 1,
+    "word": "although",
+    "meaning": "〜だけれども"
+  },
+  {
+    "id": 2,
+    "word": "though",
+    "meaning": "〜だけれども"
+  },
+  {
+    "id": 3,
+    "word": "despite",
+    "meaning": "〜にもかかわらず"
+  },
+  {
+    "id": 4,
+    "word": "however",
+    "meaning": "しかしながら"
+  },
+  {
+    "id": 5,
+    "word": "therefore",
+    "meaning": "したがって"
+  },
+  {
+    "id": 6,
+    "word": "otherwise",
+    "meaning": "さもなければ"
+  },
+  {
+    "id": 7,
+    "word": "moreover",
+    "meaning": "さらに"
+  },
+  {
+    "id": 8,
+    "word": "nevertheless",
+    "meaning": "それにもかかわらず"
+  },
+  {
+    "id": 9,
+    "word": "whereas",
+    "meaning": "一方で・〜であるのに"
+  },
+  {
+    "id": 10,
+    "word": "unless",
+    "meaning": "〜でない限り"
+  },
+  {
+    "id": 11,
+    "word": "whether",
+    "meaning": "〜かどうか"
+  },
+  {
+    "id": 12,
+    "word": "rather",
+    "meaning": "むしろ"
+  },
+  {
+    "id": 13,
+    "word": "instead",
+    "meaning": "その代わりに"
+  },
+  {
+    "id": 14,
+    "word": "besides",
+    "meaning": "そのうえ"
+  },
+  {
+    "id": 15,
+    "word": "within",
+    "meaning": "〜以内に"
+  },
+  {
+    "id": 16,
+    "word": "throughout",
+    "meaning": "〜の至る所で"
+  },
+  {
+    "id": 17,
+    "word": "toward",
+    "meaning": "〜の方へ"
+  },
+  {
+    "id": 18,
+    "word": "among",
+    "meaning": "〜の間で"
+  },
+  {
+    "id": 19,
+    "word": "beyond",
+    "meaning": "〜を越えて"
+  },
+  {
+    "id": 20,
+    "word": "against",
+    "meaning": "〜に反対して"
+  },
+  {
+    "id": 21,
+    "word": "without",
+    "meaning": "〜なしで"
+  },
+  {
+    "id": 22,
+    "word": "along",
+    "meaning": "〜に沿って"
+  },
+  {
+    "id": 23,
+    "word": "almost",
+    "meaning": "ほとんど"
+  },
+  {
+    "id": 24,
+    "word": "already",
+    "meaning": "すでに"
+  },
+  {
+    "id": 25,
+    "word": "perhaps",
+    "meaning": "おそらく"
+  },
+  {
+    "id": 26,
+    "word": "probably",
+    "meaning": "おそらく"
+  },
+  {
+    "id": 27,
+    "word": "quite",
+    "meaning": "かなり"
+  },
+  {
+    "id": 28,
+    "word": "especially",
+    "meaning": "特に"
+  },
+  {
+    "id": 29,
+    "word": "particularly",
+    "meaning": "特に"
+  },
+  {
+    "id": 30,
+    "word": "generally",
+    "meaning": "一般に"
+  },
+  {
+    "id": 31,
+    "word": "actually",
+    "meaning": "実際に"
+  },
+  {
+    "id": 32,
+    "word": "simply",
+    "meaning": "単に"
+  },
+  {
+    "id": 33,
+    "word": "hardly",
+    "meaning": "ほとんど〜ない"
+  },
+  {
+    "id": 34,
+    "word": "merely",
+    "meaning": "単に"
+  },
+  {
+    "id": 35,
+    "word": "eventually",
+    "meaning": "最終的に"
+  },
+  {
+    "id": 36,
+    "word": "gradually",
+    "meaning": "徐々に"
+  },
+  {
+    "id": 37,
+    "word": "recently",
+    "meaning": "最近"
+  },
+  {
+    "id": 38,
+    "word": "currently",
+    "meaning": "現在"
+  },
+  {
+    "id": 39,
+    "word": "frequently",
+    "meaning": "頻繁に"
+  },
+  {
+    "id": 40,
+    "word": "rarely",
+    "meaning": "めったに〜ない"
+  },
+  {
+    "id": 41,
+    "word": "highly",
+    "meaning": "非常に"
+  },
+  {
+    "id": 42,
+    "word": "mostly",
+    "meaning": "たいてい"
+  },
+  {
+    "id": 43,
+    "word": "somewhat",
+    "meaning": "いくぶん"
+  },
+  {
+    "id": 44,
+    "word": "either",
+    "meaning": "どちらか一方"
+  },
+  {
+    "id": 45,
+    "word": "neither",
+    "meaning": "どちらも〜ない"
+  },
+  {
+    "id": 46,
+    "word": "both",
+    "meaning": "両方"
+  },
+  {
+    "id": 47,
+    "word": "each",
+    "meaning": "それぞれ"
+  },
+  {
+    "id": 48,
+    "word": "every",
+    "meaning": "すべての"
+  },
+  {
+    "id": 49,
+    "word": "another",
+    "meaning": "もう一つの"
+  },
+  {
+    "id": 50,
+    "word": "certainly",
+    "meaning": "確かに"
+  },
+  {
+    "id": 51,
+    "word": "indeed",
+    "meaning": "実に"
+  },
+  {
+    "id": 52,
+    "word": "thus",
+    "meaning": "したがって"
+  },
+  {
+    "id": 53,
+    "word": "hence",
+    "meaning": "それゆえに"
+  },
+  {
+    "id": 54,
+    "word": "because",
+    "meaning": "なぜなら"
+  },
+  {
+    "id": 55,
+    "word": "while",
+    "meaning": "〜する間に・一方で"
+  },
+  {
+    "id": 56,
+    "word": "before",
+    "meaning": "〜の前に"
+  },
+  {
+    "id": 57,
+    "word": "after",
+    "meaning": "〜の後に"
+  },
+  {
+    "id": 58,
+    "word": "until",
+    "meaning": "〜まで"
+  },
+  {
+    "id": 59,
+    "word": "since",
+    "meaning": "〜以来・〜なので"
+  },
+  {
+    "id": 60,
+    "word": "during",
+    "meaning": "〜の間に"
+  },
+  {
+    "id": 61,
+    "word": "between",
+    "meaning": "〜の間に"
+  },
+  {
+    "id": 62,
+    "word": "across",
+    "meaning": "〜を横切って"
+  },
+  {
+    "id": 63,
+    "word": "behind",
+    "meaning": "〜の後ろに"
+  },
+  {
+    "id": 64,
+    "word": "beneath",
+    "meaning": "〜の下に"
+  },
+  {
+    "id": 65,
+    "word": "beside",
+    "meaning": "〜のそばに"
+  },
+  {
+    "id": 66,
+    "word": "inside",
+    "meaning": "〜の内側に"
+  },
+  {
+    "id": 67,
+    "word": "outside",
+    "meaning": "〜の外側に"
+  },
+  {
+    "id": 68,
+    "word": "like",
+    "meaning": "ありそうな"
+  },
+  {
+    "id": 69,
+    "word": "good",
+    "meaning": "商品"
+  },
+  {
+    "id": 70,
+    "word": "know",
+    "meaning": "知っている"
+  },
+  {
+    "id": 71,
+    "word": "think",
+    "meaning": "考える"
+  },
+  {
+    "id": 72,
+    "word": "want",
+    "meaning": "欲する"
+  },
+  {
+    "id": 73,
+    "word": "way",
+    "meaning": "方法・道"
+  },
+  {
+    "id": 74,
+    "word": "need",
+    "meaning": "必要"
+  },
+  {
+    "id": 75,
+    "word": "work",
+    "meaning": "働く・機能する"
+  },
+  {
+    "id": 76,
+    "word": "take",
+    "meaning": "取る・連れて行く"
+  },
+  {
+    "id": 77,
+    "word": "life",
+    "meaning": "生活・生命"
+  },
+  {
+    "id": 78,
+    "word": "world",
+    "meaning": "世界"
+  },
+  {
+    "id": 79,
+    "word": "great",
+    "meaning": "偉大な・大きい"
+  },
+  {
+    "id": 80,
+    "word": "use",
+    "meaning": "役に立つ"
+  },
+  {
+    "id": 81,
+    "word": "used",
+    "meaning": "役に立つされた・役に立つした"
+  },
+  {
+    "id": 82,
+    "word": "come",
+    "meaning": "来る"
+  },
+  {
+    "id": 83,
+    "word": "part",
+    "meaning": "部分"
+  },
+  {
+    "id": 84,
+    "word": "state",
+    "meaning": "述べる"
+  },
+  {
+    "id": 85,
+    "word": "help",
+    "meaning": "助ける"
+  },
+  {
+    "id": 86,
+    "word": "own",
+    "meaning": "所有する"
+  },
+  {
+    "id": 87,
+    "word": "give",
+    "meaning": "与える"
+  },
+  {
+    "id": 88,
+    "word": "found",
+    "meaning": "設立する"
+  },
+  {
+    "id": 89,
+    "word": "show",
+    "meaning": "示す"
+  },
+  {
+    "id": 90,
+    "word": "feel",
+    "meaning": "感じる"
+  },
+  {
+    "id": 91,
+    "word": "family",
+    "meaning": "家族"
+  },
+  {
+    "id": 92,
+    "word": "keep",
+    "meaning": "保つ"
+  },
+  {
+    "id": 93,
+    "word": "free",
+    "meaning": "自由な・無料の"
+  },
+  {
+    "id": 94,
+    "word": "play",
+    "meaning": "遊ぶ・演じる"
+  },
+  {
+    "id": 95,
+    "word": "company",
+    "meaning": "会社・仲間"
+  },
+  {
+    "id": 96,
+    "word": "different",
+    "meaning": "違いの・違い的な"
+  },
+  {
+    "id": 97,
+    "word": "thought",
+    "meaning": "思いやりのある"
+  },
+  {
+    "id": 98,
+    "word": "government",
+    "meaning": "政府"
+  },
+  {
+    "id": 99,
+    "word": "public",
+    "meaning": "出版物・発表の・出版物・発表的な"
+  },
+  {
+    "id": 100,
+    "word": "business",
+    "meaning": "仕事・商売"
+  },
+  {
+    "id": 101,
+    "word": "care",
+    "meaning": "気にかける"
+  },
+  {
+    "id": 102,
+    "word": "system",
+    "meaning": "制度・体系"
+  },
+  {
+    "id": 103,
+    "word": "case",
+    "meaning": "場合・事例"
+  },
+  {
+    "id": 104,
+    "word": "person",
+    "meaning": "個性"
+  },
+  {
+    "id": 105,
+    "word": "change",
+    "meaning": "変える・変わる"
+  },
+  {
+    "id": 106,
+    "word": "live",
+    "meaning": "生きる・住む"
+  },
+  {
+    "id": 107,
+    "word": "mean",
+    "meaning": "意味する"
+  },
+  {
+    "id": 108,
+    "word": "support",
+    "meaning": "支える・支持する"
+  },
+  {
+    "id": 109,
+    "word": "tell",
+    "meaning": "伝える"
+  },
+  {
+    "id": 110,
+    "word": "power",
+    "meaning": "力・権力"
+  },
+  {
+    "id": 111,
+    "word": "based",
+    "meaning": "基礎を置くされた・基礎を置くした"
+  },
+  {
+    "id": 112,
+    "word": "national",
+    "meaning": "国家の・国家的な"
+  },
+  {
+    "id": 113,
+    "word": "try",
+    "meaning": "試す"
+  },
+  {
+    "id": 114,
+    "word": "order",
+    "meaning": "順序・命令"
+  },
+  {
+    "id": 115,
+    "word": "country",
+    "meaning": "国・田舎"
+  },
+  {
+    "id": 116,
+    "word": "general",
+    "meaning": "世代の・世代的な"
+  },
+  {
+    "id": 117,
+    "word": "using",
+    "meaning": "役に立つこと・役に立つしている"
+  },
+  {
+    "id": 118,
+    "word": "following",
+    "meaning": "従う・続くこと・従う・続くしている"
+  },
+  {
+    "id": 119,
+    "word": "law",
+    "meaning": "法律"
+  },
+  {
+    "id": 120,
+    "word": "war",
+    "meaning": "戦争"
+  },
+  {
+    "id": 121,
+    "word": "whole",
+    "meaning": "全体の"
+  },
+  {
+    "id": 122,
+    "word": "hope",
+    "meaning": "望む"
+  },
+  {
+    "id": 123,
+    "word": "important",
+    "meaning": "重要性の・重要性的な"
+  },
+  {
+    "id": 124,
+    "word": "means",
+    "meaning": "意味する"
+  },
+  {
+    "id": 125,
+    "word": "able",
+    "meaning": "できる"
+  },
+  {
+    "id": 126,
+    "word": "information",
+    "meaning": "情報"
+  },
+  {
+    "id": 127,
+    "word": "local",
+    "meaning": "地元の"
+  },
+  {
+    "id": 128,
+    "word": "young",
+    "meaning": "若い"
+  },
+  {
+    "id": 129,
+    "word": "social",
+    "meaning": "社会の"
+  },
+  {
+    "id": 130,
+    "word": "fact",
+    "meaning": "事実"
+  },
+  {
+    "id": 131,
+    "word": "level",
+    "meaning": "水準・段階"
+  },
+  {
+    "id": 132,
+    "word": "mind",
+    "meaning": "心"
+  },
+  {
+    "id": 133,
+    "word": "become",
+    "meaning": "〜になる"
+  },
+  {
+    "id": 134,
+    "word": "control",
+    "meaning": "支配する・管理する"
+  },
+  {
+    "id": 135,
+    "word": "problem",
+    "meaning": "問題"
+  },
+  {
+    "id": 136,
+    "word": "history",
+    "meaning": "歴史"
+  },
+  {
+    "id": 137,
+    "word": "large",
+    "meaning": "大きい"
+  },
+  {
+    "id": 138,
+    "word": "research",
+    "meaning": "研究者"
+  },
+  {
+    "id": 139,
+    "word": "university",
+    "meaning": "宇宙こと・宇宙に関するもの"
+  },
+  {
+    "id": 140,
+    "word": "win",
+    "meaning": "勝つ"
+  },
+  {
+    "id": 141,
+    "word": "matter",
+    "meaning": "問題・物質"
+  },
+  {
+    "id": 142,
+    "word": "remember",
+    "meaning": "覚えている"
+  },
+  {
+    "id": 143,
+    "word": "understand",
+    "meaning": "理解する"
+  },
+  {
+    "id": 144,
+    "word": "idea",
+    "meaning": "考え"
+  },
+  {
+    "id": 145,
+    "word": "international",
+    "meaning": "国際的な"
+  },
+  {
+    "id": 146,
+    "word": "possible",
+    "meaning": "可能な"
+  },
+  {
+    "id": 147,
+    "word": "cause",
+    "meaning": "引き起こす"
+  },
+  {
+    "id": 148,
+    "word": "due",
+    "meaning": "当然の・期限の"
+  },
+  {
+    "id": 149,
+    "word": "happy",
+    "meaning": "幸せな"
+  },
+  {
+    "id": 150,
+    "word": "human",
+    "meaning": "人間の"
+  },
+  {
+    "id": 151,
+    "word": "move",
+    "meaning": "動く・感動させる"
+  },
+  {
+    "id": 152,
+    "word": "question",
+    "meaning": "質問・問題"
+  },
+  {
+    "id": 153,
+    "word": "wait",
+    "meaning": "待つ"
+  },
+  {
+    "id": 154,
+    "word": "community",
+    "meaning": "伝達こと・伝達に関するもの"
+  },
+  {
+    "id": 155,
+    "word": "data",
+    "meaning": "データ"
+  },
+  {
+    "id": 156,
+    "word": "special",
+    "meaning": "特別な"
+  },
+  {
+    "id": 157,
+    "word": "watch",
+    "meaning": "見る"
+  },
+  {
+    "id": 158,
+    "word": "future",
+    "meaning": "未来"
+  },
+  {
+    "id": 159,
+    "word": "stay",
+    "meaning": "とどまる"
+  },
+  {
+    "id": 160,
+    "word": "reason",
+    "meaning": "理由"
+  },
+  {
+    "id": 161,
+    "word": "development",
+    "meaning": "発展"
+  },
+  {
+    "id": 162,
+    "word": "form",
+    "meaning": "形成する"
+  },
+  {
+    "id": 163,
+    "word": "act",
+    "meaning": "行動する・作用する"
+  },
+  {
+    "id": 164,
+    "word": "child",
+    "meaning": "子ども"
+  },
+  {
+    "id": 165,
+    "word": "major",
+    "meaning": "大多数こと・大多数に関するもの"
+  },
+  {
+    "id": 166,
+    "word": "media",
+    "meaning": "メディア"
+  },
+  {
+    "id": 167,
+    "word": "market",
+    "meaning": "市場"
+  },
+  {
+    "id": 168,
+    "word": "plan",
+    "meaning": "計画する"
+  },
+  {
+    "id": 169,
+    "word": "political",
+    "meaning": "政治の"
+  },
+  {
+    "id": 170,
+    "word": "available",
+    "meaning": "利用できる"
+  },
+  {
+    "id": 171,
+    "word": "education",
+    "meaning": "教育"
+  },
+  {
+    "id": 172,
+    "word": "former",
+    "meaning": "前の"
+  },
+  {
+    "id": 173,
+    "word": "current",
+    "meaning": "現在の"
+  },
+  {
+    "id": 174,
+    "word": "example",
+    "meaning": "例"
+  },
+  {
+    "id": 175,
+    "word": "experience",
+    "meaning": "実験こと・実験に関するもの"
+  },
+  {
+    "id": 176,
+    "word": "chance",
+    "meaning": "機会・可能性"
+  },
+  {
+    "id": 177,
+    "word": "process",
+    "meaning": "処理する"
+  },
+  {
+    "id": 178,
+    "word": "study",
+    "meaning": "勉強する・研究する"
+  },
+  {
+    "id": 179,
+    "word": "clear",
+    "meaning": "明らかな"
+  },
+  {
+    "id": 180,
+    "word": "field",
+    "meaning": "分野・野原"
+  },
+  {
+    "id": 181,
+    "word": "thinking",
+    "meaning": "考えること・考えるしている"
+  },
+  {
+    "id": 182,
+    "word": "department",
+    "meaning": "部門・学科"
+  },
+  {
+    "id": 183,
+    "word": "energy",
+    "meaning": "エネルギー"
+  },
+  {
+    "id": 184,
+    "word": "force",
+    "meaning": "強制する"
+  },
+  {
+    "id": 185,
+    "word": "issue",
+    "meaning": "問題・発行"
+  },
+  {
+    "id": 186,
+    "word": "term",
+    "meaning": "用語・期間"
+  },
+  {
+    "id": 187,
+    "word": "beautiful",
+    "meaning": "美しい"
+  },
+  {
+    "id": 188,
+    "word": "miss",
+    "meaning": "逃す・寂しく思う"
+  },
+  {
+    "id": 189,
+    "word": "project",
+    "meaning": "計画・事業"
+  },
+  {
+    "id": 190,
+    "word": "strong",
+    "meaning": "強い"
+  },
+  {
+    "id": 191,
+    "word": "account",
+    "meaning": "説明・口座"
+  },
+  {
+    "id": 192,
+    "word": "include",
+    "meaning": "含む"
+  },
+  {
+    "id": 193,
+    "word": "period",
+    "meaning": "期間・時代"
+  },
+  {
+    "id": 194,
+    "word": "position",
+    "meaning": "位置・立場"
+  },
+  {
+    "id": 195,
+    "word": "record",
+    "meaning": "記録する"
+  },
+  {
+    "id": 196,
+    "word": "similar",
+    "meaning": "似ている"
+  },
+  {
+    "id": 197,
+    "word": "above",
+    "meaning": "上に"
+  },
+  {
+    "id": 198,
+    "word": "common",
+    "meaning": "共通の・普通の"
+  },
+  {
+    "id": 199,
+    "word": "lead",
+    "meaning": "導く"
+  },
+  {
+    "id": 200,
+    "word": "likely",
+    "meaning": "ありそうな"
+  },
+  {
+    "id": 201,
+    "word": "personal",
+    "meaning": "個性の・個性的な"
+  },
+  {
+    "id": 202,
+    "word": "security",
+    "meaning": "安全・警備"
+  },
+  {
+    "id": 203,
+    "word": "share",
+    "meaning": "共有する"
+  },
+  {
+    "id": 204,
+    "word": "happen",
+    "meaning": "起こる"
+  },
+  {
+    "id": 205,
+    "word": "hold",
+    "meaning": "持つ・開催する"
+  },
+  {
+    "id": 206,
+    "word": "industry",
+    "meaning": "産業"
+  },
+  {
+    "id": 207,
+    "word": "private",
+    "meaning": "私的な"
+  },
+  {
+    "id": 208,
+    "word": "view",
+    "meaning": "見る・見解"
+  },
+  {
+    "id": 209,
+    "word": "present",
+    "meaning": "提示する"
+  },
+  {
+    "id": 210,
+    "word": "result",
+    "meaning": "結果"
+  },
+  {
+    "id": 211,
+    "word": "training",
+    "meaning": "訓練すること・訓練するしている"
+  },
+  {
+    "id": 212,
+    "word": "design",
+    "meaning": "設計する"
+  },
+  {
+    "id": 213,
+    "word": "guess",
+    "meaning": "推測する"
+  },
+  {
+    "id": 214,
+    "word": "learn",
+    "meaning": "学ぶ"
+  },
+  {
+    "id": 215,
+    "word": "policy",
+    "meaning": "政策"
+  },
+  {
+    "id": 216,
+    "word": "society",
+    "meaning": "社会"
+  },
+  {
+    "id": 217,
+    "word": "average",
+    "meaning": "平均の"
+  },
+  {
+    "id": 218,
+    "word": "certain",
+    "meaning": "確かな"
+  },
+  {
+    "id": 219,
+    "word": "medical",
+    "meaning": "医学の"
+  },
+  {
+    "id": 220,
+    "word": "original",
+    "meaning": "起源の・起源的な"
+  },
+  {
+    "id": 221,
+    "word": "performance",
+    "meaning": "演技・実行"
+  },
+  {
+    "id": 222,
+    "word": "role",
+    "meaning": "役割"
+  },
+  {
+    "id": 223,
+    "word": "provide",
+    "meaning": "提供する"
+  },
+  {
+    "id": 224,
+    "word": "relationship",
+    "meaning": "関係"
+  },
+  {
+    "id": 225,
+    "word": "sound",
+    "meaning": "聞こえる・音"
+  },
+  {
+    "id": 226,
+    "word": "source",
+    "meaning": "源・情報源"
+  },
+  {
+    "id": 227,
+    "word": "value",
+    "meaning": "価値"
+  },
+  {
+    "id": 228,
+    "word": "evidence",
+    "meaning": "証拠"
+  },
+  {
+    "id": 229,
+    "word": "follow",
+    "meaning": "従う・続く"
+  },
+  {
+    "id": 230,
+    "word": "official",
+    "meaning": "公式の"
+  },
+  {
+    "id": 231,
+    "word": "production",
+    "meaning": "製品こと・製品に関するもの"
+  },
+  {
+    "id": 232,
+    "word": "save",
+    "meaning": "救う・保存する"
+  },
+  {
+    "id": 233,
+    "word": "stand",
+    "meaning": "立つ・耐える"
+  },
+  {
+    "id": 234,
+    "word": "amount",
+    "meaning": "量"
+  },
+  {
+    "id": 235,
+    "word": "drive",
+    "meaning": "運転する・推進する"
+  },
+  {
+    "id": 236,
+    "word": "eat",
+    "meaning": "食べる"
+  },
+  {
+    "id": 237,
+    "word": "feeling",
+    "meaning": "感じること・感じるしている"
+  },
+  {
+    "id": 238,
+    "word": "management",
+    "meaning": "管理する・なんとかすること・管理する・なんとかするに関するもの"
+  },
+  {
+    "id": 239,
+    "word": "trust",
+    "meaning": "信頼する・信頼"
+  },
+  {
+    "id": 240,
+    "word": "review",
+    "meaning": "再び「見る・見解」"
+  },
+  {
+    "id": 241,
+    "word": "science",
+    "meaning": "科学"
+  },
+  {
+    "id": 242,
+    "word": "trade",
+    "meaning": "貿易・取引"
+  },
+  {
+    "id": 243,
+    "word": "various",
+    "meaning": "さまざまな"
+  },
+  {
+    "id": 244,
+    "word": "attention",
+    "meaning": "注意"
+  },
+  {
+    "id": 245,
+    "word": "character",
+    "meaning": "性格・登場人物"
+  },
+  {
+    "id": 246,
+    "word": "natural",
+    "meaning": "自然・本質の・自然・本質的な"
+  },
+  {
+    "id": 247,
+    "word": "quality",
+    "meaning": "質"
+  },
+  {
+    "id": 248,
+    "word": "blood",
+    "meaning": "血"
+  },
+  {
+    "id": 249,
+    "word": "complete",
+    "meaning": "完成する"
+  },
+  {
+    "id": 250,
+    "word": "economic",
+    "meaning": "経済の"
+  },
+  {
+    "id": 251,
+    "word": "language",
+    "meaning": "言語"
+  },
+  {
+    "id": 252,
+    "word": "related",
+    "meaning": "関係された・関係した"
+  },
+  {
+    "id": 253,
+    "word": "serious",
+    "meaning": "深刻な"
+  },
+  {
+    "id": 254,
+    "word": "add",
+    "meaning": "加える"
+  },
+  {
+    "id": 255,
+    "word": "article",
+    "meaning": "記事・品物"
+  },
+  {
+    "id": 256,
+    "word": "decision",
+    "meaning": "決定"
+  },
+  {
+    "id": 257,
+    "word": "enjoy",
+    "meaning": "楽しむ"
+  },
+  {
+    "id": 258,
+    "word": "release",
+    "meaning": "解放する・発表する"
+  },
+  {
+    "id": 259,
+    "word": "situation",
+    "meaning": "状況"
+  },
+  {
+    "id": 260,
+    "word": "technology",
+    "meaning": "技術"
+  },
+  {
+    "id": 261,
+    "word": "choice",
+    "meaning": "選択"
+  },
+  {
+    "id": 262,
+    "word": "continue",
+    "meaning": "続ける"
+  },
+  {
+    "id": 263,
+    "word": "election",
+    "meaning": "選挙"
+  },
+  {
+    "id": 264,
+    "word": "financial",
+    "meaning": "財政の"
+  },
+  {
+    "id": 265,
+    "word": "foreign",
+    "meaning": "外国の"
+  },
+  {
+    "id": 266,
+    "word": "increase",
+    "meaning": "増える・増やす"
+  },
+  {
+    "id": 267,
+    "word": "legal",
+    "meaning": "法律の"
+  },
+  {
+    "id": 268,
+    "word": "lose",
+    "meaning": "失う"
+  },
+  {
+    "id": 269,
+    "word": "simple",
+    "meaning": "簡単な"
+  },
+  {
+    "id": 270,
+    "word": "union",
+    "meaning": "組合・結合"
+  },
+  {
+    "id": 271,
+    "word": "walk",
+    "meaning": "歩く"
+  },
+  {
+    "id": 272,
+    "word": "career",
+    "meaning": "経歴・職業"
+  },
+  {
+    "id": 273,
+    "word": "daily",
+    "meaning": "日々の"
+  },
+  {
+    "id": 274,
+    "word": "difficult",
+    "meaning": "難しい"
+  },
+  {
+    "id": 275,
+    "word": "figure",
+    "meaning": "人物・数字・図"
+  },
+  {
+    "id": 276,
+    "word": "modern",
+    "meaning": "現代の"
+  },
+  {
+    "id": 277,
+    "word": "popular",
+    "meaning": "人気のある"
+  },
+  {
+    "id": 278,
+    "word": "safe",
+    "meaning": "安全な"
+  },
+  {
+    "id": 279,
+    "word": "version",
+    "meaning": "版・型"
+  },
+  {
+    "id": 280,
+    "word": "writing",
+    "meaning": "書くこと・書くしている"
+  },
+  {
+    "id": 281,
+    "word": "army",
+    "meaning": "軍隊"
+  },
+  {
+    "id": 282,
+    "word": "goal",
+    "meaning": "目標"
+  },
+  {
+    "id": 283,
+    "word": "practice",
+    "meaning": "実用的な"
+  },
+  {
+    "id": 284,
+    "word": "success",
+    "meaning": "成功した"
+  },
+  {
+    "id": 285,
+    "word": "ways",
+    "meaning": "方法・道"
+  },
+  {
+    "id": 286,
+    "word": "access",
+    "meaning": "接近・利用する"
+  },
+  {
+    "id": 287,
+    "word": "base",
+    "meaning": "基礎を置く"
+  },
+  {
+    "id": 288,
+    "word": "deep",
+    "meaning": "深い"
+  },
+  {
+    "id": 289,
+    "word": "offer",
+    "meaning": "提供する"
+  },
+  {
+    "id": 290,
+    "word": "risk",
+    "meaning": "危険を冒す"
+  },
+  {
+    "id": 291,
+    "word": "truth",
+    "meaning": "真実"
+  },
+  {
+    "id": 292,
+    "word": "recent",
+    "meaning": "最近の"
+  },
+  {
+    "id": 293,
+    "word": "visit",
+    "meaning": "訪れる"
+  },
+  {
+    "id": 294,
+    "word": "culture",
+    "meaning": "文化"
+  },
+  {
+    "id": 295,
+    "word": "growth",
+    "meaning": "成長"
+  },
+  {
+    "id": 296,
+    "word": "response",
+    "meaning": "返答・反応"
+  },
+  {
+    "id": 297,
+    "word": "speak",
+    "meaning": "話す"
+  },
+  {
+    "id": 298,
+    "word": "specific",
+    "meaning": "具体的な"
+  },
+  {
+    "id": 299,
+    "word": "standard",
+    "meaning": "標準の"
+  },
+  {
+    "id": 300,
+    "word": "write",
+    "meaning": "書く"
+  },
+  {
+    "id": 301,
+    "word": "century",
+    "meaning": "世紀"
+  },
+  {
+    "id": 302,
+    "word": "charge",
+    "meaning": "請求する・非難する・充電する"
+  },
+  {
+    "id": 303,
+    "word": "create",
+    "meaning": "創造する"
+  },
+  {
+    "id": 304,
+    "word": "effect",
+    "meaning": "効果的な"
+  },
+  {
+    "id": 305,
+    "word": "except",
+    "meaning": "例外"
+  },
+  {
+    "id": 306,
+    "word": "limited",
+    "meaning": "制限するされた・制限するした"
+  },
+  {
+    "id": 307,
+    "word": "addition",
+    "meaning": "追加のこと・追加のに関するもの"
+  },
+  {
+    "id": 308,
+    "word": "allow",
+    "meaning": "許す"
+  },
+  {
+    "id": 309,
+    "word": "association",
+    "meaning": "関連づけること・関連づけるに関するもの"
+  },
+  {
+    "id": 310,
+    "word": "beat",
+    "meaning": "打つ・打ち負かす"
+  },
+  {
+    "id": 311,
+    "word": "capital",
+    "meaning": "首都・資本"
+  },
+  {
+    "id": 312,
+    "word": "committee",
+    "meaning": "委員会"
+  },
+  {
+    "id": 313,
+    "word": "conference",
+    "meaning": "会議"
+  },
+  {
+    "id": 314,
+    "word": "difference",
+    "meaning": "違い"
+  },
+  {
+    "id": 315,
+    "word": "expect",
+    "meaning": "予期する"
+  },
+  {
+    "id": 316,
+    "word": "normal",
+    "meaning": "普通の"
+  },
+  {
+    "id": 317,
+    "word": "population",
+    "meaning": "人口"
+  },
+  {
+    "id": 318,
+    "word": "pressure",
+    "meaning": "圧力"
+  },
+  {
+    "id": 319,
+    "word": "campaign",
+    "meaning": "運動・選挙活動"
+  },
+  {
+    "id": 320,
+    "word": "completely",
+    "meaning": "完成するように"
+  },
+  {
+    "id": 321,
+    "word": "content",
+    "meaning": "内容・満足している"
+  },
+  {
+    "id": 322,
+    "word": "focus",
+    "meaning": "集中する"
+  },
+  {
+    "id": 323,
+    "word": "individual",
+    "meaning": "個々の"
+  },
+  {
+    "id": 324,
+    "word": "message",
+    "meaning": "伝言・メッセージ"
+  },
+  {
+    "id": 325,
+    "word": "particular",
+    "meaning": "特定の"
+  },
+  {
+    "id": 326,
+    "word": "previous",
+    "meaning": "前の"
+  },
+  {
+    "id": 327,
+    "word": "region",
+    "meaning": "地域"
+  },
+  {
+    "id": 328,
+    "word": "consider",
+    "meaning": "考慮する"
+  },
+  {
+    "id": 329,
+    "word": "contact",
+    "meaning": "接触・連絡"
+  },
+  {
+    "id": 330,
+    "word": "fair",
+    "meaning": "公正な"
+  },
+  {
+    "id": 331,
+    "word": "positive",
+    "meaning": "位置・立場の・位置・立場的な"
+  },
+  {
+    "id": 332,
+    "word": "absolutely",
+    "meaning": "絶対的なように"
+  },
+  {
+    "id": 333,
+    "word": "additional",
+    "meaning": "追加の"
+  },
+  {
+    "id": 334,
+    "word": "immediately",
+    "meaning": "即座のように"
+  },
+  {
+    "id": 335,
+    "word": "nature",
+    "meaning": "自然・本質"
+  },
+  {
+    "id": 336,
+    "word": "agree",
+    "meaning": "同意する"
+  },
+  {
+    "id": 337,
+    "word": "construction",
+    "meaning": "建設すること・建設するに関するもの"
+  },
+  {
+    "id": 338,
+    "word": "income",
+    "meaning": "収入"
+  },
+  {
+    "id": 339,
+    "word": "manager",
+    "meaning": "管理する・なんとかすること・管理する・なんとかするに関するもの"
+  },
+  {
+    "id": 340,
+    "word": "movement",
+    "meaning": "運動・動き"
+  },
+  {
+    "id": 341,
+    "word": "scene",
+    "meaning": "場面"
+  },
+  {
+    "id": 342,
+    "word": "statement",
+    "meaning": "発言・声明"
+  },
+  {
+    "id": 343,
+    "word": "ability",
+    "meaning": "能力"
+  },
+  {
+    "id": 344,
+    "word": "collection",
+    "meaning": "集めること・集めるに関するもの"
+  },
+  {
+    "id": 345,
+    "word": "definitely",
+    "meaning": "定義ように"
+  },
+  {
+    "id": 346,
+    "word": "heavy",
+    "meaning": "重い"
+  },
+  {
+    "id": 347,
+    "word": "knowledge",
+    "meaning": "知識"
+  },
+  {
+    "id": 348,
+    "word": "search",
+    "meaning": "探す"
+  },
+  {
+    "id": 349,
+    "word": "subject",
+    "meaning": "主題・科目"
+  },
+  {
+    "id": 350,
+    "word": "train",
+    "meaning": "訓練する"
+  },
+  {
+    "id": 351,
+    "word": "author",
+    "meaning": "権威・当局こと・権威・当局に関するもの"
+  },
+  {
+    "id": 352,
+    "word": "claim",
+    "meaning": "主張する・要求する"
+  },
+  {
+    "id": 353,
+    "word": "developed",
+    "meaning": "発展された・発展した"
+  },
+  {
+    "id": 354,
+    "word": "fit",
+    "meaning": "合う"
+  },
+  {
+    "id": 355,
+    "word": "global",
+    "meaning": "世界的な"
+  },
+  {
+    "id": 356,
+    "word": "judge",
+    "meaning": "判断する"
+  },
+  {
+    "id": 357,
+    "word": "material",
+    "meaning": "材料・物質"
+  },
+  {
+    "id": 358,
+    "word": "opportunity",
+    "meaning": "機会"
+  },
+  {
+    "id": 359,
+    "word": "product",
+    "meaning": "製品"
+  },
+  {
+    "id": 360,
+    "word": "regular",
+    "meaning": "規則的な"
+  },
+  {
+    "id": 361,
+    "word": "annual",
+    "meaning": "毎年の"
+  },
+  {
+    "id": 362,
+    "word": "battle",
+    "meaning": "戦い"
+  },
+  {
+    "id": 363,
+    "word": "brain",
+    "meaning": "脳"
+  },
+  {
+    "id": 364,
+    "word": "contract",
+    "meaning": "契約"
+  },
+  {
+    "id": 365,
+    "word": "degree",
+    "meaning": "程度・学位"
+  },
+  {
+    "id": 366,
+    "word": "majority",
+    "meaning": "大多数"
+  },
+  {
+    "id": 367,
+    "word": "opinion",
+    "meaning": "意見"
+  },
+  {
+    "id": 368,
+    "word": "physical",
+    "meaning": "身体の・物理的な"
+  },
+  {
+    "id": 369,
+    "word": "reach",
+    "meaning": "到達する"
+  },
+  {
+    "id": 370,
+    "word": "rule",
+    "meaning": "規則"
+  },
+  {
+    "id": 371,
+    "word": "successful",
+    "meaning": "成功した"
+  },
+  {
+    "id": 372,
+    "word": "administration",
+    "meaning": "管理・行政"
+  },
+  {
+    "id": 373,
+    "word": "approach",
+    "meaning": "近づく・取り組む"
+  },
+  {
+    "id": 374,
+    "word": "civil",
+    "meaning": "文明"
+  },
+  {
+    "id": 375,
+    "word": "direction",
+    "meaning": "方向・指示"
+  },
+  {
+    "id": 376,
+    "word": "independent",
+    "meaning": "独立の・独立的な"
+  },
+  {
+    "id": 377,
+    "word": "wonder",
+    "meaning": "不思議に思う"
+  },
+  {
+    "id": 378,
+    "word": "effort",
+    "meaning": "努力"
+  },
+  {
+    "id": 379,
+    "word": "imagine",
+    "meaning": "想像する"
+  },
+  {
+    "id": 380,
+    "word": "lack",
+    "meaning": "欠いている"
+  },
+  {
+    "id": 381,
+    "word": "learning",
+    "meaning": "学ぶこと・学ぶしている"
+  },
+  {
+    "id": 382,
+    "word": "operation",
+    "meaning": "操作・手術"
+  },
+  {
+    "id": 383,
+    "word": "organization",
+    "meaning": "組織"
+  },
+  {
+    "id": 384,
+    "word": "protect",
+    "meaning": "保護"
+  },
+  {
+    "id": 385,
+    "word": "address",
+    "meaning": "扱う・演説する"
+  },
+  {
+    "id": 386,
+    "word": "analysis",
+    "meaning": "分析"
+  },
+  {
+    "id": 387,
+    "word": "choose",
+    "meaning": "選ぶ"
+  },
+  {
+    "id": 388,
+    "word": "competition",
+    "meaning": "競争"
+  },
+  {
+    "id": 389,
+    "word": "direct",
+    "meaning": "方向・指示"
+  },
+  {
+    "id": 390,
+    "word": "dream",
+    "meaning": "夢を見る"
+  },
+  {
+    "id": 391,
+    "word": "necessary",
+    "meaning": "必要な"
+  },
+  {
+    "id": 392,
+    "word": "supposed",
+    "meaning": "思う・仮定するされた・思う・仮定するした"
+  },
+  {
+    "id": 393,
+    "word": "damage",
+    "meaning": "損害を与える"
+  },
+  {
+    "id": 394,
+    "word": "disease",
+    "meaning": "病気"
+  },
+  {
+    "id": 395,
+    "word": "doubt",
+    "meaning": "疑う"
+  },
+  {
+    "id": 396,
+    "word": "grow",
+    "meaning": "成長する"
+  },
+  {
+    "id": 397,
+    "word": "machine",
+    "meaning": "機械"
+  },
+  {
+    "id": 398,
+    "word": "notice",
+    "meaning": "気づく"
+  },
+  {
+    "id": 399,
+    "word": "basic",
+    "meaning": "基本的な"
+  },
+  {
+    "id": 400,
+    "word": "carry",
+    "meaning": "運ぶ"
+  },
+  {
+    "id": 401,
+    "word": "crime",
+    "meaning": "犯罪"
+  },
+  {
+    "id": 402,
+    "word": "effective",
+    "meaning": "効果的な"
+  },
+  {
+    "id": 403,
+    "word": "explain",
+    "meaning": "説明する"
+  },
+  {
+    "id": 404,
+    "word": "laws",
+    "meaning": "法律"
+  },
+  {
+    "id": 405,
+    "word": "advice",
+    "meaning": "助言"
+  },
+  {
+    "id": 406,
+    "word": "challenge",
+    "meaning": "挑戦する"
+  },
+  {
+    "id": 407,
+    "word": "equipment",
+    "meaning": "装備・設備"
+  },
+  {
+    "id": 408,
+    "word": "nation",
+    "meaning": "国家"
+  },
+  {
+    "id": 409,
+    "word": "primary",
+    "meaning": "主要な"
+  },
+  {
+    "id": 410,
+    "word": "purpose",
+    "meaning": "目的"
+  },
+  {
+    "id": 411,
+    "word": "responsible",
+    "meaning": "返答・反応の・返答・反応的な"
+  },
+  {
+    "id": 412,
+    "word": "theory",
+    "meaning": "理論"
+  },
+  {
+    "id": 413,
+    "word": "uses",
+    "meaning": "役に立つ"
+  },
+  {
+    "id": 414,
+    "word": "avoid",
+    "meaning": "避ける"
+  },
+  {
+    "id": 415,
+    "word": "catch",
+    "meaning": "捕まえる"
+  },
+  {
+    "id": 416,
+    "word": "coast",
+    "meaning": "海岸"
+  },
+  {
+    "id": 417,
+    "word": "drug",
+    "meaning": "薬・薬物"
+  },
+  {
+    "id": 418,
+    "word": "economy",
+    "meaning": "経済"
+  },
+  {
+    "id": 419,
+    "word": "environment",
+    "meaning": "環境"
+  },
+  {
+    "id": 420,
+    "word": "meaning",
+    "meaning": "意味すること・意味するしている"
+  },
+  {
+    "id": 421,
+    "word": "mission",
+    "meaning": "任務"
+  },
+  {
+    "id": 422,
+    "word": "politics",
+    "meaning": "政治の"
+  },
+  {
+    "id": 423,
+    "word": "status",
+    "meaning": "地位・状態"
+  },
+  {
+    "id": 424,
+    "word": "complex",
+    "meaning": "複雑な"
+  },
+  {
+    "id": 425,
+    "word": "condition",
+    "meaning": "状態・条件"
+  },
+  {
+    "id": 426,
+    "word": "flight",
+    "meaning": "飛行・便"
+  },
+  {
+    "id": 427,
+    "word": "freedom",
+    "meaning": "自由"
+  },
+  {
+    "id": 428,
+    "word": "interview",
+    "meaning": "面接・インタビュー"
+  },
+  {
+    "id": 429,
+    "word": "library",
+    "meaning": "図書館"
+  },
+  {
+    "id": 430,
+    "word": "location",
+    "meaning": "場所"
+  },
+  {
+    "id": 431,
+    "word": "accept",
+    "meaning": "受け入れる"
+  },
+  {
+    "id": 432,
+    "word": "actual",
+    "meaning": "実際の"
+  },
+  {
+    "id": 433,
+    "word": "appear",
+    "meaning": "外見・出現"
+  },
+  {
+    "id": 434,
+    "word": "attempt",
+    "meaning": "試み"
+  },
+  {
+    "id": 435,
+    "word": "distance",
+    "meaning": "距離"
+  },
+  {
+    "id": 436,
+    "word": "exchange",
+    "meaning": "交換"
+  },
+  {
+    "id": 437,
+    "word": "powerful",
+    "meaning": "力・権力の・力・権力的な"
+  },
+  {
+    "id": 438,
+    "word": "protection",
+    "meaning": "保護"
+  },
+  {
+    "id": 439,
+    "word": "receive",
+    "meaning": "受け取る"
+  },
+  {
+    "id": 440,
+    "word": "serve",
+    "meaning": "仕える・役立つ"
+  },
+  {
+    "id": 441,
+    "word": "species",
+    "meaning": "種"
+  },
+  {
+    "id": 442,
+    "word": "traffic",
+    "meaning": "交通"
+  },
+  {
+    "id": 443,
+    "word": "wonderful",
+    "meaning": "不思議に思うの・不思議に思う的な"
+  },
+  {
+    "id": 444,
+    "word": "demand",
+    "meaning": "要求する"
+  },
+  {
+    "id": 445,
+    "word": "engine",
+    "meaning": "エンジン"
+  },
+  {
+    "id": 446,
+    "word": "famous",
+    "meaning": "有名な"
+  },
+  {
+    "id": 447,
+    "word": "investment",
+    "meaning": "投資"
+  },
+  {
+    "id": 448,
+    "word": "solution",
+    "meaning": "解決策"
+  },
+  {
+    "id": 449,
+    "word": "structure",
+    "meaning": "構造"
+  },
+  {
+    "id": 450,
+    "word": "traditional",
+    "meaning": "伝統の・伝統的な"
+  },
+  {
+    "id": 451,
+    "word": "worry",
+    "meaning": "心配する"
+  },
+  {
+    "id": 452,
+    "word": "critical",
+    "meaning": "重要な・批判的な"
+  },
+  {
+    "id": 453,
+    "word": "mental",
+    "meaning": "精神の"
+  },
+  {
+    "id": 454,
+    "word": "realize",
+    "meaning": "実現する・気づく"
+  },
+  {
+    "id": 455,
+    "word": "remain",
+    "meaning": "残る"
+  },
+  {
+    "id": 456,
+    "word": "separate",
+    "meaning": "分ける"
+  },
+  {
+    "id": 457,
+    "word": "surface",
+    "meaning": "表面"
+  },
+  {
+    "id": 458,
+    "word": "throw",
+    "meaning": "投げる"
+  },
+  {
+    "id": 459,
+    "word": "benefit",
+    "meaning": "利益を得る"
+  },
+  {
+    "id": 460,
+    "word": "budget",
+    "meaning": "予算"
+  },
+  {
+    "id": 461,
+    "word": "fashion",
+    "meaning": "流行・やり方"
+  },
+  {
+    "id": 462,
+    "word": "feature",
+    "meaning": "特徴"
+  },
+  {
+    "id": 463,
+    "word": "generation",
+    "meaning": "世代"
+  },
+  {
+    "id": 464,
+    "word": "pull",
+    "meaning": "引く"
+  },
+  {
+    "id": 465,
+    "word": "push",
+    "meaning": "押す"
+  },
+  {
+    "id": 466,
+    "word": "agent",
+    "meaning": "代理人・作用因子"
+  },
+  {
+    "id": 467,
+    "word": "animal",
+    "meaning": "動物"
+  },
+  {
+    "id": 468,
+    "word": "apply",
+    "meaning": "適用する・申し込む"
+  },
+  {
+    "id": 469,
+    "word": "authority",
+    "meaning": "権威・当局"
+  },
+  {
+    "id": 470,
+    "word": "draw",
+    "meaning": "描く・引く"
+  },
+  {
+    "id": 471,
+    "word": "enter",
+    "meaning": "入る"
+  },
+  {
+    "id": 472,
+    "word": "foundation",
+    "meaning": "基礎・財団"
+  },
+  {
+    "id": 473,
+    "word": "gain",
+    "meaning": "得る"
+  },
+  {
+    "id": 474,
+    "word": "memory",
+    "meaning": "記憶"
+  },
+  {
+    "id": 475,
+    "word": "rise",
+    "meaning": "上がる"
+  },
+  {
+    "id": 476,
+    "word": "supply",
+    "meaning": "供給する・供給"
+  },
+  {
+    "id": 477,
+    "word": "waste",
+    "meaning": "無駄にする"
+  },
+  {
+    "id": 478,
+    "word": "adult",
+    "meaning": "大人の"
+  },
+  {
+    "id": 479,
+    "word": "apparently",
+    "meaning": "明らかなように"
+  },
+  {
+    "id": 480,
+    "word": "grade",
+    "meaning": "成績・等級"
+  },
+  {
+    "id": 481,
+    "word": "healthy",
+    "meaning": "健康な"
+  },
+  {
+    "id": 482,
+    "word": "institute",
+    "meaning": "制度・機関"
+  },
+  {
+    "id": 483,
+    "word": "method",
+    "meaning": "方法"
+  },
+  {
+    "id": 484,
+    "word": "option",
+    "meaning": "選択肢"
+  },
+  {
+    "id": 485,
+    "word": "strength",
+    "meaning": "強さ"
+  },
+  {
+    "id": 486,
+    "word": "dangerous",
+    "meaning": "危険な"
+  },
+  {
+    "id": 487,
+    "word": "firm",
+    "meaning": "固い・会社"
+  },
+  {
+    "id": 488,
+    "word": "handle",
+    "meaning": "扱う"
+  },
+  {
+    "id": 489,
+    "word": "improve",
+    "meaning": "改善"
+  },
+  {
+    "id": 490,
+    "word": "negative",
+    "meaning": "否定的な"
+  },
+  {
+    "id": 491,
+    "word": "prevent",
+    "meaning": "防ぐ"
+  },
+  {
+    "id": 492,
+    "word": "advantage",
+    "meaning": "利点"
+  },
+  {
+    "id": 493,
+    "word": "apart",
+    "meaning": "アパート"
+  },
+  {
+    "id": 494,
+    "word": "aware",
+    "meaning": "気づいている"
+  },
+  {
+    "id": 495,
+    "word": "decide",
+    "meaning": "決める"
+  },
+  {
+    "id": 496,
+    "word": "impossible",
+    "meaning": "不・非「可能な」"
+  },
+  {
+    "id": 497,
+    "word": "influence",
+    "meaning": "影響を与える"
+  },
+  {
+    "id": 498,
+    "word": "produce",
+    "meaning": "生産する"
+  },
+  {
+    "id": 499,
+    "word": "progress",
+    "meaning": "進歩"
+  },
+  {
+    "id": 500,
+    "word": "require",
+    "meaning": "必要条件"
+  },
+  {
+    "id": 501,
+    "word": "background",
+    "meaning": "背景"
+  },
+  {
+    "id": 502,
+    "word": "birth",
+    "meaning": "誕生"
+  },
+  {
+    "id": 503,
+    "word": "concept",
+    "meaning": "概念"
+  },
+  {
+    "id": 504,
+    "word": "journal",
+    "meaning": "日誌・専門誌"
+  },
+  {
+    "id": 505,
+    "word": "labor",
+    "meaning": "労働"
+  },
+  {
+    "id": 506,
+    "word": "leadership",
+    "meaning": "指導力"
+  },
+  {
+    "id": 507,
+    "word": "possibly",
+    "meaning": "可能なように"
+  },
+  {
+    "id": 508,
+    "word": "prove",
+    "meaning": "証明する"
+  },
+  {
+    "id": 509,
+    "word": "rare",
+    "meaning": "まれな"
+  },
+  {
+    "id": 510,
+    "word": "balance",
+    "meaning": "均衡・釣り合う"
+  },
+  {
+    "id": 511,
+    "word": "connection",
+    "meaning": "つながり"
+  },
+  {
+    "id": 512,
+    "word": "vehicle",
+    "meaning": "乗り物"
+  },
+  {
+    "id": 513,
+    "word": "volume",
+    "meaning": "量・巻"
+  },
+  {
+    "id": 514,
+    "word": "aid",
+    "meaning": "援助する・援助"
+  },
+  {
+    "id": 515,
+    "word": "beauty",
+    "meaning": "美しい"
+  },
+  {
+    "id": 516,
+    "word": "busy",
+    "meaning": "仕事・商売"
+  },
+  {
+    "id": 517,
+    "word": "concerned",
+    "meaning": "関係する・心配させるされた・関係する・心配させるした"
+  },
+  {
+    "id": 518,
+    "word": "conversation",
+    "meaning": "会話"
+  },
+  {
+    "id": 519,
+    "word": "criminal",
+    "meaning": "犯罪者・犯罪の"
+  },
+  {
+    "id": 520,
+    "word": "cultural",
+    "meaning": "文化の・文化的な"
+  },
+  {
+    "id": 521,
+    "word": "develop",
+    "meaning": "発展"
+  },
+  {
+    "id": 522,
+    "word": "farm",
+    "meaning": "農業"
+  },
+  {
+    "id": 523,
+    "word": "guide",
+    "meaning": "案内する・案内人"
+  },
+  {
+    "id": 524,
+    "word": "investigation",
+    "meaning": "調査"
+  },
+  {
+    "id": 525,
+    "word": "raise",
+    "meaning": "上げる・育てる"
+  },
+  {
+    "id": 526,
+    "word": "responsibility",
+    "meaning": "返答・反応こと・返答・反応に関するもの"
+  },
+  {
+    "id": 527,
+    "word": "suggest",
+    "meaning": "提案する・示唆する"
+  },
+  {
+    "id": 528,
+    "word": "technical",
+    "meaning": "技術的な"
+  },
+  {
+    "id": 529,
+    "word": "treat",
+    "meaning": "扱う・治療する"
+  },
+  {
+    "id": 530,
+    "word": "variety",
+    "meaning": "多様性"
+  },
+  {
+    "id": 531,
+    "word": "violence",
+    "meaning": "暴力"
+  },
+  {
+    "id": 532,
+    "word": "injury",
+    "meaning": "けが"
+  },
+  {
+    "id": 533,
+    "word": "magazine",
+    "meaning": "雑誌"
+  },
+  {
+    "id": 534,
+    "word": "reference",
+    "meaning": "参照・言及"
+  },
+  {
+    "id": 535,
+    "word": "strategy",
+    "meaning": "戦略"
+  },
+  {
+    "id": 536,
+    "word": "audience",
+    "meaning": "聴衆"
+  },
+  {
+    "id": 537,
+    "word": "description",
+    "meaning": "描写"
+  },
+  {
+    "id": 538,
+    "word": "excellent",
+    "meaning": "優れた"
+  },
+  {
+    "id": 539,
+    "word": "exist",
+    "meaning": "存在こと・存在に関するもの"
+  },
+  {
+    "id": 540,
+    "word": "medicine",
+    "meaning": "薬・医学"
+  },
+  {
+    "id": 541,
+    "word": "mention",
+    "meaning": "言及する"
+  },
+  {
+    "id": 542,
+    "word": "reduce",
+    "meaning": "減らす"
+  },
+  {
+    "id": 543,
+    "word": "stress",
+    "meaning": "ストレス・強調"
+  },
+  {
+    "id": 544,
+    "word": "victory",
+    "meaning": "勝利"
+  },
+  {
+    "id": 545,
+    "word": "assistant",
+    "meaning": "助手"
+  },
+  {
+    "id": 546,
+    "word": "classic",
+    "meaning": "古典的な"
+  },
+  {
+    "id": 547,
+    "word": "electric",
+    "meaning": "電気の・電気的な"
+  },
+  {
+    "id": 548,
+    "word": "emergency",
+    "meaning": "緊急事態"
+  },
+  {
+    "id": 549,
+    "word": "failure",
+    "meaning": "失敗"
+  },
+  {
+    "id": 550,
+    "word": "fuel",
+    "meaning": "燃料"
+  },
+  {
+    "id": 551,
+    "word": "ill",
+    "meaning": "病気"
+  },
+  {
+    "id": 552,
+    "word": "proper",
+    "meaning": "適切な"
+  },
+  {
+    "id": 553,
+    "word": "regional",
+    "meaning": "地域の・地域的な"
+  },
+  {
+    "id": 554,
+    "word": "transfer",
+    "meaning": "移す"
+  },
+  {
+    "id": 555,
+    "word": "useful",
+    "meaning": "役に立つ"
+  },
+  {
+    "id": 556,
+    "word": "willing",
+    "meaning": "進んで〜する"
+  },
+  {
+    "id": 557,
+    "word": "accident",
+    "meaning": "事故"
+  },
+  {
+    "id": 558,
+    "word": "advanced",
+    "meaning": "進歩する・進めるされた・進歩する・進めるした"
+  },
+  {
+    "id": 559,
+    "word": "alternative",
+    "meaning": "代替の・選択肢"
+  },
+  {
+    "id": 560,
+    "word": "bear",
+    "meaning": "耐える・産む"
+  },
+  {
+    "id": 561,
+    "word": "capacity",
+    "meaning": "能力・容量"
+  },
+  {
+    "id": 562,
+    "word": "climate",
+    "meaning": "気候"
+  },
+  {
+    "id": 563,
+    "word": "discussion",
+    "meaning": "議論"
+  },
+  {
+    "id": 564,
+    "word": "duty",
+    "meaning": "義務"
+  },
+  {
+    "id": 565,
+    "word": "industrial",
+    "meaning": "産業の・産業的な"
+  },
+  {
+    "id": 566,
+    "word": "remove",
+    "meaning": "取り除く"
+  },
+  {
+    "id": 567,
+    "word": "command",
+    "meaning": "命令する・命令"
+  },
+  {
+    "id": 568,
+    "word": "crowd",
+    "meaning": "群衆"
+  },
+  {
+    "id": 569,
+    "word": "enemy",
+    "meaning": "敵"
+  },
+  {
+    "id": 570,
+    "word": "ensure",
+    "meaning": "確実にする"
+  },
+  {
+    "id": 571,
+    "word": "environmental",
+    "meaning": "環境の"
+  },
+  {
+    "id": 572,
+    "word": "intelligence",
+    "meaning": "知的なこと・知的なに関するもの"
+  },
+  {
+    "id": 573,
+    "word": "limit",
+    "meaning": "制限する"
+  },
+  {
+    "id": 574,
+    "word": "profit",
+    "meaning": "利益"
+  },
+  {
+    "id": 575,
+    "word": "wins",
+    "meaning": "勝つ"
+  },
+  {
+    "id": 576,
+    "word": "appearance",
+    "meaning": "外見・出現"
+  },
+  {
+    "id": 577,
+    "word": "behavior",
+    "meaning": "行動"
+  },
+  {
+    "id": 578,
+    "word": "debt",
+    "meaning": "借金・恩義"
+  },
+  {
+    "id": 579,
+    "word": "domestic",
+    "meaning": "国内の・家庭の"
+  },
+  {
+    "id": 580,
+    "word": "expensive",
+    "meaning": "高価な"
+  },
+  {
+    "id": 581,
+    "word": "historical",
+    "meaning": "歴史的な"
+  },
+  {
+    "id": 582,
+    "word": "honor",
+    "meaning": "名誉・尊敬する"
+  },
+  {
+    "id": 583,
+    "word": "originally",
+    "meaning": "起源ように"
+  },
+  {
+    "id": 584,
+    "word": "ancient",
+    "meaning": "古代の"
+  },
+  {
+    "id": 585,
+    "word": "communication",
+    "meaning": "伝達"
+  },
+  {
+    "id": 586,
+    "word": "express",
+    "meaning": "表現"
+  },
+  {
+    "id": 587,
+    "word": "illegal",
+    "meaning": "不・非「法律の」"
+  },
+  {
+    "id": 588,
+    "word": "planet",
+    "meaning": "惑星"
+  },
+  {
+    "id": 589,
+    "word": "transport",
+    "meaning": "輸送する・輸送"
+  },
+  {
+    "id": 590,
+    "word": "appeal",
+    "meaning": "訴える・魅力"
+  },
+  {
+    "id": 591,
+    "word": "appropriate",
+    "meaning": "適切な"
+  },
+  {
+    "id": 592,
+    "word": "device",
+    "meaning": "装置"
+  },
+  {
+    "id": 593,
+    "word": "factor",
+    "meaning": "要因"
+  },
+  {
+    "id": 594,
+    "word": "feed",
+    "meaning": "食べ物を与える"
+  },
+  {
+    "id": 595,
+    "word": "mistake",
+    "meaning": "誤って「取る・連れて行く」"
+  },
+  {
+    "id": 596,
+    "word": "scientific",
+    "meaning": "科学的な"
+  },
+  {
+    "id": 597,
+    "word": "teach",
+    "meaning": "教える"
+  },
+  {
+    "id": 598,
+    "word": "values",
+    "meaning": "価値"
+  },
+  {
+    "id": 599,
+    "word": "abuse",
+    "meaning": "乱用・虐待"
+  },
+  {
+    "id": 600,
+    "word": "comfortable",
+    "meaning": "慰めるの・慰める的な"
+  },
+  {
+    "id": 601,
+    "word": "concern",
+    "meaning": "関係する・心配させる"
+  },
+  {
+    "id": 602,
+    "word": "discuss",
+    "meaning": "議論"
+  },
+  {
+    "id": 603,
+    "word": "emotional",
+    "meaning": "感情の・感情的な"
+  },
+  {
+    "id": 604,
+    "word": "internal",
+    "meaning": "国際的なの・国際的な的な"
+  },
+  {
+    "id": 605,
+    "word": "perform",
+    "meaning": "演技・実行"
+  },
+  {
+    "id": 606,
+    "word": "relatively",
+    "meaning": "相対的な・親類のように"
+  },
+  {
+    "id": 607,
+    "word": "advance",
+    "meaning": "進歩する・進める"
+  },
+  {
+    "id": 608,
+    "word": "apartment",
+    "meaning": "アパート"
+  },
+  {
+    "id": 609,
+    "word": "confidence",
+    "meaning": "自信・信頼"
+  },
+  {
+    "id": 610,
+    "word": "finance",
+    "meaning": "資金を出す"
+  },
+  {
+    "id": 611,
+    "word": "identity",
+    "meaning": "身元・同一性"
+  },
+  {
+    "id": 612,
+    "word": "journey",
+    "meaning": "旅"
+  },
+  {
+    "id": 613,
+    "word": "maintain",
+    "meaning": "維持する"
+  },
+  {
+    "id": 614,
+    "word": "measure",
+    "meaning": "測る"
+  },
+  {
+    "id": 615,
+    "word": "specifically",
+    "meaning": "具体的なように"
+  },
+  {
+    "id": 616,
+    "word": "task",
+    "meaning": "仕事・課題"
+  },
+  {
+    "id": 617,
+    "word": "acts",
+    "meaning": "行動する・作用する"
+  },
+  {
+    "id": 618,
+    "word": "conflict",
+    "meaning": "対立・紛争"
+  },
+  {
+    "id": 619,
+    "word": "debate",
+    "meaning": "討論"
+  },
+  {
+    "id": 620,
+    "word": "distribution",
+    "meaning": "分配"
+  },
+  {
+    "id": 621,
+    "word": "extended",
+    "meaning": "伸ばすされた・伸ばすした"
+  },
+  {
+    "id": 622,
+    "word": "fault",
+    "meaning": "欠点・責任"
+  },
+  {
+    "id": 623,
+    "word": "secure",
+    "meaning": "安全・警備こと・安全・警備に関するもの"
+  },
+  {
+    "id": 624,
+    "word": "strange",
+    "meaning": "奇妙な"
+  },
+  {
+    "id": 625,
+    "word": "temperature",
+    "meaning": "温度"
+  },
+  {
+    "id": 626,
+    "word": "basically",
+    "meaning": "基本的なように"
+  },
+  {
+    "id": 627,
+    "word": "blame",
+    "meaning": "責める"
+  },
+  {
+    "id": 628,
+    "word": "context",
+    "meaning": "文脈"
+  },
+  {
+    "id": 629,
+    "word": "determine",
+    "meaning": "決定する"
+  },
+  {
+    "id": 630,
+    "word": "display",
+    "meaning": "展示する"
+  },
+  {
+    "id": 631,
+    "word": "obvious",
+    "meaning": "明らかな"
+  },
+  {
+    "id": 632,
+    "word": "crisis",
+    "meaning": "危機"
+  },
+  {
+    "id": 633,
+    "word": "literature",
+    "meaning": "文学"
+  },
+  {
+    "id": 634,
+    "word": "selection",
+    "meaning": "選択"
+  },
+  {
+    "id": 635,
+    "word": "struggle",
+    "meaning": "奮闘する"
+  },
+  {
+    "id": 636,
+    "word": "typically",
+    "meaning": "典型的なように"
+  },
+  {
+    "id": 637,
+    "word": "alcohol",
+    "meaning": "アルコール"
+  },
+  {
+    "id": 638,
+    "word": "capable",
+    "meaning": "能力がある"
+  },
+  {
+    "id": 639,
+    "word": "combination",
+    "meaning": "組み合わせ"
+  },
+  {
+    "id": 640,
+    "word": "conservative",
+    "meaning": "保護・保存の・保護・保存的な"
+  },
+  {
+    "id": 641,
+    "word": "customer",
+    "meaning": "客"
+  },
+  {
+    "id": 642,
+    "word": "desire",
+    "meaning": "望む"
+  },
+  {
+    "id": 643,
+    "word": "essential",
+    "meaning": "不可欠な"
+  },
+  {
+    "id": 644,
+    "word": "fail",
+    "meaning": "失敗する"
+  },
+  {
+    "id": 645,
+    "word": "familiar",
+    "meaning": "親しみ"
+  },
+  {
+    "id": 646,
+    "word": "largely",
+    "meaning": "大きいように"
+  },
+  {
+    "id": 647,
+    "word": "recommend",
+    "meaning": "推薦"
+  },
+  {
+    "id": 648,
+    "word": "unable",
+    "meaning": "不・非「できる」"
+  },
+  {
+    "id": 649,
+    "word": "educational",
+    "meaning": "教育の・教育的な"
+  },
+  {
+    "id": 650,
+    "word": "entertainment",
+    "meaning": "娯楽"
+  },
+  {
+    "id": 651,
+    "word": "goods",
+    "meaning": "商品"
+  },
+  {
+    "id": 652,
+    "word": "republic",
+    "meaning": "再び「出版物・発表」"
+  },
+  {
+    "id": 653,
+    "word": "reserve",
+    "meaning": "再び「仕える・役立つ」"
+  },
+  {
+    "id": 654,
+    "word": "threat",
+    "meaning": "脅威"
+  },
+  {
+    "id": 655,
+    "word": "affect",
+    "meaning": "影響する"
+  },
+  {
+    "id": 656,
+    "word": "assistance",
+    "meaning": "助手こと・助手に関するもの"
+  },
+  {
+    "id": 657,
+    "word": "careful",
+    "meaning": "気にかけるの・気にかける的な"
+  },
+  {
+    "id": 658,
+    "word": "danger",
+    "meaning": "危険なこと・危険なに関するもの"
+  },
+  {
+    "id": 659,
+    "word": "gender",
+    "meaning": "性別・ジェンダー"
+  },
+  {
+    "id": 660,
+    "word": "instance",
+    "meaning": "例"
+  },
+  {
+    "id": 661,
+    "word": "reasonable",
+    "meaning": "理由の・理由的な"
+  },
+  {
+    "id": 662,
+    "word": "resolution",
+    "meaning": "再び「解決策」"
+  },
+  {
+    "id": 663,
+    "word": "typical",
+    "meaning": "典型的な"
+  },
+  {
+    "id": 664,
+    "word": "universe",
+    "meaning": "宇宙"
+  },
+  {
+    "id": 665,
+    "word": "wars",
+    "meaning": "戦争"
+  },
+  {
+    "id": 666,
+    "word": "admit",
+    "meaning": "認める・入ることを許す"
+  },
+  {
+    "id": 667,
+    "word": "attitude",
+    "meaning": "態度"
+  },
+  {
+    "id": 668,
+    "word": "branch",
+    "meaning": "枝・支部"
+  },
+  {
+    "id": 669,
+    "word": "definition",
+    "meaning": "定義"
+  },
+  {
+    "id": 670,
+    "word": "favor",
+    "meaning": "好意・支持"
+  },
+  {
+    "id": 671,
+    "word": "independence",
+    "meaning": "独立"
+  },
+  {
+    "id": 672,
+    "word": "possibility",
+    "meaning": "可能なこと・可能なに関するもの"
+  },
+  {
+    "id": 673,
+    "word": "represent",
+    "meaning": "代表する・表す"
+  },
+  {
+    "id": 674,
+    "word": "academic",
+    "meaning": "学問の"
+  },
+  {
+    "id": 675,
+    "word": "accurate",
+    "meaning": "正確な"
+  },
+  {
+    "id": 676,
+    "word": "achieve",
+    "meaning": "達成する"
+  },
+  {
+    "id": 677,
+    "word": "afford",
+    "meaning": "余裕がある"
+  },
+  {
+    "id": 678,
+    "word": "assume",
+    "meaning": "仮定する・引き受ける"
+  },
+  {
+    "id": 679,
+    "word": "category",
+    "meaning": "分類"
+  },
+  {
+    "id": 680,
+    "word": "chemical",
+    "meaning": "化学の・化学物質"
+  },
+  {
+    "id": 681,
+    "word": "competitive",
+    "meaning": "競争の・競争的な"
+  },
+  {
+    "id": 682,
+    "word": "detail",
+    "meaning": "詳細"
+  },
+  {
+    "id": 683,
+    "word": "normally",
+    "meaning": "普通のように"
+  },
+  {
+    "id": 684,
+    "word": "personally",
+    "meaning": "個性ように"
+  },
+  {
+    "id": 685,
+    "word": "prefer",
+    "meaning": "好みこと・好みに関するもの"
+  },
+  {
+    "id": 686,
+    "word": "representative",
+    "meaning": "代表する・表すの・代表する・表す的な"
+  },
+  {
+    "id": 687,
+    "word": "transportation",
+    "meaning": "輸送する・輸送こと・輸送する・輸送に関するもの"
+  },
+  {
+    "id": 688,
+    "word": "unlike",
+    "meaning": "不・非「ありそうな」"
+  },
+  {
+    "id": 689,
+    "word": "constitution",
+    "meaning": "憲法・構成"
+  },
+  {
+    "id": 690,
+    "word": "consumer",
+    "meaning": "消費者"
+  },
+  {
+    "id": 691,
+    "word": "depression",
+    "meaning": "憂うつ・不況"
+  },
+  {
+    "id": 692,
+    "word": "describe",
+    "meaning": "描写する"
+  },
+  {
+    "id": 693,
+    "word": "employment",
+    "meaning": "雇用"
+  },
+  {
+    "id": 694,
+    "word": "expert",
+    "meaning": "専門家・熟練した"
+  },
+  {
+    "id": 695,
+    "word": "hopefully",
+    "meaning": "望むように"
+  },
+  {
+    "id": 696,
+    "word": "identify",
+    "meaning": "特定する"
+  },
+  {
+    "id": 697,
+    "word": "importance",
+    "meaning": "重要性"
+  },
+  {
+    "id": 698,
+    "word": "pattern",
+    "meaning": "型・模様"
+  },
+  {
+    "id": 699,
+    "word": "promote",
+    "meaning": "促進する・昇進させる"
+  },
+  {
+    "id": 700,
+    "word": "revolution",
+    "meaning": "革命"
+  },
+  {
+    "id": 701,
+    "word": "suppose",
+    "meaning": "思う・仮定する"
+  },
+  {
+    "id": 702,
+    "word": "victim",
+    "meaning": "被害者"
+  },
+  {
+    "id": 703,
+    "word": "attend",
+    "meaning": "出席する・注意を向ける"
+  },
+  {
+    "id": 704,
+    "word": "deliver",
+    "meaning": "配達する・述べる"
+  },
+  {
+    "id": 705,
+    "word": "error",
+    "meaning": "誤り"
+  },
+  {
+    "id": 706,
+    "word": "existence",
+    "meaning": "存在"
+  },
+  {
+    "id": 707,
+    "word": "expression",
+    "meaning": "表現"
+  },
+  {
+    "id": 708,
+    "word": "factory",
+    "meaning": "工場"
+  },
+  {
+    "id": 709,
+    "word": "manner",
+    "meaning": "方法・態度"
+  },
+  {
+    "id": 710,
+    "word": "origin",
+    "meaning": "起源"
+  },
+  {
+    "id": 711,
+    "word": "personality",
+    "meaning": "個性"
+  },
+  {
+    "id": 712,
+    "word": "prepare",
+    "meaning": "準備"
+  },
+  {
+    "id": 713,
+    "word": "absolute",
+    "meaning": "絶対的な"
+  },
+  {
+    "id": 714,
+    "word": "constant",
+    "meaning": "絶え間ない"
+  },
+  {
+    "id": 715,
+    "word": "hide",
+    "meaning": "隠す"
+  },
+  {
+    "id": 716,
+    "word": "manage",
+    "meaning": "管理する・なんとかする"
+  },
+  {
+    "id": 717,
+    "word": "quit",
+    "meaning": "かなり"
+  },
+  {
+    "id": 718,
+    "word": "anniversary",
+    "meaning": "記念日"
+  },
+  {
+    "id": 719,
+    "word": "attractive",
+    "meaning": "引きつけるの・引きつける的な"
+  },
+  {
+    "id": 720,
+    "word": "broad",
+    "meaning": "広い"
+  },
+  {
+    "id": 721,
+    "word": "officially",
+    "meaning": "公式のように"
+  },
+  {
+    "id": 722,
+    "word": "reform",
+    "meaning": "再び「形成する」"
+  },
+  {
+    "id": 723,
+    "word": "respond",
+    "meaning": "反応する・答える"
+  },
+  {
+    "id": 724,
+    "word": "automatically",
+    "meaning": "自動のように"
+  },
+  {
+    "id": 725,
+    "word": "battery",
+    "meaning": "電池・砲台"
+  },
+  {
+    "id": 726,
+    "word": "breath",
+    "meaning": "呼吸する"
+  },
+  {
+    "id": 727,
+    "word": "brief",
+    "meaning": "短い"
+  },
+  {
+    "id": 728,
+    "word": "conduct",
+    "meaning": "行う・導く"
+  },
+  {
+    "id": 729,
+    "word": "destroy",
+    "meaning": "破壊する"
+  },
+  {
+    "id": 730,
+    "word": "external",
+    "meaning": "外部の"
+  },
+  {
+    "id": 731,
+    "word": "immediate",
+    "meaning": "即座の"
+  },
+  {
+    "id": 732,
+    "word": "introduction",
+    "meaning": "紹介・導入"
+  },
+  {
+    "id": 733,
+    "word": "recognize",
+    "meaning": "認識する"
+  },
+  {
+    "id": 734,
+    "word": "survive",
+    "meaning": "生存の・生存的な"
+  },
+  {
+    "id": 735,
+    "word": "witness",
+    "meaning": "目撃者・目撃する"
+  },
+  {
+    "id": 736,
+    "word": "aim",
+    "meaning": "目指す"
+  },
+  {
+    "id": 737,
+    "word": "commander",
+    "meaning": "命令する・命令こと・命令する・命令に関するもの"
+  },
+  {
+    "id": 738,
+    "word": "democracy",
+    "meaning": "民主主義"
+  },
+  {
+    "id": 739,
+    "word": "detailed",
+    "meaning": "詳細された・詳細した"
+  },
+  {
+    "id": 740,
+    "word": "exact",
+    "meaning": "正確な"
+  },
+  {
+    "id": 741,
+    "word": "trend",
+    "meaning": "傾向"
+  },
+  {
+    "id": 742,
+    "word": "wealth",
+    "meaning": "富"
+  },
+  {
+    "id": 743,
+    "word": "wise",
+    "meaning": "賢い"
+  },
+  {
+    "id": 744,
+    "word": "approval",
+    "meaning": "賛成する・承認するの・賛成する・承認する的な"
+  },
+  {
+    "id": 745,
+    "word": "contain",
+    "meaning": "含む"
+  },
+  {
+    "id": 746,
+    "word": "document",
+    "meaning": "文書"
+  },
+  {
+    "id": 747,
+    "word": "employee",
+    "meaning": "従業員"
+  },
+  {
+    "id": 748,
+    "word": "engineer",
+    "meaning": "エンジンこと・エンジンに関するもの"
+  },
+  {
+    "id": 749,
+    "word": "inner",
+    "meaning": "内側の"
+  },
+  {
+    "id": 750,
+    "word": "neighborhood",
+    "meaning": "近所"
+  },
+  {
+    "id": 751,
+    "word": "operate",
+    "meaning": "操作・手術"
+  },
+  {
+    "id": 752,
+    "word": "permission",
+    "meaning": "許可"
+  },
+  {
+    "id": 753,
+    "word": "tradition",
+    "meaning": "伝統"
+  },
+  {
+    "id": 754,
+    "word": "celebrate",
+    "meaning": "祝う"
+  },
+  {
+    "id": 755,
+    "word": "coal",
+    "meaning": "石炭"
+  },
+  {
+    "id": 756,
+    "word": "criticism",
+    "meaning": "重要な・批判的なこと・重要な・批判的なに関するもの"
+  },
+  {
+    "id": 757,
+    "word": "effectively",
+    "meaning": "効果的なように"
+  },
+  {
+    "id": 758,
+    "word": "historic",
+    "meaning": "歴史的なの・歴史的な的な"
+  },
+  {
+    "id": 759,
+    "word": "improvement",
+    "meaning": "改善"
+  },
+  {
+    "id": 760,
+    "word": "philosophy",
+    "meaning": "哲学"
+  },
+  {
+    "id": 761,
+    "word": "settlement",
+    "meaning": "解決・居住地"
+  },
+  {
+    "id": 762,
+    "word": "universal",
+    "meaning": "宇宙の・宇宙的な"
+  },
+  {
+    "id": 763,
+    "word": "consistent",
+    "meaning": "成り立つの・成り立つ的な"
+  },
+  {
+    "id": 764,
+    "word": "earn",
+    "meaning": "稼ぐ"
+  },
+  {
+    "id": 765,
+    "word": "ignore",
+    "meaning": "無視する"
+  },
+  {
+    "id": 766,
+    "word": "naturally",
+    "meaning": "自然・本質ように"
+  },
+  {
+    "id": 767,
+    "word": "partnership",
+    "meaning": "協力関係"
+  },
+  {
+    "id": 768,
+    "word": "practical",
+    "meaning": "実用的な"
+  },
+  {
+    "id": 769,
+    "word": "relative",
+    "meaning": "相対的な・親類の"
+  },
+  {
+    "id": 770,
+    "word": "harm",
+    "meaning": "害する"
+  },
+  {
+    "id": 771,
+    "word": "household",
+    "meaning": "家庭"
+  },
+  {
+    "id": 772,
+    "word": "immigration",
+    "meaning": "移民"
+  },
+  {
+    "id": 773,
+    "word": "impressive",
+    "meaning": "印象の・印象的な"
+  },
+  {
+    "id": 774,
+    "word": "membership",
+    "meaning": "会員であること"
+  },
+  {
+    "id": 775,
+    "word": "occur",
+    "meaning": "起こる"
+  },
+  {
+    "id": 776,
+    "word": "proposal",
+    "meaning": "提案"
+  },
+  {
+    "id": 777,
+    "word": "recognition",
+    "meaning": "認識"
+  },
+  {
+    "id": 778,
+    "word": "reputation",
+    "meaning": "評判"
+  },
+  {
+    "id": 779,
+    "word": "technique",
+    "meaning": "技術・方法"
+  },
+  {
+    "id": 780,
+    "word": "argue",
+    "meaning": "主張する・議論する"
+  },
+  {
+    "id": 781,
+    "word": "assessment",
+    "meaning": "評価すること・評価するに関するもの"
+  },
+  {
+    "id": 782,
+    "word": "atmosphere",
+    "meaning": "大気・雰囲気"
+  },
+  {
+    "id": 783,
+    "word": "belief",
+    "meaning": "信念"
+  },
+  {
+    "id": 784,
+    "word": "carefully",
+    "meaning": "気にかけるように"
+  },
+  {
+    "id": 785,
+    "word": "element",
+    "meaning": "要素"
+  },
+  {
+    "id": 786,
+    "word": "establish",
+    "meaning": "設立・施設"
+  },
+  {
+    "id": 787,
+    "word": "poverty",
+    "meaning": "貧困"
+  },
+  {
+    "id": 788,
+    "word": "transition",
+    "meaning": "移行"
+  },
+  {
+    "id": 789,
+    "word": "administrative",
+    "meaning": "管理・行政の・管理・行政的な"
+  },
+  {
+    "id": 790,
+    "word": "anxiety",
+    "meaning": "不安"
+  },
+  {
+    "id": 791,
+    "word": "charity",
+    "meaning": "慈善"
+  },
+  {
+    "id": 792,
+    "word": "compare",
+    "meaning": "比較する"
+  },
+  {
+    "id": 793,
+    "word": "discovery",
+    "meaning": "発見"
+  },
+  {
+    "id": 794,
+    "word": "encourage",
+    "meaning": "励ます"
+  },
+  {
+    "id": 795,
+    "word": "formal",
+    "meaning": "正式な"
+  },
+  {
+    "id": 796,
+    "word": "mystery",
+    "meaning": "謎"
+  },
+  {
+    "id": 797,
+    "word": "publication",
+    "meaning": "出版物・発表"
+  },
+  {
+    "id": 798,
+    "word": "refer",
+    "meaning": "参照・言及こと・参照・言及に関するもの"
+  },
+  {
+    "id": 799,
+    "word": "select",
+    "meaning": "選択"
+  },
+  {
+    "id": 800,
+    "word": "successfully",
+    "meaning": "成功したように"
+  },
+  {
+    "id": 801,
+    "word": "suffer",
+    "meaning": "苦しむ"
+  },
+  {
+    "id": 802,
+    "word": "arrival",
+    "meaning": "到着"
+  },
+  {
+    "id": 803,
+    "word": "awareness",
+    "meaning": "気づいていること・気づいているに関するもの"
+  },
+  {
+    "id": 804,
+    "word": "explanation",
+    "meaning": "説明"
+  },
+  {
+    "id": 805,
+    "word": "fiction",
+    "meaning": "小説・作り話"
+  },
+  {
+    "id": 806,
+    "word": "happiness",
+    "meaning": "幸せなこと・幸せなに関するもの"
+  },
+  {
+    "id": 807,
+    "word": "ideal",
+    "meaning": "理想的な"
+  },
+  {
+    "id": 808,
+    "word": "mood",
+    "meaning": "気分"
+  },
+  {
+    "id": 809,
+    "word": "producer",
+    "meaning": "生産すること・生産するに関するもの"
+  },
+  {
+    "id": 810,
+    "word": "confident",
+    "meaning": "自信・信頼の・自信・信頼的な"
+  },
+  {
+    "id": 811,
+    "word": "custom",
+    "meaning": "客"
+  },
+  {
+    "id": 812,
+    "word": "electricity",
+    "meaning": "電気"
+  },
+  {
+    "id": 813,
+    "word": "helpful",
+    "meaning": "助けるの・助ける的な"
+  },
+  {
+    "id": 814,
+    "word": "reveal",
+    "meaning": "明らかにする"
+  },
+  {
+    "id": 815,
+    "word": "architecture",
+    "meaning": "建築"
+  },
+  {
+    "id": 816,
+    "word": "assist",
+    "meaning": "助手こと・助手に関するもの"
+  },
+  {
+    "id": 817,
+    "word": "ceremony",
+    "meaning": "式典"
+  },
+  {
+    "id": 818,
+    "word": "designer",
+    "meaning": "設計すること・設計するに関するもの"
+  },
+  {
+    "id": 819,
+    "word": "economics",
+    "meaning": "経済の"
+  },
+  {
+    "id": 820,
+    "word": "efficient",
+    "meaning": "効率の・効率的な"
+  },
+  {
+    "id": 821,
+    "word": "electrical",
+    "meaning": "電気の・電気的な"
+  },
+  {
+    "id": 822,
+    "word": "essentially",
+    "meaning": "不可欠なように"
+  },
+  {
+    "id": 823,
+    "word": "establishment",
+    "meaning": "設立・施設"
+  },
+  {
+    "id": 824,
+    "word": "ordinary",
+    "meaning": "普通の"
+  },
+  {
+    "id": 825,
+    "word": "participate",
+    "meaning": "参加者"
+  },
+  {
+    "id": 826,
+    "word": "skill",
+    "meaning": "技能"
+  },
+  {
+    "id": 827,
+    "word": "solve",
+    "meaning": "解く"
+  },
+  {
+    "id": 828,
+    "word": "stomach",
+    "meaning": "胃"
+  },
+  {
+    "id": 829,
+    "word": "aspect",
+    "meaning": "側面"
+  },
+  {
+    "id": 830,
+    "word": "comfort",
+    "meaning": "慰める"
+  },
+  {
+    "id": 831,
+    "word": "illness",
+    "meaning": "病気"
+  },
+  {
+    "id": 832,
+    "word": "institution",
+    "meaning": "制度・機関"
+  },
+  {
+    "id": 833,
+    "word": "memorial",
+    "meaning": "記憶の・記憶的な"
+  },
+  {
+    "id": 834,
+    "word": "promotion",
+    "meaning": "促進する・昇進させること・促進する・昇進させるに関するもの"
+  },
+  {
+    "id": 835,
+    "word": "conclusion",
+    "meaning": "結論"
+  },
+  {
+    "id": 836,
+    "word": "confirm",
+    "meaning": "確認する"
+  },
+  {
+    "id": 837,
+    "word": "decline",
+    "meaning": "低下する・断る"
+  },
+  {
+    "id": 838,
+    "word": "delay",
+    "meaning": "遅らせる"
+  },
+  {
+    "id": 839,
+    "word": "desert",
+    "meaning": "砂漠・見捨てる"
+  },
+  {
+    "id": 840,
+    "word": "obtain",
+    "meaning": "得る"
+  },
+  {
+    "id": 841,
+    "word": "organic",
+    "meaning": "組織の・組織的な"
+  },
+  {
+    "id": 842,
+    "word": "sudden",
+    "meaning": "突然の"
+  },
+  {
+    "id": 843,
+    "word": "abroad",
+    "meaning": "海外へ"
+  },
+  {
+    "id": 844,
+    "word": "associate",
+    "meaning": "関連づける"
+  },
+  {
+    "id": 845,
+    "word": "citizen",
+    "meaning": "市民"
+  },
+  {
+    "id": 846,
+    "word": "compete",
+    "meaning": "競争する"
+  },
+  {
+    "id": 847,
+    "word": "critics",
+    "meaning": "重要な・批判的な"
+  },
+  {
+    "id": 848,
+    "word": "disaster",
+    "meaning": "災害"
+  },
+  {
+    "id": 849,
+    "word": "fitness",
+    "meaning": "合うこと・合うに関するもの"
+  },
+  {
+    "id": 850,
+    "word": "friendship",
+    "meaning": "友情"
+  },
+  {
+    "id": 851,
+    "word": "physics",
+    "meaning": "身体の・物理的な"
+  },
+  {
+    "id": 852,
+    "word": "reduction",
+    "meaning": "減少"
+  },
+  {
+    "id": 853,
+    "word": "reflect",
+    "meaning": "反映・熟考"
+  },
+  {
+    "id": 854,
+    "word": "refuse",
+    "meaning": "拒む"
+  },
+  {
+    "id": 855,
+    "word": "resource",
+    "meaning": "資源"
+  },
+  {
+    "id": 856,
+    "word": "translation",
+    "meaning": "翻訳"
+  },
+  {
+    "id": 857,
+    "word": "visible",
+    "meaning": "目に見える"
+  },
+  {
+    "id": 858,
+    "word": "adds",
+    "meaning": "加える"
+  },
+  {
+    "id": 859,
+    "word": "angle",
+    "meaning": "角度・観点"
+  },
+  {
+    "id": 860,
+    "word": "arrive",
+    "meaning": "到着の・到着的な"
+  },
+  {
+    "id": 861,
+    "word": "connect",
+    "meaning": "つながり"
+  },
+  {
+    "id": 862,
+    "word": "efficiency",
+    "meaning": "効率"
+  },
+  {
+    "id": 863,
+    "word": "experiment",
+    "meaning": "実験"
+  },
+  {
+    "id": 864,
+    "word": "journalist",
+    "meaning": "記者"
+  },
+  {
+    "id": 865,
+    "word": "occasion",
+    "meaning": "場合・機会"
+  },
+  {
+    "id": 866,
+    "word": "passenger",
+    "meaning": "乗客"
+  },
+  {
+    "id": 867,
+    "word": "rapid",
+    "meaning": "急速な"
+  },
+  {
+    "id": 868,
+    "word": "resident",
+    "meaning": "住民"
+  },
+  {
+    "id": 869,
+    "word": "suitable",
+    "meaning": "適した"
+  },
+  {
+    "id": 870,
+    "word": "agriculture",
+    "meaning": "農業"
+  },
+  {
+    "id": 871,
+    "word": "collect",
+    "meaning": "集める"
+  },
+  {
+    "id": 872,
+    "word": "commerce",
+    "meaning": "商業"
+  },
+  {
+    "id": 873,
+    "word": "introduce",
+    "meaning": "紹介する・導入する"
+  },
+  {
+    "id": 874,
+    "word": "monitor",
+    "meaning": "監視する・画面"
+  },
+  {
+    "id": 875,
+    "word": "remind",
+    "meaning": "再び「心」"
+  },
+  {
+    "id": 876,
+    "word": "routine",
+    "meaning": "日課"
+  },
+  {
+    "id": 877,
+    "word": "survival",
+    "meaning": "生存"
+  },
+  {
+    "id": 878,
+    "word": "achievement",
+    "meaning": "達成すること・達成するに関するもの"
+  },
+  {
+    "id": 879,
+    "word": "automatic",
+    "meaning": "自動の"
+  },
+  {
+    "id": 880,
+    "word": "engage",
+    "meaning": "従事する・引きつける"
+  },
+  {
+    "id": 881,
+    "word": "fate",
+    "meaning": "運命"
+  },
+  {
+    "id": 882,
+    "word": "gene",
+    "meaning": "遺伝子"
+  },
+  {
+    "id": 883,
+    "word": "headquarters",
+    "meaning": "本部"
+  },
+  {
+    "id": 884,
+    "word": "heritage",
+    "meaning": "遺産"
+  },
+  {
+    "id": 885,
+    "word": "landscape",
+    "meaning": "風景"
+  },
+  {
+    "id": 886,
+    "word": "regard",
+    "meaning": "見なす"
+  },
+  {
+    "id": 887,
+    "word": "residence",
+    "meaning": "住民こと・住民に関するもの"
+  },
+  {
+    "id": 888,
+    "word": "exception",
+    "meaning": "例外"
+  },
+  {
+    "id": 889,
+    "word": "expand",
+    "meaning": "拡大する"
+  },
+  {
+    "id": 890,
+    "word": "impression",
+    "meaning": "印象"
+  },
+  {
+    "id": 891,
+    "word": "indicate",
+    "meaning": "示す"
+  },
+  {
+    "id": 892,
+    "word": "removal",
+    "meaning": "取り除くの・取り除く的な"
+  },
+  {
+    "id": 893,
+    "word": "absence",
+    "meaning": "不在・欠如"
+  },
+  {
+    "id": 894,
+    "word": "agricultural",
+    "meaning": "農業の・農業的な"
+  },
+  {
+    "id": 895,
+    "word": "contribute",
+    "meaning": "貢献"
+  },
+  {
+    "id": 896,
+    "word": "contribution",
+    "meaning": "貢献"
+  },
+  {
+    "id": 897,
+    "word": "extend",
+    "meaning": "伸ばす"
+  },
+  {
+    "id": 898,
+    "word": "flood",
+    "meaning": "洪水・殺到する"
+  },
+  {
+    "id": 899,
+    "word": "principle",
+    "meaning": "原理・主義"
+  },
+  {
+    "id": 900,
+    "word": "progressive",
+    "meaning": "進歩の・進歩的な"
+  },
+  {
+    "id": 901,
+    "word": "representation",
+    "meaning": "再び「提示する」"
+  },
+  {
+    "id": 902,
+    "word": "conservation",
+    "meaning": "保護・保存"
+  },
+  {
+    "id": 903,
+    "word": "constitutional",
+    "meaning": "憲法・構成の・憲法・構成的な"
+  },
+  {
+    "id": 904,
+    "word": "genius",
+    "meaning": "天才"
+  },
+  {
+    "id": 905,
+    "word": "participation",
+    "meaning": "参加者こと・参加者に関するもの"
+  },
+  {
+    "id": 906,
+    "word": "apparent",
+    "meaning": "明らかな"
+  },
+  {
+    "id": 907,
+    "word": "component",
+    "meaning": "構成要素"
+  },
+  {
+    "id": 908,
+    "word": "courage",
+    "meaning": "勇気"
+  },
+  {
+    "id": 909,
+    "word": "diversity",
+    "meaning": "多様性"
+  },
+  {
+    "id": 910,
+    "word": "humanity",
+    "meaning": "人間のこと・人間のに関するもの"
+  },
+  {
+    "id": 911,
+    "word": "invest",
+    "meaning": "投資"
+  },
+  {
+    "id": 912,
+    "word": "operator",
+    "meaning": "操作・手術こと・操作・手術に関するもの"
+  },
+  {
+    "id": 913,
+    "word": "preparation",
+    "meaning": "準備"
+  },
+  {
+    "id": 914,
+    "word": "announcement",
+    "meaning": "発表すること・発表するに関するもの"
+  },
+  {
+    "id": 915,
+    "word": "biological",
+    "meaning": "生物学の・生物学的な"
+  },
+  {
+    "id": 916,
+    "word": "define",
+    "meaning": "定義する"
+  },
+  {
+    "id": 917,
+    "word": "discrimination",
+    "meaning": "反対・否定「犯罪者・犯罪の」"
+  },
+  {
+    "id": 918,
+    "word": "disorder",
+    "meaning": "反対・否定「順序・命令」"
+  },
+  {
+    "id": 919,
+    "word": "engagement",
+    "meaning": "従事する・引きつけること・従事する・引きつけるに関するもの"
+  },
+  {
+    "id": 920,
+    "word": "explore",
+    "meaning": "探検する・調査する"
+  },
+  {
+    "id": 921,
+    "word": "investigate",
+    "meaning": "調査"
+  },
+  {
+    "id": 922,
+    "word": "presentation",
+    "meaning": "提示すること・提示するに関するもの"
+  },
+  {
+    "id": 923,
+    "word": "psychology",
+    "meaning": "心理学"
+  },
+  {
+    "id": 924,
+    "word": "relation",
+    "meaning": "関係"
+  },
+  {
+    "id": 925,
+    "word": "unlikely",
+    "meaning": "不・非「ありそうな」"
+  },
+  {
+    "id": 926,
+    "word": "affair",
+    "meaning": "事柄・出来事"
+  },
+  {
+    "id": 927,
+    "word": "collective",
+    "meaning": "集めるの・集める的な"
+  },
+  {
+    "id": 928,
+    "word": "cooperation",
+    "meaning": "協力すること・協力するに関するもの"
+  },
+  {
+    "id": 929,
+    "word": "involvement",
+    "meaning": "巻き込む・含むこと・巻き込む・含むに関するもの"
+  },
+  {
+    "id": 930,
+    "word": "physically",
+    "meaning": "身体の・物理的なように"
+  },
+  {
+    "id": 931,
+    "word": "celebration",
+    "meaning": "祝うこと・祝うに関するもの"
+  },
+  {
+    "id": 932,
+    "word": "celebrity",
+    "meaning": "祝うこと・祝うに関するもの"
+  },
+  {
+    "id": 933,
+    "word": "educated",
+    "meaning": "教育された・教育した"
+  },
+  {
+    "id": 934,
+    "word": "estimate",
+    "meaning": "見積もる"
+  },
+  {
+    "id": 935,
+    "word": "intelligent",
+    "meaning": "知的な"
+  },
+  {
+    "id": 936,
+    "word": "interaction",
+    "meaning": "相互作用"
+  },
+  {
+    "id": 937,
+    "word": "rely",
+    "meaning": "頼る"
+  },
+  {
+    "id": 938,
+    "word": "alarm",
+    "meaning": "警報・不安"
+  },
+  {
+    "id": 939,
+    "word": "consideration",
+    "meaning": "考慮"
+  },
+  {
+    "id": 940,
+    "word": "dependent",
+    "meaning": "依存している"
+  },
+  {
+    "id": 941,
+    "word": "involve",
+    "meaning": "巻き込む・含む"
+  },
+  {
+    "id": 942,
+    "word": "photographer",
+    "meaning": "写真こと・写真に関するもの"
+  },
+  {
+    "id": 943,
+    "word": "prevention",
+    "meaning": "防ぐこと・防ぐに関するもの"
+  },
+  {
+    "id": 944,
+    "word": "volunteer",
+    "meaning": "ボランティア・志願する"
+  },
+  {
+    "id": 945,
+    "word": "acceptable",
+    "meaning": "受け入れるの・受け入れる的な"
+  },
+  {
+    "id": 946,
+    "word": "concentration",
+    "meaning": "集中"
+  },
+  {
+    "id": 947,
+    "word": "fits",
+    "meaning": "合う"
+  },
+  {
+    "id": 948,
+    "word": "frequent",
+    "meaning": "頻繁な"
+  },
+  {
+    "id": 949,
+    "word": "overcome",
+    "meaning": "克服する"
+  },
+  {
+    "id": 950,
+    "word": "passage",
+    "meaning": "一節・通路"
+  },
+  {
+    "id": 951,
+    "word": "psychological",
+    "meaning": "心理学の・心理学的な"
+  },
+  {
+    "id": 952,
+    "word": "anime",
+    "meaning": "動物"
+  },
+  {
+    "id": 953,
+    "word": "announce",
+    "meaning": "発表する"
+  },
+  {
+    "id": 954,
+    "word": "breathe",
+    "meaning": "呼吸する"
+  },
+  {
+    "id": 955,
+    "word": "classical",
+    "meaning": "古典的なの・古典的な的な"
+  },
+  {
+    "id": 956,
+    "word": "cooper",
+    "meaning": "協力すること・協力するに関するもの"
+  },
+  {
+    "id": 957,
+    "word": "examination",
+    "meaning": "試験・調査"
+  },
+  {
+    "id": 958,
+    "word": "instrument",
+    "meaning": "器具・楽器"
+  },
+  {
+    "id": 959,
+    "word": "pursue",
+    "meaning": "追求する"
+  },
+  {
+    "id": 960,
+    "word": "requirement",
+    "meaning": "必要条件"
+  },
+  {
+    "id": 961,
+    "word": "aids",
+    "meaning": "援助する・援助"
+  },
+  {
+    "id": 962,
+    "word": "arrangement",
+    "meaning": "整えること・整えるに関するもの"
+  },
+  {
+    "id": 963,
+    "word": "considerable",
+    "meaning": "考慮の・考慮的な"
+  },
+  {
+    "id": 964,
+    "word": "enormous",
+    "meaning": "巨大な"
+  },
+  {
+    "id": 965,
+    "word": "vary",
+    "meaning": "変わる・変える"
+  },
+  {
+    "id": 966,
+    "word": "consistently",
+    "meaning": "成り立つように"
+  },
+  {
+    "id": 967,
+    "word": "conversion",
+    "meaning": "会話こと・会話に関するもの"
+  },
+  {
+    "id": 968,
+    "word": "destination",
+    "meaning": "目的地"
+  },
+  {
+    "id": 969,
+    "word": "diverse",
+    "meaning": "多様性"
+  },
+  {
+    "id": 970,
+    "word": "gather",
+    "meaning": "集める"
+  },
+  {
+    "id": 971,
+    "word": "habit",
+    "meaning": "習慣"
+  },
+  {
+    "id": 972,
+    "word": "popularity",
+    "meaning": "人気のあること・人気のあるに関するもの"
+  },
+  {
+    "id": 973,
+    "word": "relate",
+    "meaning": "関係"
+  },
+  {
+    "id": 974,
+    "word": "wound",
+    "meaning": "傷・傷つける"
+  },
+  {
+    "id": 975,
+    "word": "burden",
+    "meaning": "負担"
+  },
+  {
+    "id": 976,
+    "word": "complain",
+    "meaning": "不平を言う"
+  },
+  {
+    "id": 977,
+    "word": "differently",
+    "meaning": "違いように"
+  },
+  {
+    "id": 978,
+    "word": "expense",
+    "meaning": "高価な"
+  },
+  {
+    "id": 979,
+    "word": "photograph",
+    "meaning": "写真"
+  },
+  {
+    "id": 980,
+    "word": "suggestion",
+    "meaning": "提案する・示唆すること・提案する・示唆するに関するもの"
+  },
+  {
+    "id": 981,
+    "word": "affordable",
+    "meaning": "余裕があるの・余裕がある的な"
+  },
+  {
+    "id": 982,
+    "word": "biology",
+    "meaning": "生物学"
+  },
+  {
+    "id": 983,
+    "word": "completion",
+    "meaning": "完成すること・完成するに関するもの"
+  },
+  {
+    "id": 984,
+    "word": "employer",
+    "meaning": "雇用こと・雇用に関するもの"
+  },
+  {
+    "id": 985,
+    "word": "generate",
+    "meaning": "世代"
+  },
+  {
+    "id": 986,
+    "word": "imagination",
+    "meaning": "想像すること・想像するに関するもの"
+  },
+  {
+    "id": 987,
+    "word": "integration",
+    "meaning": "統合すること・統合するに関するもの"
+  },
+  {
+    "id": 988,
+    "word": "integrity",
+    "meaning": "統合すること・統合するに関するもの"
+  },
+  {
+    "id": 989,
+    "word": "motivation",
+    "meaning": "動機づけること・動機づけるに関するもの"
+  },
+  {
+    "id": 990,
+    "word": "permit",
+    "meaning": "許可する"
+  },
+  {
+    "id": 991,
+    "word": "productive",
+    "meaning": "製品の・製品的な"
+  },
+  {
+    "id": 992,
+    "word": "safely",
+    "meaning": "安全なように"
+  },
+  {
+    "id": 993,
+    "word": "unemployment",
+    "meaning": "不・非「雇用」"
+  },
+  {
+    "id": 994,
+    "word": "aims",
+    "meaning": "目指す"
+  },
+  {
+    "id": 995,
+    "word": "continuous",
+    "meaning": "続けるの・続ける的な"
+  },
+  {
+    "id": 996,
+    "word": "disability",
+    "meaning": "反対・否定「能力」"
+  },
+  {
+    "id": 997,
+    "word": "evaluation",
+    "meaning": "評価すること・評価するに関するもの"
+  },
+  {
+    "id": 998,
+    "word": "farming",
+    "meaning": "農業"
+  },
+  {
+    "id": 999,
+    "word": "gravity",
+    "meaning": "重力・重大さ"
+  },
+  {
+    "id": 1000,
+    "word": "identical",
+    "meaning": "身元・同一性の・身元・同一性的な"
+  },
+  {
+    "id": 1001,
+    "word": "legally",
+    "meaning": "法律のように"
+  },
+  {
+    "id": 1002,
+    "word": "manufacturer",
+    "meaning": "製造業者"
+  },
+  {
+    "id": 1003,
+    "word": "operational",
+    "meaning": "操作・手術の・操作・手術的な"
+  },
+  {
+    "id": 1004,
+    "word": "owns",
+    "meaning": "所有する"
+  },
+  {
+    "id": 1005,
+    "word": "transformation",
+    "meaning": "変えること・変えるに関するもの"
+  },
+  {
+    "id": 1006,
+    "word": "additionally",
+    "meaning": "追加のように"
+  },
+  {
+    "id": 1007,
+    "word": "attract",
+    "meaning": "引きつける"
+  },
+  {
+    "id": 1008,
+    "word": "communicate",
+    "meaning": "伝達"
+  },
+  {
+    "id": 1009,
+    "word": "demonstrate",
+    "meaning": "実演・証明"
+  },
+  {
+    "id": 1010,
+    "word": "depend",
+    "meaning": "依存している"
+  },
+  {
+    "id": 1011,
+    "word": "developer",
+    "meaning": "発展こと・発展に関するもの"
+  },
+  {
+    "id": 1012,
+    "word": "generous",
+    "meaning": "世代の・世代的な"
+  },
+  {
+    "id": 1013,
+    "word": "mentally",
+    "meaning": "精神のように"
+  },
+  {
+    "id": 1014,
+    "word": "occupation",
+    "meaning": "職業・占領"
+  },
+  {
+    "id": 1015,
+    "word": "patience",
+    "meaning": "忍耐"
+  },
+  {
+    "id": 1016,
+    "word": "pollution",
+    "meaning": "汚染"
+  },
+  {
+    "id": 1017,
+    "word": "precisely",
+    "meaning": "正確なように"
+  },
+  {
+    "id": 1018,
+    "word": "transit",
+    "meaning": "移行"
+  },
+  {
+    "id": 1019,
+    "word": "adopt",
+    "meaning": "採用する"
+  },
+  {
+    "id": 1020,
+    "word": "confusion",
+    "meaning": "混乱"
+  },
+  {
+    "id": 1021,
+    "word": "emotion",
+    "meaning": "感情"
+  },
+  {
+    "id": 1022,
+    "word": "emphasis",
+    "meaning": "強調"
+  },
+  {
+    "id": 1023,
+    "word": "exploration",
+    "meaning": "探検する・調査すること・探検する・調査するに関するもの"
+  },
+  {
+    "id": 1024,
+    "word": "practically",
+    "meaning": "実用的なように"
+  },
+  {
+    "id": 1025,
+    "word": "uncomfortable",
+    "meaning": "不・非「慰める」"
+  },
+  {
+    "id": 1026,
+    "word": "accessible",
+    "meaning": "接近・利用するの・接近・利用する的な"
+  },
+  {
+    "id": 1027,
+    "word": "acknowledge",
+    "meaning": "認める"
+  },
+  {
+    "id": 1028,
+    "word": "animation",
+    "meaning": "動物こと・動物に関するもの"
+  },
+  {
+    "id": 1029,
+    "word": "assignment",
+    "meaning": "課題"
+  },
+  {
+    "id": 1030,
+    "word": "clue",
+    "meaning": "手がかり"
+  },
+  {
+    "id": 1031,
+    "word": "conscious",
+    "meaning": "意識している"
+  },
+  {
+    "id": 1032,
+    "word": "examine",
+    "meaning": "試験・調査"
+  },
+  {
+    "id": 1033,
+    "word": "mixture",
+    "meaning": "混合物"
+  },
+  {
+    "id": 1034,
+    "word": "structural",
+    "meaning": "構造の・構造的な"
+  },
+  {
+    "id": 1035,
+    "word": "unnecessary",
+    "meaning": "不・非「必要な」"
+  },
+  {
+    "id": 1036,
+    "word": "adoption",
+    "meaning": "採用すること・採用するに関するもの"
+  },
+  {
+    "id": 1037,
+    "word": "attendance",
+    "meaning": "出席する・注意を向けること・出席する・注意を向けるに関するもの"
+  },
+  {
+    "id": 1038,
+    "word": "colonial",
+    "meaning": "植民地の・植民地的な"
+  },
+  {
+    "id": 1039,
+    "word": "mysterious",
+    "meaning": "謎の・謎的な"
+  },
+  {
+    "id": 1040,
+    "word": "notion",
+    "meaning": "考え"
+  },
+  {
+    "id": 1041,
+    "word": "reflection",
+    "meaning": "反映・熟考"
+  },
+  {
+    "id": 1042,
+    "word": "resolve",
+    "meaning": "再び「解く」"
+  },
+  {
+    "id": 1043,
+    "word": "unfair",
+    "meaning": "不・非「公正な」"
+  },
+  {
+    "id": 1044,
+    "word": "acceptance",
+    "meaning": "受け入れること・受け入れるに関するもの"
+  },
+  {
+    "id": 1045,
+    "word": "annually",
+    "meaning": "毎年のように"
+  },
+  {
+    "id": 1046,
+    "word": "apologize",
+    "meaning": "謝る"
+  },
+  {
+    "id": 1047,
+    "word": "creature",
+    "meaning": "生き物"
+  },
+  {
+    "id": 1048,
+    "word": "determination",
+    "meaning": "決定すること・決定するに関するもの"
+  },
+  {
+    "id": 1049,
+    "word": "react",
+    "meaning": "反応する"
+  },
+  {
+    "id": 1050,
+    "word": "satisfaction",
+    "meaning": "満足"
+  },
+  {
+    "id": 1051,
+    "word": "barrier",
+    "meaning": "障壁"
+  },
+  {
+    "id": 1052,
+    "word": "convenient",
+    "meaning": "便利な"
+  },
+  {
+    "id": 1053,
+    "word": "earthquake",
+    "meaning": "地震"
+  },
+  {
+    "id": 1054,
+    "word": "elderly",
+    "meaning": "年配の"
+  },
+  {
+    "id": 1055,
+    "word": "inform",
+    "meaning": "情報"
+  },
+  {
+    "id": 1056,
+    "word": "medication",
+    "meaning": "医学のこと・医学のに関するもの"
+  },
+  {
+    "id": 1057,
+    "word": "productivity",
+    "meaning": "製品こと・製品に関するもの"
+  },
+  {
+    "id": 1058,
+    "word": "abstract",
+    "meaning": "抽象的な"
+  },
+  {
+    "id": 1059,
+    "word": "accent",
+    "meaning": "アクセント・強調"
+  },
+  {
+    "id": 1060,
+    "word": "instruction",
+    "meaning": "指示・教育"
+  },
+  {
+    "id": 1061,
+    "word": "justify",
+    "meaning": "正当化する"
+  },
+  {
+    "id": 1062,
+    "word": "lecture",
+    "meaning": "講義"
+  },
+  {
+    "id": 1063,
+    "word": "organ",
+    "meaning": "組織"
+  },
+  {
+    "id": 1064,
+    "word": "acquire",
+    "meaning": "獲得する"
+  },
+  {
+    "id": 1065,
+    "word": "availability",
+    "meaning": "利用できること・利用できるに関するもの"
+  },
+  {
+    "id": 1066,
+    "word": "boundary",
+    "meaning": "境界"
+  },
+  {
+    "id": 1067,
+    "word": "combine",
+    "meaning": "組み合わせ"
+  },
+  {
+    "id": 1068,
+    "word": "companion",
+    "meaning": "仲間"
+  },
+  {
+    "id": 1069,
+    "word": "consultant",
+    "meaning": "相談するの・相談する的な"
+  },
+  {
+    "id": 1070,
+    "word": "controller",
+    "meaning": "支配する・管理すること・支配する・管理するに関するもの"
+  },
+  {
+    "id": 1071,
+    "word": "goodness",
+    "meaning": "商品こと・商品に関するもの"
+  },
+  {
+    "id": 1072,
+    "word": "mere",
+    "meaning": "単に"
+  },
+  {
+    "id": 1073,
+    "word": "observation",
+    "meaning": "観察"
+  },
+  {
+    "id": 1074,
+    "word": "phenomenon",
+    "meaning": "現象"
+  },
+  {
+    "id": 1075,
+    "word": "precise",
+    "meaning": "正確な"
+  },
+  {
+    "id": 1076,
+    "word": "profession",
+    "meaning": "職業"
+  },
+  {
+    "id": 1077,
+    "word": "protective",
+    "meaning": "保護の・保護的な"
+  },
+  {
+    "id": 1078,
+    "word": "publisher",
+    "meaning": "出版すること・出版するに関するもの"
+  },
+  {
+    "id": 1079,
+    "word": "retreat",
+    "meaning": "再び「扱う・治療する」"
+  },
+  {
+    "id": 1080,
+    "word": "separation",
+    "meaning": "分けること・分けるに関するもの"
+  },
+  {
+    "id": 1081,
+    "word": "skilled",
+    "meaning": "技能された・技能した"
+  },
+  {
+    "id": 1082,
+    "word": "athletic",
+    "meaning": "運動選手の・運動選手的な"
+  },
+  {
+    "id": 1083,
+    "word": "colony",
+    "meaning": "植民地"
+  },
+  {
+    "id": 1084,
+    "word": "divide",
+    "meaning": "分ける"
+  },
+  {
+    "id": 1085,
+    "word": "journalism",
+    "meaning": "日誌・専門誌こと・日誌・専門誌に関するもの"
+  },
+  {
+    "id": 1086,
+    "word": "alternate",
+    "meaning": "代替の・選択肢"
+  },
+  {
+    "id": 1087,
+    "word": "athlete",
+    "meaning": "運動選手"
+  },
+  {
+    "id": 1088,
+    "word": "attraction",
+    "meaning": "引きつけること・引きつけるに関するもの"
+  },
+  {
+    "id": 1089,
+    "word": "generic",
+    "meaning": "世代の・世代的な"
+  },
+  {
+    "id": 1090,
+    "word": "locally",
+    "meaning": "地元のように"
+  },
+  {
+    "id": 1091,
+    "word": "overview",
+    "meaning": "過度に「見る・見解」"
+  },
+  {
+    "id": 1092,
+    "word": "preference",
+    "meaning": "好み"
+  },
+  {
+    "id": 1093,
+    "word": "import",
+    "meaning": "重要性"
+  },
+  {
+    "id": 1094,
+    "word": "provider",
+    "meaning": "提供すること・提供するに関するもの"
+  },
+  {
+    "id": 1095,
+    "word": "publish",
+    "meaning": "出版する"
+  },
+  {
+    "id": 1096,
+    "word": "technically",
+    "meaning": "技術的なように"
+  },
+  {
+    "id": 1097,
+    "word": "anxious",
+    "meaning": "不安な"
+  },
+  {
+    "id": 1098,
+    "word": "disagree",
+    "meaning": "反対・否定「同意する」"
+  },
+  {
+    "id": 1099,
+    "word": "disappear",
+    "meaning": "反対・否定「外見・出現」"
+  },
+  {
+    "id": 1100,
+    "word": "governance",
+    "meaning": "政府こと・政府に関するもの"
+  },
+  {
+    "id": 1101,
+    "word": "intend",
+    "meaning": "意図する"
+  },
+  {
+    "id": 1102,
+    "word": "invisible",
+    "meaning": "不・非「目に見える」"
+  },
+  {
+    "id": 1103,
+    "word": "receiver",
+    "meaning": "受け取ること・受け取るに関するもの"
+  },
+  {
+    "id": 1104,
+    "word": "recommendation",
+    "meaning": "推薦"
+  },
+  {
+    "id": 1105,
+    "word": "statue",
+    "meaning": "地位・状態"
+  },
+  {
+    "id": 1106,
+    "word": "approve",
+    "meaning": "賛成する・承認する"
+  },
+  {
+    "id": 1107,
+    "word": "beneficial",
+    "meaning": "有益な"
+  },
+  {
+    "id": 1108,
+    "word": "comparable",
+    "meaning": "比較するの・比較する的な"
+  },
+  {
+    "id": 1109,
+    "word": "confirmation",
+    "meaning": "確認すること・確認するに関するもの"
+  },
+  {
+    "id": 1110,
+    "word": "historically",
+    "meaning": "歴史的なように"
+  },
+  {
+    "id": 1111,
+    "word": "predict",
+    "meaning": "予測する"
+  },
+  {
+    "id": 1112,
+    "word": "separately",
+    "meaning": "分けるように"
+  },
+  {
+    "id": 1113,
+    "word": "adjust",
+    "meaning": "調整する"
+  },
+  {
+    "id": 1114,
+    "word": "administrator",
+    "meaning": "管理・行政こと・管理・行政に関するもの"
+  },
+  {
+    "id": 1115,
+    "word": "assess",
+    "meaning": "評価する"
+  },
+  {
+    "id": 1116,
+    "word": "capability",
+    "meaning": "能力があること・能力があるに関するもの"
+  },
+  {
+    "id": 1117,
+    "word": "concentrate",
+    "meaning": "集中"
+  },
+  {
+    "id": 1118,
+    "word": "consequence",
+    "meaning": "結果"
+  },
+  {
+    "id": 1119,
+    "word": "continent",
+    "meaning": "大陸"
+  },
+  {
+    "id": 1120,
+    "word": "excellence",
+    "meaning": "優れたこと・優れたに関するもの"
+  },
+  {
+    "id": 1121,
+    "word": "supporter",
+    "meaning": "支える・支持すること・支える・支持するに関するもの"
+  },
+  {
+    "id": 1122,
+    "word": "accommodation",
+    "meaning": "宿泊設備・適応"
+  },
+  {
+    "id": 1123,
+    "word": "demonstration",
+    "meaning": "実演・証明"
+  },
+  {
+    "id": 1124,
+    "word": "independently",
+    "meaning": "独立ように"
+  },
+  {
+    "id": 1125,
+    "word": "indication",
+    "meaning": "示すこと・示すに関するもの"
+  },
+  {
+    "id": 1126,
+    "word": "interactive",
+    "meaning": "相互作用の・相互作用的な"
+  },
+  {
+    "id": 1127,
+    "word": "observe",
+    "meaning": "観察"
+  },
+  {
+    "id": 1128,
+    "word": "politically",
+    "meaning": "政治のように"
+  },
+  {
+    "id": 1129,
+    "word": "technological",
+    "meaning": "技術の・技術的な"
+  },
+  {
+    "id": 1130,
+    "word": "traditionally",
+    "meaning": "伝統ように"
+  },
+  {
+    "id": 1131,
+    "word": "unhappy",
+    "meaning": "不・非「幸せな」"
+  },
+  {
+    "id": 1132,
+    "word": "accomplish",
+    "meaning": "成し遂げる"
+  },
+  {
+    "id": 1133,
+    "word": "adequate",
+    "meaning": "十分な"
+  },
+  {
+    "id": 1134,
+    "word": "alter",
+    "meaning": "変える"
+  },
+  {
+    "id": 1135,
+    "word": "apology",
+    "meaning": "謝る"
+  },
+  {
+    "id": 1136,
+    "word": "effectiveness",
+    "meaning": "効果的なこと・効果的なに関するもの"
+  },
+  {
+    "id": 1137,
+    "word": "exceptional",
+    "meaning": "例外の・例外的な"
+  },
+  {
+    "id": 1138,
+    "word": "ignorant",
+    "meaning": "無視するの・無視する的な"
+  },
+  {
+    "id": 1139,
+    "word": "interact",
+    "meaning": "相互作用"
+  },
+  {
+    "id": 1140,
+    "word": "measurement",
+    "meaning": "測ること・測るに関するもの"
+  },
+  {
+    "id": 1141,
+    "word": "supportive",
+    "meaning": "支える・支持するの・支える・支持する的な"
+  },
+  {
+    "id": 1142,
+    "word": "cope",
+    "meaning": "対処する"
+  },
+  {
+    "id": 1143,
+    "word": "emotionally",
+    "meaning": "感情ように"
+  },
+  {
+    "id": 1144,
+    "word": "enhance",
+    "meaning": "高める"
+  },
+  {
+    "id": 1145,
+    "word": "ignorance",
+    "meaning": "無視すること・無視するに関するもの"
+  },
+  {
+    "id": 1146,
+    "word": "immigrant",
+    "meaning": "移民の・移民的な"
+  },
+  {
+    "id": 1147,
+    "word": "invention",
+    "meaning": "発明すること・発明するに関するもの"
+  },
+  {
+    "id": 1148,
+    "word": "transform",
+    "meaning": "変える"
+  },
+  {
+    "id": 1149,
+    "word": "container",
+    "meaning": "含むこと・含むに関するもの"
+  },
+  {
+    "id": 1150,
+    "word": "differ",
+    "meaning": "違いこと・違いに関するもの"
+  },
+  {
+    "id": 1151,
+    "word": "eager",
+    "meaning": "熱望している"
+  },
+  {
+    "id": 1152,
+    "word": "elect",
+    "meaning": "選挙"
+  },
+  {
+    "id": 1153,
+    "word": "insist",
+    "meaning": "主張する"
+  },
+  {
+    "id": 1154,
+    "word": "profitable",
+    "meaning": "利益の・利益的な"
+  },
+  {
+    "id": 1155,
+    "word": "reasonably",
+    "meaning": "理由ように"
+  },
+  {
+    "id": 1156,
+    "word": "abandon",
+    "meaning": "捨てる・放棄する"
+  },
+  {
+    "id": 1157,
+    "word": "accommodate",
+    "meaning": "宿泊設備・適応"
+  },
+  {
+    "id": 1158,
+    "word": "complexity",
+    "meaning": "複雑なこと・複雑なに関するもの"
+  },
+  {
+    "id": 1159,
+    "word": "consultation",
+    "meaning": "相談すること・相談するに関するもの"
+  },
+  {
+    "id": 1160,
+    "word": "convenience",
+    "meaning": "便利なこと・便利なに関するもの"
+  },
+  {
+    "id": 1161,
+    "word": "probability",
+    "meaning": "おそらくこと・おそらくに関するもの"
+  },
+  {
+    "id": 1162,
+    "word": "warn",
+    "meaning": "警告する"
+  },
+  {
+    "id": 1163,
+    "word": "adaptation",
+    "meaning": "適応させること・適応させるに関するもの"
+  },
+  {
+    "id": 1164,
+    "word": "civilization",
+    "meaning": "文明"
+  },
+  {
+    "id": 1165,
+    "word": "delicate",
+    "meaning": "繊細な"
+  },
+  {
+    "id": 1166,
+    "word": "evaluate",
+    "meaning": "評価する"
+  },
+  {
+    "id": 1167,
+    "word": "formally",
+    "meaning": "正式なように"
+  },
+  {
+    "id": 1168,
+    "word": "precision",
+    "meaning": "正確なこと・正確なに関するもの"
+  },
+  {
+    "id": 1169,
+    "word": "privately",
+    "meaning": "私的なように"
+  },
+  {
+    "id": 1170,
+    "word": "specially",
+    "meaning": "特別なように"
+  },
+  {
+    "id": 1171,
+    "word": "admiral",
+    "meaning": "賞賛するの・賞賛する的な"
+  },
+  {
+    "id": 1172,
+    "word": "arrange",
+    "meaning": "整える"
+  },
+  {
+    "id": 1173,
+    "word": "considerably",
+    "meaning": "考慮ように"
+  },
+  {
+    "id": 1174,
+    "word": "indirect",
+    "meaning": "不・非「方向・指示」"
+  },
+  {
+    "id": 1175,
+    "word": "institutional",
+    "meaning": "制度・機関の・制度・機関的な"
+  },
+  {
+    "id": 1176,
+    "word": "publicity",
+    "meaning": "出版物・発表こと・出版物・発表に関するもの"
+  },
+  {
+    "id": 1177,
+    "word": "accurately",
+    "meaning": "正確なように"
+  },
+  {
+    "id": 1178,
+    "word": "consistency",
+    "meaning": "成り立つ"
+  },
+  {
+    "id": 1179,
+    "word": "evident",
+    "meaning": "証拠の・証拠的な"
+  },
+  {
+    "id": 1180,
+    "word": "expectation",
+    "meaning": "予期すること・予期するに関するもの"
+  },
+  {
+    "id": 1181,
+    "word": "expedition",
+    "meaning": "遠征・探検"
+  },
+  {
+    "id": 1182,
+    "word": "inappropriate",
+    "meaning": "不・非「適切な」"
+  },
+  {
+    "id": 1183,
+    "word": "instrumental",
+    "meaning": "器具・楽器の・器具・楽器的な"
+  },
+  {
+    "id": 1184,
+    "word": "negotiate",
+    "meaning": "交渉"
+  },
+  {
+    "id": 1185,
+    "word": "propose",
+    "meaning": "提案"
+  },
+  {
+    "id": 1186,
+    "word": "uncertain",
+    "meaning": "不・非「確かな」"
+  },
+  {
+    "id": 1187,
+    "word": "adapt",
+    "meaning": "適応させる"
+  },
+  {
+    "id": 1188,
+    "word": "colleague",
+    "meaning": "同僚"
+  },
+  {
+    "id": 1189,
+    "word": "construct",
+    "meaning": "建設する"
+  },
+  {
+    "id": 1190,
+    "word": "financially",
+    "meaning": "財政のように"
+  },
+  {
+    "id": 1191,
+    "word": "geography",
+    "meaning": "地理"
+  },
+  {
+    "id": 1192,
+    "word": "intake",
+    "meaning": "不・非「取る・連れて行く」"
+  },
+  {
+    "id": 1193,
+    "word": "manufacture",
+    "meaning": "製造業者こと・製造業者に関するもの"
+  },
+  {
+    "id": 1194,
+    "word": "organize",
+    "meaning": "組織"
+  },
+  {
+    "id": 1195,
+    "word": "admire",
+    "meaning": "賞賛する"
+  },
+  {
+    "id": 1196,
+    "word": "capitalism",
+    "meaning": "首都・資本こと・首都・資本に関するもの"
+  },
+  {
+    "id": 1197,
+    "word": "continuously",
+    "meaning": "続けるように"
+  },
+  {
+    "id": 1198,
+    "word": "harmful",
+    "meaning": "害するの・害する的な"
+  },
+  {
+    "id": 1199,
+    "word": "succession",
+    "meaning": "成功したこと・成功したに関するもの"
+  },
+  {
+    "id": 1200,
+    "word": "architectural",
+    "meaning": "建築の・建築的な"
+  },
+  {
+    "id": 1201,
+    "word": "employ",
+    "meaning": "雇用"
+  },
+  {
+    "id": 1202,
+    "word": "integral",
+    "meaning": "統合するの・統合する的な"
+  },
+  {
+    "id": 1203,
+    "word": "prediction",
+    "meaning": "予測すること・予測するに関するもの"
+  },
+  {
+    "id": 1204,
+    "word": "reconstruction",
+    "meaning": "再び「建設する」"
+  },
+  {
+    "id": 1205,
+    "word": "scholar",
+    "meaning": "学者"
+  },
+  {
+    "id": 1206,
+    "word": "socially",
+    "meaning": "社会のように"
+  },
+  {
+    "id": 1207,
+    "word": "wit",
+    "meaning": "目撃者・目撃する"
+  },
+  {
+    "id": 1208,
+    "word": "critic",
+    "meaning": "重要な・批判的なの・重要な・批判的な的な"
+  },
+  {
+    "id": 1209,
+    "word": "documentation",
+    "meaning": "文書こと・文書に関するもの"
+  },
+  {
+    "id": 1210,
+    "word": "eats",
+    "meaning": "食べる"
+  },
+  {
+    "id": 1211,
+    "word": "internationally",
+    "meaning": "国際的なように"
+  },
+  {
+    "id": 1212,
+    "word": "automobile",
+    "meaning": "自動車"
+  },
+  {
+    "id": 1213,
+    "word": "consequently",
+    "meaning": "結果ように"
+  },
+  {
+    "id": 1214,
+    "word": "consist",
+    "meaning": "成り立つ"
+  },
+  {
+    "id": 1215,
+    "word": "generator",
+    "meaning": "世代こと・世代に関するもの"
+  },
+  {
+    "id": 1216,
+    "word": "locate",
+    "meaning": "場所"
+  },
+  {
+    "id": 1217,
+    "word": "motive",
+    "meaning": "動機づけるの・動機づける的な"
+  },
+  {
+    "id": 1218,
+    "word": "unconscious",
+    "meaning": "不・非「意識している」"
+  },
+  {
+    "id": 1219,
+    "word": "discharge",
+    "meaning": "反対・否定「請求する・非難する・充電する」"
+  },
+  {
+    "id": 1220,
+    "word": "impress",
+    "meaning": "印象"
+  },
+  {
+    "id": 1221,
+    "word": "inability",
+    "meaning": "不・非「能力」"
+  },
+  {
+    "id": 1222,
+    "word": "reunion",
+    "meaning": "再び「組合・結合」"
+  },
+  {
+    "id": 1223,
+    "word": "translate",
+    "meaning": "翻訳"
+  },
+  {
+    "id": 1224,
+    "word": "unclear",
+    "meaning": "不・非「明らかな」"
+  },
+  {
+    "id": 1225,
+    "word": "affection",
+    "meaning": "影響すること・影響するに関するもの"
+  },
+  {
+    "id": 1226,
+    "word": "beautifully",
+    "meaning": "美しいように"
+  },
+  {
+    "id": 1227,
+    "word": "competent",
+    "meaning": "競争するの・競争する的な"
+  },
+  {
+    "id": 1228,
+    "word": "educate",
+    "meaning": "教育"
+  },
+  {
+    "id": 1229,
+    "word": "indicator",
+    "meaning": "示すこと・示すに関するもの"
+  },
+  {
+    "id": 1230,
+    "word": "polite",
+    "meaning": "政治の"
+  },
+  {
+    "id": 1231,
+    "word": "researcher",
+    "meaning": "研究者"
+  },
+  {
+    "id": 1232,
+    "word": "accountability",
+    "meaning": "説明・口座こと・説明・口座に関するもの"
+  },
+  {
+    "id": 1233,
+    "word": "alcoholic",
+    "meaning": "アルコールの・アルコール的な"
+  },
+  {
+    "id": 1234,
+    "word": "ambition",
+    "meaning": "野心"
+  },
+  {
+    "id": 1235,
+    "word": "continually",
+    "meaning": "続けるように"
+  },
+  {
+    "id": 1236,
+    "word": "enjoyable",
+    "meaning": "楽しむの・楽しむ的な"
+  },
+  {
+    "id": 1237,
+    "word": "observer",
+    "meaning": "観察こと・観察に関するもの"
+  },
+  {
+    "id": 1238,
+    "word": "optional",
+    "meaning": "選択肢の・選択肢的な"
+  },
+  {
+    "id": 1239,
+    "word": "accountable",
+    "meaning": "説明・口座の・説明・口座的な"
+  },
+  {
+    "id": 1240,
+    "word": "classics",
+    "meaning": "古典的な"
+  },
+  {
+    "id": 1241,
+    "word": "conclude",
+    "meaning": "結論づける"
+  },
+  {
+    "id": 1242,
+    "word": "gesture",
+    "meaning": "身ぶり"
+  },
+  {
+    "id": 1243,
+    "word": "individually",
+    "meaning": "個々のように"
+  },
+  {
+    "id": 1244,
+    "word": "progression",
+    "meaning": "進歩こと・進歩に関するもの"
+  },
+  {
+    "id": 1245,
+    "word": "dislike",
+    "meaning": "反対・否定「ありそうな」"
+  },
+  {
+    "id": 1246,
+    "word": "emerge",
+    "meaning": "緊急事態"
+  },
+  {
+    "id": 1247,
+    "word": "positively",
+    "meaning": "位置・立場ように"
+  },
+  {
+    "id": 1248,
+    "word": "adjustment",
+    "meaning": "調整すること・調整するに関するもの"
+  },
+  {
+    "id": 1249,
+    "word": "attachment",
+    "meaning": "取り付けること・取り付けるに関するもの"
+  },
+  {
+    "id": 1250,
+    "word": "consume",
+    "meaning": "消費者"
+  },
+  {
+    "id": 1251,
+    "word": "critically",
+    "meaning": "重要な・批判的なように"
+  },
+  {
+    "id": 1252,
+    "word": "selective",
+    "meaning": "選択の・選択的な"
+  },
+  {
+    "id": 1253,
+    "word": "socialism",
+    "meaning": "社会のこと・社会のに関するもの"
+  },
+  {
+    "id": 1254,
+    "word": "stressful",
+    "meaning": "ストレス・強調の・ストレス・強調的な"
+  },
+  {
+    "id": 1255,
+    "word": "abusive",
+    "meaning": "乱用・虐待の・乱用・虐待的な"
+  },
+  {
+    "id": 1256,
+    "word": "appetite",
+    "meaning": "食欲"
+  },
+  {
+    "id": 1257,
+    "word": "calculate",
+    "meaning": "計算する"
+  },
+  {
+    "id": 1258,
+    "word": "consult",
+    "meaning": "相談する"
+  },
+  {
+    "id": 1259,
+    "word": "distinguish",
+    "meaning": "区別する"
+  },
+  {
+    "id": 1260,
+    "word": "illegally",
+    "meaning": "不・非「法律の」"
+  },
+  {
+    "id": 1261,
+    "word": "informal",
+    "meaning": "情報の・情報的な"
+  },
+  {
+    "id": 1262,
+    "word": "promotional",
+    "meaning": "促進する・昇進させるの・促進する・昇進させる的な"
+  },
+  {
+    "id": 1263,
+    "word": "unacceptable",
+    "meaning": "不・非「受け入れる」"
+  },
+  {
+    "id": 1264,
+    "word": "unaware",
+    "meaning": "不・非「気づいている」"
+  },
+  {
+    "id": 1265,
+    "word": "uncommon",
+    "meaning": "不・非「共通の・普通の」"
+  },
+  {
+    "id": 1266,
+    "word": "abundance",
+    "meaning": "豊富なこと・豊富なに関するもの"
+  },
+  {
+    "id": 1267,
+    "word": "behavioral",
+    "meaning": "行動の・行動的な"
+  },
+  {
+    "id": 1268,
+    "word": "cooperative",
+    "meaning": "協力するの・協力する的な"
+  },
+  {
+    "id": 1269,
+    "word": "fictional",
+    "meaning": "小説・作り話の・小説・作り話的な"
+  },
+  {
+    "id": 1270,
+    "word": "lively",
+    "meaning": "生きる・住むように"
+  },
+  {
+    "id": 1271,
+    "word": "operative",
+    "meaning": "操作・手術の・操作・手術的な"
+  },
+  {
+    "id": 1272,
+    "word": "allowance",
+    "meaning": "許すこと・許すに関するもの"
+  },
+  {
+    "id": 1273,
+    "word": "constitute",
+    "meaning": "憲法・構成"
+  },
+  {
+    "id": 1274,
+    "word": "desirable",
+    "meaning": "望むの・望む的な"
+  },
+  {
+    "id": 1275,
+    "word": "dismiss",
+    "meaning": "反対・否定「逃す・寂しく思う」"
+  },
+  {
+    "id": 1276,
+    "word": "explorer",
+    "meaning": "探検する・調査すること・探検する・調査するに関するもの"
+  },
+  {
+    "id": 1277,
+    "word": "favorable",
+    "meaning": "好意・支持の・好意・支持的な"
+  },
+  {
+    "id": 1278,
+    "word": "incomplete",
+    "meaning": "不・非「完成する」"
+  },
+  {
+    "id": 1279,
+    "word": "successive",
+    "meaning": "成功したの・成功した的な"
+  },
+  {
+    "id": 1280,
+    "word": "analyze",
+    "meaning": "分析する"
+  },
+  {
+    "id": 1281,
+    "word": "atmospheric",
+    "meaning": "大気・雰囲気の・大気・雰囲気的な"
+  },
+  {
+    "id": 1282,
+    "word": "nationally",
+    "meaning": "国家ように"
+  },
+  {
+    "id": 1283,
+    "word": "economically",
+    "meaning": "経済のように"
+  },
+  {
+    "id": 1284,
+    "word": "entertain",
+    "meaning": "娯楽"
+  },
+  {
+    "id": 1285,
+    "word": "imply",
+    "meaning": "暗に示す"
+  },
+  {
+    "id": 1286,
+    "word": "investigator",
+    "meaning": "調査こと・調査に関するもの"
+  },
+  {
+    "id": 1287,
+    "word": "nationalism",
+    "meaning": "国家こと・国家に関するもの"
+  },
+  {
+    "id": 1288,
+    "word": "refusal",
+    "meaning": "拒むの・拒む的な"
+  },
+  {
+    "id": 1289,
+    "word": "thoughtful",
+    "meaning": "思いやりのある"
+  },
+  {
+    "id": 1290,
+    "word": "athletics",
+    "meaning": "運動選手"
+  },
+  {
+    "id": 1291,
+    "word": "basics",
+    "meaning": "基本的な"
+  },
+  {
+    "id": 1292,
+    "word": "collectively",
+    "meaning": "集めるように"
+  },
+  {
+    "id": 1293,
+    "word": "globally",
+    "meaning": "世界的なように"
+  },
+  {
+    "id": 1294,
+    "word": "inadequate",
+    "meaning": "不・非「十分な」"
+  },
+  {
+    "id": 1295,
+    "word": "persuade",
+    "meaning": "説得する"
+  },
+  {
+    "id": 1296,
+    "word": "replay",
+    "meaning": "再び「遊ぶ・演じる」"
+  },
+  {
+    "id": 1297,
+    "word": "vocabulary",
+    "meaning": "語彙"
+  },
+  {
+    "id": 1298,
+    "word": "absorb",
+    "meaning": "吸収する"
+  },
+  {
+    "id": 1299,
+    "word": "accompany",
+    "meaning": "同行する・伴う"
+  },
+  {
+    "id": 1300,
+    "word": "advancement",
+    "meaning": "進歩する・進めること・進歩する・進めるに関するもの"
+  },
+  {
+    "id": 1301,
+    "word": "alternatively",
+    "meaning": "代替の・選択肢ように"
+  },
+  {
+    "id": 1302,
+    "word": "enjoyment",
+    "meaning": "楽しむこと・楽しむに関するもの"
+  },
+  {
+    "id": 1303,
+    "word": "honorable",
+    "meaning": "名誉・尊敬するの・名誉・尊敬する的な"
+  },
+  {
+    "id": 1304,
+    "word": "communism",
+    "meaning": "伝達こと・伝達に関するもの"
+  },
+  {
+    "id": 1305,
+    "word": "decisive",
+    "meaning": "決定の・決定的な"
+  },
+  {
+    "id": 1306,
+    "word": "definitive",
+    "meaning": "定義の・定義的な"
+  },
+  {
+    "id": 1307,
+    "word": "performer",
+    "meaning": "演技・実行こと・演技・実行に関するもの"
+  },
+  {
+    "id": 1308,
+    "word": "providence",
+    "meaning": "提供すること・提供するに関するもの"
+  },
+  {
+    "id": 1309,
+    "word": "reproductive",
+    "meaning": "再び「製品」"
+  },
+  {
+    "id": 1310,
+    "word": "cooperate",
+    "meaning": "協力する"
+  },
+  {
+    "id": 1311,
+    "word": "distribute",
+    "meaning": "分配"
+  },
+  {
+    "id": 1312,
+    "word": "efficiently",
+    "meaning": "効率ように"
+  },
+  {
+    "id": 1313,
+    "word": "encouragement",
+    "meaning": "励ますこと・励ますに関するもの"
+  },
+  {
+    "id": 1314,
+    "word": "hopeful",
+    "meaning": "望むの・望む的な"
+  },
+  {
+    "id": 1315,
+    "word": "inconsistent",
+    "meaning": "不・非「成り立つ」"
+  },
+  {
+    "id": 1316,
+    "word": "probable",
+    "meaning": "おそらくの・おそらく的な"
+  },
+  {
+    "id": 1317,
+    "word": "projection",
+    "meaning": "計画・事業こと・計画・事業に関するもの"
+  },
+  {
+    "id": 1318,
+    "word": "reproduction",
+    "meaning": "再び「製品」"
+  },
+  {
+    "id": 1319,
+    "word": "subjective",
+    "meaning": "主題・科目の・主題・科目的な"
+  },
+  {
+    "id": 1320,
+    "word": "academics",
+    "meaning": "学問の"
+  },
+  {
+    "id": 1321,
+    "word": "constructive",
+    "meaning": "建設するの・建設する的な"
+  },
+  {
+    "id": 1322,
+    "word": "definite",
+    "meaning": "定義"
+  },
+  {
+    "id": 1323,
+    "word": "negotiation",
+    "meaning": "交渉"
+  },
+  {
+    "id": 1324,
+    "word": "participant",
+    "meaning": "参加者"
+  },
+  {
+    "id": 1325,
+    "word": "questionable",
+    "meaning": "質問・問題の・質問・問題的な"
+  },
+  {
+    "id": 1326,
+    "word": "specify",
+    "meaning": "明記する"
+  },
+  {
+    "id": 1327,
+    "word": "visibility",
+    "meaning": "目に見えること・目に見えるに関するもの"
+  },
+  {
+    "id": 1328,
+    "word": "abundant",
+    "meaning": "豊富な"
+  },
+  {
+    "id": 1329,
+    "word": "carrie",
+    "meaning": "運ぶ"
+  },
+  {
+    "id": 1330,
+    "word": "comparative",
+    "meaning": "比較するの・比較する的な"
+  },
+  {
+    "id": 1331,
+    "word": "continuity",
+    "meaning": "続けること・続けるに関するもの"
+  },
+  {
+    "id": 1332,
+    "word": "fairness",
+    "meaning": "公正なこと・公正なに関するもの"
+  },
+  {
+    "id": 1333,
+    "word": "insider",
+    "meaning": "〜の内側にこと・〜の内側にに関するもの"
+  },
+  {
+    "id": 1334,
+    "word": "presenter",
+    "meaning": "提示すること・提示するに関するもの"
+  },
+  {
+    "id": 1335,
+    "word": "accountant",
+    "meaning": "説明・口座の・説明・口座的な"
+  },
+  {
+    "id": 1336,
+    "word": "calculation",
+    "meaning": "計算すること・計算するに関するもの"
+  },
+  {
+    "id": 1337,
+    "word": "designation",
+    "meaning": "設計すること・設計するに関するもの"
+  },
+  {
+    "id": 1338,
+    "word": "insect",
+    "meaning": "昆虫"
+  },
+  {
+    "id": 1339,
+    "word": "mentality",
+    "meaning": "精神のこと・精神のに関するもの"
+  },
+  {
+    "id": 1340,
+    "word": "photographic",
+    "meaning": "写真の・写真的な"
+  },
+  {
+    "id": 1341,
+    "word": "predictable",
+    "meaning": "予測するの・予測する的な"
+  },
+  {
+    "id": 1342,
+    "word": "attach",
+    "meaning": "取り付ける"
+  },
+  {
+    "id": 1343,
+    "word": "bind",
+    "meaning": "縛る"
+  },
+  {
+    "id": 1344,
+    "word": "conception",
+    "meaning": "概念こと・概念に関するもの"
+  },
+  {
+    "id": 1345,
+    "word": "ideally",
+    "meaning": "理想的なように"
+  },
+  {
+    "id": 1346,
+    "word": "infamous",
+    "meaning": "不・非「有名な」"
+  },
+  {
+    "id": 1347,
+    "word": "internally",
+    "meaning": "国際的なように"
+  },
+  {
+    "id": 1348,
+    "word": "noticeable",
+    "meaning": "気づくの・気づく的な"
+  },
+  {
+    "id": 1349,
+    "word": "specification",
+    "meaning": "具体的なこと・具体的なに関するもの"
+  },
+  {
+    "id": 1350,
+    "word": "unreasonable",
+    "meaning": "不・非「理由」"
+  },
+  {
+    "id": 1351,
+    "word": "appropriately",
+    "meaning": "適切なように"
+  },
+  {
+    "id": 1352,
+    "word": "authorization",
+    "meaning": "権威・当局こと・権威・当局に関するもの"
+  },
+  {
+    "id": 1353,
+    "word": "challenger",
+    "meaning": "挑戦すること・挑戦するに関するもの"
+  },
+  {
+    "id": 1354,
+    "word": "comfortably",
+    "meaning": "慰めるように"
+  },
+  {
+    "id": 1355,
+    "word": "disappearance",
+    "meaning": "反対・否定「外見・出現」"
+  },
+  {
+    "id": 1356,
+    "word": "emergence",
+    "meaning": "緊急事態こと・緊急事態に関するもの"
+  },
+  {
+    "id": 1357,
+    "word": "exceptionally",
+    "meaning": "例外ように"
+  },
+  {
+    "id": 1358,
+    "word": "systemic",
+    "meaning": "制度・体系の・制度・体系的な"
+  },
+  {
+    "id": 1359,
+    "word": "understandable",
+    "meaning": "理解するの・理解する的な"
+  },
+  {
+    "id": 1360,
+    "word": "chang",
+    "meaning": "変える・変わる"
+  },
+  {
+    "id": 1361,
+    "word": "contention",
+    "meaning": "内容・満足していること・内容・満足しているに関するもの"
+  },
+  {
+    "id": 1362,
+    "word": "eventual",
+    "meaning": "最終的にの・最終的に的な"
+  },
+  {
+    "id": 1363,
+    "word": "excel",
+    "meaning": "優れた"
+  },
+  {
+    "id": 1364,
+    "word": "regain",
+    "meaning": "再び「得る」"
+  },
+  {
+    "id": 1365,
+    "word": "undertake",
+    "meaning": "不足して「取る・連れて行く」"
+  },
+  {
+    "id": 1366,
+    "word": "unsuccessful",
+    "meaning": "不・非「成功した」"
+  },
+  {
+    "id": 1367,
+    "word": "incapable",
+    "meaning": "不・非「能力がある」"
+  },
+  {
+    "id": 1368,
+    "word": "insecure",
+    "meaning": "不・非「安全・警備」"
+  },
+  {
+    "id": 1369,
+    "word": "integrate",
+    "meaning": "統合する"
+  },
+  {
+    "id": 1370,
+    "word": "lecturer",
+    "meaning": "講義こと・講義に関するもの"
+  },
+  {
+    "id": 1371,
+    "word": "nationality",
+    "meaning": "国家こと・国家に関するもの"
+  },
+  {
+    "id": 1372,
+    "word": "occupational",
+    "meaning": "職業・占領の・職業・占領的な"
+  },
+  {
+    "id": 1373,
+    "word": "presently",
+    "meaning": "提示するように"
+  },
+  {
+    "id": 1374,
+    "word": "realization",
+    "meaning": "実現する・気づくこと・実現する・気づくに関するもの"
+  },
+  {
+    "id": 1375,
+    "word": "unhealthy",
+    "meaning": "不・非「健康な」"
+  },
+  {
+    "id": 1376,
+    "word": "unlawful",
+    "meaning": "不・非「法律」"
+  },
+  {
+    "id": 1377,
+    "word": "unpopular",
+    "meaning": "不・非「人気のある」"
+  },
+  {
+    "id": 1378,
+    "word": "accuse",
+    "meaning": "非難する・告発する"
+  },
+  {
+    "id": 1379,
+    "word": "continuation",
+    "meaning": "続けること・続けるに関するもの"
+  },
+  {
+    "id": 1380,
+    "word": "directive",
+    "meaning": "方向・指示の・方向・指示的な"
+  },
+  {
+    "id": 1381,
+    "word": "disadvantage",
+    "meaning": "反対・否定「利点」"
+  },
+  {
+    "id": 1382,
+    "word": "greatness",
+    "meaning": "偉大な・大きいこと・偉大な・大きいに関するもの"
+  },
+  {
+    "id": 1383,
+    "word": "limitation",
+    "meaning": "制限すること・制限するに関するもの"
+  },
+  {
+    "id": 1384,
+    "word": "preferably",
+    "meaning": "好みように"
+  },
+  {
+    "id": 1385,
+    "word": "recorder",
+    "meaning": "記録すること・記録するに関するもの"
+  },
+  {
+    "id": 1386,
+    "word": "routinely",
+    "meaning": "日課ように"
+  },
+  {
+    "id": 1387,
+    "word": "tri",
+    "meaning": "試す"
+  },
+  {
+    "id": 1388,
+    "word": "irregular",
+    "meaning": "不・非「規則的な」"
+  },
+  {
+    "id": 1389,
+    "word": "residency",
+    "meaning": "住民"
+  },
+  {
+    "id": 1390,
+    "word": "responsive",
+    "meaning": "返答・反応の・返答・反応的な"
+  },
+  {
+    "id": 1391,
+    "word": "accomplishment",
+    "meaning": "成し遂げること・成し遂げるに関するもの"
+  },
+  {
+    "id": 1392,
+    "word": "aide",
+    "meaning": "援助する・援助"
+  },
+  {
+    "id": 1393,
+    "word": "inconvenience",
+    "meaning": "不・非「便利な」"
+  },
+  {
+    "id": 1394,
+    "word": "negatively",
+    "meaning": "否定的なように"
+  },
+  {
+    "id": 1395,
+    "word": "underestimate",
+    "meaning": "不足して「見積もる」"
+  },
+  {
+    "id": 1396,
+    "word": "communal",
+    "meaning": "伝達の・伝達的な"
+  },
+  {
+    "id": 1397,
+    "word": "investigative",
+    "meaning": "調査の・調査的な"
+  },
+  {
+    "id": 1398,
+    "word": "unanimous",
+    "meaning": "不・非「動物」"
+  },
+  {
+    "id": 1399,
+    "word": "unpredictable",
+    "meaning": "不・非「予測する」"
+  },
+  {
+    "id": 1400,
+    "word": "confuse",
+    "meaning": "混乱"
+  },
+  {
+    "id": 1401,
+    "word": "depart",
+    "meaning": "部門・学科"
+  },
+  {
+    "id": 1402,
+    "word": "govern",
+    "meaning": "政府"
+  },
+  {
+    "id": 1403,
+    "word": "gradual",
+    "meaning": "徐々にの・徐々に的な"
+  },
+  {
+    "id": 1404,
+    "word": "intern",
+    "meaning": "国際的な"
+  },
+  {
+    "id": 1405,
+    "word": "irresponsible",
+    "meaning": "不・非「返答・反応」"
+  },
+  {
+    "id": 1406,
+    "word": "locality",
+    "meaning": "地元のこと・地元のに関するもの"
+  },
+  {
+    "id": 1407,
+    "word": "reside",
+    "meaning": "住民"
+  },
+  {
+    "id": 1408,
+    "word": "strangely",
+    "meaning": "奇妙なように"
+  },
+  {
+    "id": 1409,
+    "word": "translator",
+    "meaning": "翻訳こと・翻訳に関するもの"
+  },
+  {
+    "id": 1410,
+    "word": "unsafe",
+    "meaning": "不・非「安全な」"
+  },
+  {
+    "id": 1411,
+    "word": "assign",
+    "meaning": "課題"
+  },
+  {
+    "id": 1412,
+    "word": "circumstance",
+    "meaning": "状況"
+  },
+  {
+    "id": 1413,
+    "word": "dependence",
+    "meaning": "依存していること・依存しているに関するもの"
+  },
+  {
+    "id": 1414,
+    "word": "disregard",
+    "meaning": "反対・否定「見なす」"
+  },
+  {
+    "id": 1415,
+    "word": "ineffective",
+    "meaning": "不・非「効果的な」"
+  },
+  {
+    "id": 1416,
+    "word": "misconduct",
+    "meaning": "誤って「行う・導く」"
+  },
+  {
+    "id": 1417,
+    "word": "unofficial",
+    "meaning": "不・非「公式の」"
+  },
+  {
+    "id": 1418,
+    "word": "discomfort",
+    "meaning": "反対・否定「慰める」"
+  },
+  {
+    "id": 1419,
+    "word": "fashionable",
+    "meaning": "流行・やり方の・流行・やり方的な"
+  },
+  {
+    "id": 1420,
+    "word": "inaccurate",
+    "meaning": "不・非「正確な」"
+  },
+  {
+    "id": 1421,
+    "word": "incompetent",
+    "meaning": "不・非「競争する」"
+  },
+  {
+    "id": 1422,
+    "word": "indefinitely",
+    "meaning": "不・非「定義」"
+  },
+  {
+    "id": 1423,
+    "word": "unconstitutional",
+    "meaning": "不・非「憲法・構成」"
+  },
+  {
+    "id": 1424,
+    "word": "adequately",
+    "meaning": "十分なように"
+  },
+  {
+    "id": 1425,
+    "word": "culturally",
+    "meaning": "文化ように"
+  },
+  {
+    "id": 1426,
+    "word": "symptom",
+    "meaning": "症状"
+  },
+  {
+    "id": 1427,
+    "word": "transitional",
+    "meaning": "移行の・移行的な"
+  },
+  {
+    "id": 1428,
+    "word": "criticize",
+    "meaning": "重要な・批判的な"
+  },
+  {
+    "id": 1429,
+    "word": "enhancement",
+    "meaning": "高めること・高めるに関するもの"
+  },
+  {
+    "id": 1430,
+    "word": "periodic",
+    "meaning": "期間・時代の・期間・時代的な"
+  },
+  {
+    "id": 1431,
+    "word": "reconsider",
+    "meaning": "再び「考慮する」"
+  },
+  {
+    "id": 1432,
+    "word": "reproduce",
+    "meaning": "再び「生産する」"
+  },
+  {
+    "id": 1433,
+    "word": "unavailable",
+    "meaning": "不・非「利用できる」"
+  },
+  {
+    "id": 1434,
+    "word": "universally",
+    "meaning": "宇宙ように"
+  },
+  {
+    "id": 1435,
+    "word": "humane",
+    "meaning": "人間の"
+  },
+  {
+    "id": 1436,
+    "word": "lawful",
+    "meaning": "法律の・法律的な"
+  },
+  {
+    "id": 1437,
+    "word": "unanimously",
+    "meaning": "不・非「動物」"
+  },
+  {
+    "id": 1438,
+    "word": "unfamiliar",
+    "meaning": "不・非「親しみ」"
+  },
+  {
+    "id": 1439,
+    "word": "wisely",
+    "meaning": "賢いように"
+  },
+  {
+    "id": 1440,
+    "word": "adaptive",
+    "meaning": "適応させるの・適応させる的な"
+  },
+  {
+    "id": 1441,
+    "word": "dissolution",
+    "meaning": "反対・否定「解決策」"
+  },
+  {
+    "id": 1442,
+    "word": "informative",
+    "meaning": "情報の・情報的な"
+  },
+  {
+    "id": 1443,
+    "word": "overthrow",
+    "meaning": "過度に「投げる」"
+  },
+  {
+    "id": 1444,
+    "word": "regeneration",
+    "meaning": "再び「世代」"
+  },
+  {
+    "id": 1445,
+    "word": "accusation",
+    "meaning": "非難する・告発すること・非難する・告発するに関するもの"
+  },
+  {
+    "id": 1446,
+    "word": "adapter",
+    "meaning": "適応させること・適応させるに関するもの"
+  },
+  {
+    "id": 1447,
+    "word": "adjustable",
+    "meaning": "調整するの・調整する的な"
+  },
+  {
+    "id": 1448,
+    "word": "attendant",
+    "meaning": "出席する・注意を向けるの・出席する・注意を向ける的な"
+  },
+  {
+    "id": 1449,
+    "word": "evidently",
+    "meaning": "証拠ように"
+  },
+  {
+    "id": 1450,
+    "word": "motivate",
+    "meaning": "動機づける"
+  },
+  {
+    "id": 1451,
+    "word": "admiration",
+    "meaning": "賞賛すること・賞賛するに関するもの"
+  },
+  {
+    "id": 1452,
+    "word": "avail",
+    "meaning": "利用できる"
+  },
+  {
+    "id": 1453,
+    "word": "conditional",
+    "meaning": "状態・条件の・状態・条件的な"
+  },
+  {
+    "id": 1454,
+    "word": "courageous",
+    "meaning": "勇気の・勇気的な"
+  },
+  {
+    "id": 1455,
+    "word": "economical",
+    "meaning": "経済のの・経済の的な"
+  },
+  {
+    "id": 1456,
+    "word": "organism",
+    "meaning": "組織こと・組織に関するもの"
+  },
+  {
+    "id": 1457,
+    "word": "periodically",
+    "meaning": "期間・時代ように"
+  },
+  {
+    "id": 1458,
+    "word": "announcer",
+    "meaning": "発表すること・発表するに関するもの"
+  },
+  {
+    "id": 1459,
+    "word": "competence",
+    "meaning": "競争すること・競争するに関するもの"
+  },
+  {
+    "id": 1460,
+    "word": "conveniently",
+    "meaning": "便利なように"
+  },
+  {
+    "id": 1461,
+    "word": "improper",
+    "meaning": "不・非「適切な」"
+  },
+  {
+    "id": 1462,
+    "word": "reflective",
+    "meaning": "反映・熟考の・反映・熟考的な"
+  },
+  {
+    "id": 1463,
+    "word": "similarity",
+    "meaning": "似ていること・似ているに関するもの"
+  },
+  {
+    "id": 1464,
+    "word": "discourage",
+    "meaning": "反対・否定「勇気」"
+  },
+  {
+    "id": 1465,
+    "word": "indicative",
+    "meaning": "示すの・示す的な"
+  },
+  {
+    "id": 1466,
+    "word": "inexpensive",
+    "meaning": "不・非「高価な」"
+  },
+  {
+    "id": 1467,
+    "word": "invent",
+    "meaning": "発明する"
+  },
+  {
+    "id": 1468,
+    "word": "organizer",
+    "meaning": "組織こと・組織に関するもの"
+  },
+  {
+    "id": 1469,
+    "word": "procession",
+    "meaning": "処理すること・処理するに関するもの"
+  },
+  {
+    "id": 1470,
+    "word": "relocation",
+    "meaning": "再び「場所」"
+  },
+  {
+    "id": 1471,
+    "word": "victorious",
+    "meaning": "勝利の・勝利的な"
+  },
+  {
+    "id": 1472,
+    "word": "calculator",
+    "meaning": "計算すること・計算するに関するもの"
+  },
+  {
+    "id": 1473,
+    "word": "connectivity",
+    "meaning": "つながりこと・つながりに関するもの"
+  },
+  {
+    "id": 1474,
+    "word": "follower",
+    "meaning": "従う・続くこと・従う・続くに関するもの"
+  },
+  {
+    "id": 1475,
+    "word": "insecurity",
+    "meaning": "不・非「安全・警備」"
+  },
+  {
+    "id": 1476,
+    "word": "promoter",
+    "meaning": "促進する・昇進させること・促進する・昇進させるに関するもの"
+  },
+  {
+    "id": 1477,
+    "word": "educator",
+    "meaning": "教育こと・教育に関するもの"
+  },
+  {
+    "id": 1478,
+    "word": "outsider",
+    "meaning": "〜の外側にこと・〜の外側にに関するもの"
+  },
+  {
+    "id": 1479,
+    "word": "wonderfully",
+    "meaning": "不思議に思うように"
+  },
+  {
+    "id": 1480,
+    "word": "avoidance",
+    "meaning": "避けること・避けるに関するもの"
+  },
+  {
+    "id": 1481,
+    "word": "descriptive",
+    "meaning": "描写の・描写的な"
+  },
+  {
+    "id": 1482,
+    "word": "conversely",
+    "meaning": "会話ように"
+  },
+  {
+    "id": 1483,
+    "word": "knowledgeable",
+    "meaning": "知識の・知識的な"
+  },
+  {
+    "id": 1484,
+    "word": "medicinal",
+    "meaning": "薬・医学の・薬・医学的な"
+  },
+  {
+    "id": 1485,
+    "word": "playful",
+    "meaning": "遊ぶ・演じるの・遊ぶ・演じる的な"
+  },
+  {
+    "id": 1486,
+    "word": "dependency",
+    "meaning": "依存している"
+  },
+  {
+    "id": 1487,
+    "word": "disable",
+    "meaning": "反対・否定「できる」"
+  },
+  {
+    "id": 1488,
+    "word": "doubtful",
+    "meaning": "疑うの・疑う的な"
+  },
+  {
+    "id": 1489,
+    "word": "examiner",
+    "meaning": "試験・調査こと・試験・調査に関するもの"
+  },
+  {
+    "id": 1490,
+    "word": "recreate",
+    "meaning": "再び「創造する」"
+  },
+  {
+    "id": 1491,
+    "word": "specifics",
+    "meaning": "具体的な"
+  },
+  {
+    "id": 1492,
+    "word": "accessibility",
+    "meaning": "接近・利用すること・接近・利用するに関するもの"
+  },
+  {
+    "id": 1493,
+    "word": "comparatively",
+    "meaning": "比較するように"
+  },
+  {
+    "id": 1494,
+    "word": "discriminate",
+    "meaning": "反対・否定「犯罪者・犯罪の」"
+  },
+  {
+    "id": 1495,
+    "word": "diversion",
+    "meaning": "多様性こと・多様性に関するもの"
+  },
+  {
+    "id": 1496,
+    "word": "existent",
+    "meaning": "存在の・存在的な"
+  },
+  {
+    "id": 1497,
+    "word": "instructional",
+    "meaning": "指示・教育の・指示・教育的な"
+  },
+  {
+    "id": 1498,
+    "word": "interviewer",
+    "meaning": "面接・インタビューこと・面接・インタビューに関するもの"
+  },
+  {
+    "id": 1499,
+    "word": "destroyer",
+    "meaning": "破壊すること・破壊するに関するもの"
+  },
+  {
+    "id": 1500,
+    "word": "equip",
+    "meaning": "装備・設備"
+  },
+  {
+    "id": 1501,
+    "word": "preventive",
+    "meaning": "防ぐの・防ぐ的な"
+  },
+  {
+    "id": 1502,
+    "word": "profitability",
+    "meaning": "利益こと・利益に関するもの"
+  },
+  {
+    "id": 1503,
+    "word": "ancestor",
+    "meaning": "祖先"
+  },
+  {
+    "id": 1504,
+    "word": "ceremonial",
+    "meaning": "式典の・式典的な"
+  },
+  {
+    "id": 1505,
+    "word": "dissolve",
+    "meaning": "反対・否定「解く」"
+  },
+  {
+    "id": 1506,
+    "word": "expectancy",
+    "meaning": "予期する"
+  },
+  {
+    "id": 1507,
+    "word": "mindful",
+    "meaning": "心の・心的な"
+  },
+  {
+    "id": 1508,
+    "word": "negativity",
+    "meaning": "否定的なこと・否定的なに関するもの"
+  },
+  {
+    "id": 1509,
+    "word": "overwatch",
+    "meaning": "過度に「見る」"
+  },
+  {
+    "id": 1510,
+    "word": "unconditional",
+    "meaning": "不・非「状態・条件」"
+  },
+  {
+    "id": 1511,
+    "word": "abolish",
+    "meaning": "廃止する"
+  },
+  {
+    "id": 1512,
+    "word": "admirable",
+    "meaning": "賞賛するの・賞賛する的な"
+  },
+  {
+    "id": 1513,
+    "word": "converse",
+    "meaning": "会話"
+  },
+  {
+    "id": 1514,
+    "word": "disposition",
+    "meaning": "反対・否定「位置・立場」"
+  },
+  {
+    "id": 1515,
+    "word": "foreigner",
+    "meaning": "外国のこと・外国のに関するもの"
+  },
+  {
+    "id": 1516,
+    "word": "motivational",
+    "meaning": "動機づけるの・動機づける的な"
+  },
+  {
+    "id": 1517,
+    "word": "progressively",
+    "meaning": "進歩ように"
+  },
+  {
+    "id": 1518,
+    "word": "unnatural",
+    "meaning": "不・非「自然・本質」"
+  },
+  {
+    "id": 1519,
+    "word": "containment",
+    "meaning": "含むこと・含むに関するもの"
+  },
+  {
+    "id": 1520,
+    "word": "dangerously",
+    "meaning": "危険なように"
+  },
+  {
+    "id": 1521,
+    "word": "inconvenient",
+    "meaning": "不・非「便利な」"
+  },
+  {
+    "id": 1522,
+    "word": "politely",
+    "meaning": "政治のように"
+  },
+  {
+    "id": 1523,
+    "word": "rethink",
+    "meaning": "再び「考える」"
+  },
+  {
+    "id": 1524,
+    "word": "rewrite",
+    "meaning": "再び「書く」"
+  },
+  {
+    "id": 1525,
+    "word": "consultancy",
+    "meaning": "相談する"
+  },
+  {
+    "id": 1526,
+    "word": "contraction",
+    "meaning": "契約こと・契約に関するもの"
+  },
+  {
+    "id": 1527,
+    "word": "disconnect",
+    "meaning": "反対・否定「つながり」"
+  },
+  {
+    "id": 1528,
+    "word": "estimation",
+    "meaning": "見積もること・見積もるに関するもの"
+  },
+  {
+    "id": 1529,
+    "word": "globalization",
+    "meaning": "世界的なこと・世界的なに関するもの"
+  },
+  {
+    "id": 1530,
+    "word": "imbalance",
+    "meaning": "不・非「均衡・釣り合う」"
+  },
+  {
+    "id": 1531,
+    "word": "inefficient",
+    "meaning": "不・非「効率」"
+  },
+  {
+    "id": 1532,
+    "word": "instrumentation",
+    "meaning": "器具・楽器こと・器具・楽器に関するもの"
+  },
+  {
+    "id": 1533,
+    "word": "underworld",
+    "meaning": "不足して「世界」"
+  },
+  {
+    "id": 1534,
+    "word": "alcoholism",
+    "meaning": "アルコールこと・アルコールに関するもの"
+  },
+  {
+    "id": 1535,
+    "word": "competitiveness",
+    "meaning": "競争こと・競争に関するもの"
+  },
+  {
+    "id": 1536,
+    "word": "entertainer",
+    "meaning": "娯楽こと・娯楽に関するもの"
+  },
+  {
+    "id": 1537,
+    "word": "imaginative",
+    "meaning": "想像するの・想像する的な"
+  },
+  {
+    "id": 1538,
+    "word": "scientifically",
+    "meaning": "科学的なように"
+  },
+  {
+    "id": 1539,
+    "word": "environmentally",
+    "meaning": "環境のように"
+  },
+  {
+    "id": 1540,
+    "word": "excellency",
+    "meaning": "優れた"
+  },
+  {
+    "id": 1541,
+    "word": "indifferent",
+    "meaning": "不・非「違い」"
+  },
+  {
+    "id": 1542,
+    "word": "insistence",
+    "meaning": "主張すること・主張するに関するもの"
+  },
+  {
+    "id": 1543,
+    "word": "medically",
+    "meaning": "医学のように"
+  },
+  {
+    "id": 1544,
+    "word": "preferable",
+    "meaning": "好みの・好み的な"
+  },
+  {
+    "id": 1545,
+    "word": "purposely",
+    "meaning": "目的ように"
+  },
+  {
+    "id": 1546,
+    "word": "reclaim",
+    "meaning": "再び「主張する・要求する」"
+  },
+  {
+    "id": 1547,
+    "word": "redevelopment",
+    "meaning": "再び「発展」"
+  },
+  {
+    "id": 1548,
+    "word": "relocate",
+    "meaning": "再び「場所」"
+  },
+  {
+    "id": 1549,
+    "word": "disbelief",
+    "meaning": "反対・否定「信念」"
+  },
+  {
+    "id": 1550,
+    "word": "expressive",
+    "meaning": "表現の・表現的な"
+  },
+  {
+    "id": 1551,
+    "word": "incompetence",
+    "meaning": "不・非「競争する」"
+  },
+  {
+    "id": 1552,
+    "word": "medic",
+    "meaning": "医学のの・医学の的な"
+  },
+  {
+    "id": 1553,
+    "word": "redesign",
+    "meaning": "再び「設計する」"
+  },
+  {
+    "id": 1554,
+    "word": "truthful",
+    "meaning": "真実の・真実的な"
+  },
+  {
+    "id": 1555,
+    "word": "confidently",
+    "meaning": "自信・信頼ように"
+  },
+  {
+    "id": 1556,
+    "word": "indefinite",
+    "meaning": "不・非「定義」"
+  },
+  {
+    "id": 1557,
+    "word": "mindfulness",
+    "meaning": "心こと・心に関するもの"
+  },
+  {
+    "id": 1558,
+    "word": "populous",
+    "meaning": "人口の・人口的な"
+  },
+  {
+    "id": 1559,
+    "word": "reputable",
+    "meaning": "評判の・評判的な"
+  },
+  {
+    "id": 1560,
+    "word": "abandonment",
+    "meaning": "捨てる・放棄すること・捨てる・放棄するに関するもの"
+  },
+  {
+    "id": 1561,
+    "word": "accession",
+    "meaning": "接近・利用すること・接近・利用するに関するもの"
+  },
+  {
+    "id": 1562,
+    "word": "distrust",
+    "meaning": "反対・否定「信頼する・信頼」"
+  },
+  {
+    "id": 1563,
+    "word": "familiarity",
+    "meaning": "親しみ"
+  },
+  {
+    "id": 1564,
+    "word": "legalization",
+    "meaning": "法律のこと・法律のに関するもの"
+  },
+  {
+    "id": 1565,
+    "word": "rebirth",
+    "meaning": "再び「誕生」"
+  },
+  {
+    "id": 1566,
+    "word": "recharge",
+    "meaning": "再び「請求する・非難する・充電する」"
+  },
+  {
+    "id": 1567,
+    "word": "appropriation",
+    "meaning": "適切なこと・適切なに関するもの"
+  },
+  {
+    "id": 1568,
+    "word": "enormously",
+    "meaning": "巨大なように"
+  },
+  {
+    "id": 1569,
+    "word": "visibly",
+    "meaning": "目に見えるように"
+  },
+  {
+    "id": 1570,
+    "word": "authorize",
+    "meaning": "権威・当局"
+  },
+  {
+    "id": 1571,
+    "word": "directional",
+    "meaning": "方向・指示の・方向・指示的な"
+  },
+  {
+    "id": 1572,
+    "word": "dues",
+    "meaning": "当然の・期限の"
+  },
+  {
+    "id": 1573,
+    "word": "elemental",
+    "meaning": "要素の・要素的な"
+  },
+  {
+    "id": 1574,
+    "word": "manageable",
+    "meaning": "管理する・なんとかするの・管理する・なんとかする的な"
+  },
+  {
+    "id": 1575,
+    "word": "conserve",
+    "meaning": "保護・保存"
+  },
+  {
+    "id": 1576,
+    "word": "designate",
+    "meaning": "設計する"
+  },
+  {
+    "id": 1577,
+    "word": "discontent",
+    "meaning": "反対・否定「内容・満足している」"
+  },
+  {
+    "id": 1578,
+    "word": "identifiable",
+    "meaning": "特定するの・特定する的な"
+  },
+  {
+    "id": 1579,
+    "word": "legality",
+    "meaning": "法律のこと・法律のに関するもの"
+  },
+  {
+    "id": 1580,
+    "word": "originate",
+    "meaning": "起源"
+  },
+  {
+    "id": 1581,
+    "word": "predictive",
+    "meaning": "予測するの・予測する的な"
+  },
+  {
+    "id": 1582,
+    "word": "transformer",
+    "meaning": "変えること・変えるに関するもの"
+  },
+  {
+    "id": 1583,
+    "word": "materially",
+    "meaning": "材料・物質ように"
+  },
+  {
+    "id": 1584,
+    "word": "modernization",
+    "meaning": "現代のこと・現代のに関するもの"
+  },
+  {
+    "id": 1585,
+    "word": "noticeably",
+    "meaning": "気づくように"
+  },
+  {
+    "id": 1586,
+    "word": "occupancy",
+    "meaning": "職業・占領"
+  },
+  {
+    "id": 1587,
+    "word": "revisit",
+    "meaning": "再び「訪れる」"
+  },
+  {
+    "id": 1588,
+    "word": "unattractive",
+    "meaning": "不・非「引きつける」"
+  },
+  {
+    "id": 1589,
+    "word": "understatement",
+    "meaning": "不足して「発言・声明」"
+  },
+  {
+    "id": 1590,
+    "word": "undesirable",
+    "meaning": "不・非「望む」"
+  },
+  {
+    "id": 1591,
+    "word": "continual",
+    "meaning": "続けるの・続ける的な"
+  },
+  {
+    "id": 1592,
+    "word": "psychologically",
+    "meaning": "心理学ように"
+  },
+  {
+    "id": 1593,
+    "word": "unavoidable",
+    "meaning": "不・非「避ける」"
+  },
+  {
+    "id": 1594,
+    "word": "capitalize",
+    "meaning": "首都・資本"
+  },
+  {
+    "id": 1595,
+    "word": "indifference",
+    "meaning": "不・非「違い」"
+  },
+  {
+    "id": 1596,
+    "word": "likeness",
+    "meaning": "ありそうなこと・ありそうなに関するもの"
+  },
+  {
+    "id": 1597,
+    "word": "originality",
+    "meaning": "起源こと・起源に関するもの"
+  },
+  {
+    "id": 1598,
+    "word": "relativity",
+    "meaning": "相対的な・親類のこと・相対的な・親類のに関するもの"
+  },
+  {
+    "id": 1599,
+    "word": "visitation",
+    "meaning": "訪れること・訪れるに関するもの"
+  },
+  {
+    "id": 1600,
+    "word": "additive",
+    "meaning": "追加のの・追加の的な"
+  },
+  {
+    "id": 1601,
+    "word": "advantageous",
+    "meaning": "利点の・利点的な"
+  },
+  {
+    "id": 1602,
+    "word": "alteration",
+    "meaning": "変えること・変えるに関するもの"
+  },
+  {
+    "id": 1603,
+    "word": "colonialism",
+    "meaning": "植民地こと・植民地に関するもの"
+  },
+  {
+    "id": 1604,
+    "word": "informant",
+    "meaning": "情報の・情報的な"
+  },
+  {
+    "id": 1605,
+    "word": "inhabit",
+    "meaning": "不・非「習慣」"
+  },
+  {
+    "id": 1606,
+    "word": "positivity",
+    "meaning": "位置・立場こと・位置・立場に関するもの"
+  },
+  {
+    "id": 1607,
+    "word": "relatable",
+    "meaning": "関係の・関係的な"
+  },
+  {
+    "id": 1608,
+    "word": "reorganization",
+    "meaning": "再び「組織」"
+  },
+  {
+    "id": 1609,
+    "word": "usefulness",
+    "meaning": "役に立つこと・役に立つに関するもの"
+  },
+  {
+    "id": 1610,
+    "word": "acknowledgement",
+    "meaning": "認めること・認めるに関するもの"
+  },
+  {
+    "id": 1611,
+    "word": "dissatisfaction",
+    "meaning": "反対・否定「満足」"
+  },
+  {
+    "id": 1612,
+    "word": "elective",
+    "meaning": "選挙の・選挙的な"
+  },
+  {
+    "id": 1613,
+    "word": "measurable",
+    "meaning": "測るの・測る的な"
+  },
+  {
+    "id": 1614,
+    "word": "reelection",
+    "meaning": "再び「選挙」"
+  },
+  {
+    "id": 1615,
+    "word": "republics",
+    "meaning": "再び「出版物・発表」"
+  },
+  {
+    "id": 1616,
+    "word": "selectively",
+    "meaning": "選択ように"
+  },
+  {
+    "id": 1617,
+    "word": "wits",
+    "meaning": "目撃者・目撃する"
+  },
+  {
+    "id": 1618,
+    "word": "instruct",
+    "meaning": "指示・教育"
+  },
+  {
+    "id": 1619,
+    "word": "abstraction",
+    "meaning": "抽象的なこと・抽象的なに関するもの"
+  },
+  {
+    "id": 1620,
+    "word": "attentive",
+    "meaning": "注意の・注意的な"
+  },
+  {
+    "id": 1621,
+    "word": "commune",
+    "meaning": "伝達"
+  },
+  {
+    "id": 1622,
+    "word": "conclusive",
+    "meaning": "結論の・結論的な"
+  },
+  {
+    "id": 1623,
+    "word": "considerate",
+    "meaning": "考慮"
+  },
+  {
+    "id": 1624,
+    "word": "depressive",
+    "meaning": "憂うつ・不況の・憂うつ・不況的な"
+  },
+  {
+    "id": 1625,
+    "word": "externally",
+    "meaning": "外部のように"
+  },
+  {
+    "id": 1626,
+    "word": "inaccessible",
+    "meaning": "不・非「接近・利用する」"
+  },
+  {
+    "id": 1627,
+    "word": "overtake",
+    "meaning": "過度に「取る・連れて行く」"
+  },
+  {
+    "id": 1628,
+    "word": "generously",
+    "meaning": "世代ように"
+  },
+  {
+    "id": 1629,
+    "word": "improbable",
+    "meaning": "不・非「おそらく」"
+  },
+  {
+    "id": 1630,
+    "word": "journalistic",
+    "meaning": "記者の・記者的な"
+  },
+  {
+    "id": 1631,
+    "word": "removable",
+    "meaning": "取り除くの・取り除く的な"
+  },
+  {
+    "id": 1632,
+    "word": "specialization",
+    "meaning": "特別なこと・特別なに関するもの"
+  },
+  {
+    "id": 1633,
+    "word": "disapproval",
+    "meaning": "反対・否定「賛成する・承認する」"
+  },
+  {
+    "id": 1634,
+    "word": "generational",
+    "meaning": "世代の・世代的な"
+  },
+  {
+    "id": 1635,
+    "word": "impractical",
+    "meaning": "不・非「実用的な」"
+  },
+  {
+    "id": 1636,
+    "word": "recollection",
+    "meaning": "再び「集める」"
+  },
+  {
+    "id": 1637,
+    "word": "retake",
+    "meaning": "再び「取る・連れて行く」"
+  },
+  {
+    "id": 1638,
+    "word": "securely",
+    "meaning": "安全・警備ように"
+  },
+  {
+    "id": 1639,
+    "word": "specialize",
+    "meaning": "特別な"
+  },
+  {
+    "id": 1640,
+    "word": "unsuccessfully",
+    "meaning": "不・非「成功した」"
+  },
+  {
+    "id": 1641,
+    "word": "competency",
+    "meaning": "競争する"
+  },
+  {
+    "id": 1642,
+    "word": "customize",
+    "meaning": "客"
+  },
+  {
+    "id": 1643,
+    "word": "formative",
+    "meaning": "形成するの・形成する的な"
+  },
+  {
+    "id": 1644,
+    "word": "imaginable",
+    "meaning": "想像するの・想像する的な"
+  },
+  {
+    "id": 1645,
+    "word": "inhuman",
+    "meaning": "不・非「人間の」"
+  },
+  {
+    "id": 1646,
+    "word": "localization",
+    "meaning": "地元のこと・地元のに関するもの"
+  },
+  {
+    "id": 1647,
+    "word": "misinformation",
+    "meaning": "誤って「情報」"
+  },
+  {
+    "id": 1648,
+    "word": "privatization",
+    "meaning": "私的なこと・私的なに関するもの"
+  },
+  {
+    "id": 1649,
+    "word": "redistribution",
+    "meaning": "再び「分配」"
+  },
+  {
+    "id": 1650,
+    "word": "unsuitable",
+    "meaning": "不・非「適した」"
+  },
+  {
+    "id": 1651,
+    "word": "wasteful",
+    "meaning": "無駄にするの・無駄にする的な"
+  },
+  {
+    "id": 1652,
+    "word": "domestically",
+    "meaning": "国内の・家庭のように"
+  },
+  {
+    "id": 1653,
+    "word": "forcefully",
+    "meaning": "強制するように"
+  },
+  {
+    "id": 1654,
+    "word": "inventive",
+    "meaning": "発明するの・発明する的な"
+  },
+  {
+    "id": 1655,
+    "word": "inversion",
+    "meaning": "不・非「版・型」"
+  },
+  {
+    "id": 1656,
+    "word": "legalize",
+    "meaning": "法律の"
+  },
+  {
+    "id": 1657,
+    "word": "mysteriously",
+    "meaning": "謎ように"
+  },
+  {
+    "id": 1658,
+    "word": "understandably",
+    "meaning": "理解するように"
+  },
+  {
+    "id": 1659,
+    "word": "attractiveness",
+    "meaning": "引きつけること・引きつけるに関するもの"
+  },
+  {
+    "id": 1660,
+    "word": "customization",
+    "meaning": "客こと・客に関するもの"
+  },
+  {
+    "id": 1661,
+    "word": "dependable",
+    "meaning": "依存しているの・依存している的な"
+  },
+  {
+    "id": 1662,
+    "word": "modernity",
+    "meaning": "現代のこと・現代のに関するもの"
+  },
+  {
+    "id": 1663,
+    "word": "chemically",
+    "meaning": "化学の・化学物質ように"
+  },
+  {
+    "id": 1664,
+    "word": "commandant",
+    "meaning": "命令する・命令の・命令する・命令的な"
+  },
+  {
+    "id": 1665,
+    "word": "forceful",
+    "meaning": "強制するの・強制する的な"
+  },
+  {
+    "id": 1666,
+    "word": "ifs",
+    "meaning": "もし〜なら"
+  },
+  {
+    "id": 1667,
+    "word": "recurrent",
+    "meaning": "再び「現在の」"
+  },
+  {
+    "id": 1668,
+    "word": "relive",
+    "meaning": "再び「生きる・住む」"
+  },
+  {
+    "id": 1669,
+    "word": "responsibly",
+    "meaning": "返答・反応ように"
+  },
+  {
+    "id": 1670,
+    "word": "biologically",
+    "meaning": "生物学ように"
+  },
+  {
+    "id": 1671,
+    "word": "inconsistency",
+    "meaning": "不・非「成り立つ」"
+  },
+  {
+    "id": 1672,
+    "word": "inorganic",
+    "meaning": "不・非「組織」"
+  },
+  {
+    "id": 1673,
+    "word": "relational",
+    "meaning": "関係の・関係的な"
+  },
+  {
+    "id": 1674,
+    "word": "truthfully",
+    "meaning": "真実ように"
+  },
+  {
+    "id": 1675,
+    "word": "unimportant",
+    "meaning": "不・非「重要性」"
+  },
+  {
+    "id": 1676,
+    "word": "accompaniment",
+    "meaning": "同行する・伴うこと・同行する・伴うに関するもの"
+  },
+  {
+    "id": 1677,
+    "word": "adoptive",
+    "meaning": "採用するの・採用する的な"
+  },
+  {
+    "id": 1678,
+    "word": "alternately",
+    "meaning": "代替の・選択肢ように"
+  },
+  {
+    "id": 1679,
+    "word": "familial",
+    "meaning": "家族の・家族的な"
+  },
+  {
+    "id": 1680,
+    "word": "misconception",
+    "meaning": "誤って「概念」"
+  },
+  {
+    "id": 1681,
+    "word": "mislead",
+    "meaning": "誤って「導く」"
+  },
+  {
+    "id": 1682,
+    "word": "negotiable",
+    "meaning": "交渉の・交渉的な"
+  },
+  {
+    "id": 1683,
+    "word": "reconstruct",
+    "meaning": "再び「建設する」"
+  },
+  {
+    "id": 1684,
+    "word": "specificity",
+    "meaning": "具体的なこと・具体的なに関するもの"
+  },
+  {
+    "id": 1685,
+    "word": "achievable",
+    "meaning": "達成するの・達成する的な"
+  },
+  {
+    "id": 1686,
+    "word": "generalization",
+    "meaning": "世代こと・世代に関するもの"
+  },
+  {
+    "id": 1687,
+    "word": "redirect",
+    "meaning": "再び「方向・指示」"
+  },
+  {
+    "id": 1688,
+    "word": "suggestive",
+    "meaning": "提案する・示唆するの・提案する・示唆する的な"
+  },
+  {
+    "id": 1689,
+    "word": "suitability",
+    "meaning": "適したこと・適したに関するもの"
+  },
+  {
+    "id": 1690,
+    "word": "unfavorable",
+    "meaning": "不・非「好意・支持」"
+  },
+  {
+    "id": 1691,
+    "word": "climatic",
+    "meaning": "気候の・気候的な"
+  },
+  {
+    "id": 1692,
+    "word": "favorably",
+    "meaning": "好意・支持ように"
+  },
+  {
+    "id": 1693,
+    "word": "individuality",
+    "meaning": "個々のこと・個々のに関するもの"
+  },
+  {
+    "id": 1694,
+    "word": "permissible",
+    "meaning": "許可の・許可的な"
+  },
+  {
+    "id": 1695,
+    "word": "admirer",
+    "meaning": "賞賛すること・賞賛するに関するもの"
+  },
+  {
+    "id": 1696,
+    "word": "confer",
+    "meaning": "会議こと・会議に関するもの"
+  },
+  {
+    "id": 1697,
+    "word": "electrically",
+    "meaning": "電気ように"
+  },
+  {
+    "id": 1698,
+    "word": "imposition",
+    "meaning": "不・非「位置・立場」"
+  },
+  {
+    "id": 1699,
+    "word": "remission",
+    "meaning": "再び「任務」"
+  },
+  {
+    "id": 1700,
+    "word": "structurally",
+    "meaning": "構造ように"
+  },
+  {
+    "id": 1701,
+    "word": "transporter",
+    "meaning": "輸送する・輸送こと・輸送する・輸送に関するもの"
+  },
+  {
+    "id": 1702,
+    "word": "unquestionably",
+    "meaning": "不・非「質問・問題」"
+  },
+  {
+    "id": 1703,
+    "word": "academically",
+    "meaning": "学問のように"
+  },
+  {
+    "id": 1704,
+    "word": "alcoholics",
+    "meaning": "アルコール"
+  },
+  {
+    "id": 1705,
+    "word": "improv",
+    "meaning": "改善"
+  },
+  {
+    "id": 1706,
+    "word": "informational",
+    "meaning": "情報の・情報的な"
+  },
+  {
+    "id": 1707,
+    "word": "overdrive",
+    "meaning": "過度に「運転する・推進する」"
+  },
+  {
+    "id": 1708,
+    "word": "commandment",
+    "meaning": "命令する・命令こと・命令する・命令に関するもの"
+  },
+  {
+    "id": 1709,
+    "word": "definitively",
+    "meaning": "定義ように"
+  },
+  {
+    "id": 1710,
+    "word": "reconnect",
+    "meaning": "再び「つながり」"
+  },
+  {
+    "id": 1711,
+    "word": "affordability",
+    "meaning": "余裕があること・余裕があるに関するもの"
+  },
+  {
+    "id": 1712,
+    "word": "indistinguishable",
+    "meaning": "不・非「区別する」"
+  },
+  {
+    "id": 1713,
+    "word": "socialize",
+    "meaning": "社会の"
+  },
+  {
+    "id": 1714,
+    "word": "unconditionally",
+    "meaning": "不・非「状態・条件」"
+  },
+  {
+    "id": 1715,
+    "word": "uncontrollable",
+    "meaning": "不・非「支配する・管理する」"
+  },
+  {
+    "id": 1716,
+    "word": "emergent",
+    "meaning": "緊急事態の・緊急事態的な"
+  },
+  {
+    "id": 1717,
+    "word": "formality",
+    "meaning": "正式なこと・正式なに関するもの"
+  },
+  {
+    "id": 1718,
+    "word": "misunderstand",
+    "meaning": "誤って「理解する」"
+  },
+  {
+    "id": 1719,
+    "word": "preventable",
+    "meaning": "防ぐの・防ぐ的な"
+  },
+  {
+    "id": 1720,
+    "word": "regenerate",
+    "meaning": "再び「世代」"
+  },
+  {
+    "id": 1721,
+    "word": "technologically",
+    "meaning": "技術ように"
+  },
+  {
+    "id": 1722,
+    "word": "unhappiness",
+    "meaning": "不・非「幸せな」"
+  },
+  {
+    "id": 1723,
+    "word": "unimaginable",
+    "meaning": "不・非「想像する」"
+  },
+  {
+    "id": 1724,
+    "word": "abuser",
+    "meaning": "乱用・虐待こと・乱用・虐待に関するもの"
+  },
+  {
+    "id": 1725,
+    "word": "animate",
+    "meaning": "動物"
+  },
+  {
+    "id": 1726,
+    "word": "collectible",
+    "meaning": "集めるの・集める的な"
+  },
+  {
+    "id": 1727,
+    "word": "conductivity",
+    "meaning": "行う・導くこと・行う・導くに関するもの"
+  },
+  {
+    "id": 1728,
+    "word": "faire",
+    "meaning": "公正な"
+  },
+  {
+    "id": 1729,
+    "word": "inhumane",
+    "meaning": "不・非「人間の」"
+  },
+  {
+    "id": 1730,
+    "word": "justifiable",
+    "meaning": "正当化するの・正当化する的な"
+  },
+  {
+    "id": 1731,
+    "word": "medics",
+    "meaning": "医学の"
+  },
+  {
+    "id": 1732,
+    "word": "observational",
+    "meaning": "観察の・観察的な"
+  },
+  {
+    "id": 1733,
+    "word": "periodical",
+    "meaning": "期間・時代の・期間・時代的な"
+  },
+  {
+    "id": 1734,
+    "word": "powerfully",
+    "meaning": "力・権力ように"
+  },
+  {
+    "id": 1735,
+    "word": "resettlement",
+    "meaning": "再び「解決・居住地」"
+  },
+  {
+    "id": 1736,
+    "word": "situational",
+    "meaning": "状況の・状況的な"
+  },
+  {
+    "id": 1737,
+    "word": "speciality",
+    "meaning": "特別なこと・特別なに関するもの"
+  },
+  {
+    "id": 1738,
+    "word": "thu",
+    "meaning": "したがって"
+  },
+  {
+    "id": 1739,
+    "word": "transformative",
+    "meaning": "変えるの・変える的な"
+  },
+  {
+    "id": 1740,
+    "word": "completeness",
+    "meaning": "完成すること・完成するに関するもの"
+  },
+  {
+    "id": 1741,
+    "word": "debatable",
+    "meaning": "討論の・討論的な"
+  },
+  {
+    "id": 1742,
+    "word": "habitable",
+    "meaning": "習慣の・習慣的な"
+  },
+  {
+    "id": 1743,
+    "word": "inconclusive",
+    "meaning": "不・非「結論」"
+  },
+  {
+    "id": 1744,
+    "word": "inseparable",
+    "meaning": "不・非「分ける」"
+  },
+  {
+    "id": 1745,
+    "word": "modernism",
+    "meaning": "現代のこと・現代のに関するもの"
+  },
+  {
+    "id": 1746,
+    "word": "negotiator",
+    "meaning": "交渉こと・交渉に関するもの"
+  },
+  {
+    "id": 1747,
+    "word": "observance",
+    "meaning": "観察こと・観察に関するもの"
+  },
+  {
+    "id": 1748,
+    "word": "preventative",
+    "meaning": "防ぐの・防ぐ的な"
+  },
+  {
+    "id": 1749,
+    "word": "reformer",
+    "meaning": "再び「前の」"
+  },
+  {
+    "id": 1750,
+    "word": "resultant",
+    "meaning": "結果の・結果的な"
+  },
+  {
+    "id": 1751,
+    "word": "skillful",
+    "meaning": "技能の・技能的な"
+  },
+  {
+    "id": 1752,
+    "word": "stately",
+    "meaning": "述べるように"
+  },
+  {
+    "id": 1753,
+    "word": "suitably",
+    "meaning": "適したように"
+  },
+  {
+    "id": 1754,
+    "word": "adaptable",
+    "meaning": "適応させるの・適応させる的な"
+  },
+  {
+    "id": 1755,
+    "word": "capitalization",
+    "meaning": "首都・資本こと・首都・資本に関するもの"
+  },
+  {
+    "id": 1756,
+    "word": "consultative",
+    "meaning": "相談するの・相談する的な"
+  },
+  {
+    "id": 1757,
+    "word": "criminally",
+    "meaning": "犯罪者・犯罪のように"
+  },
+  {
+    "id": 1758,
+    "word": "decisively",
+    "meaning": "決定ように"
+  },
+  {
+    "id": 1759,
+    "word": "disapprove",
+    "meaning": "反対・否定「賛成する・承認する」"
+  },
+  {
+    "id": 1760,
+    "word": "figurative",
+    "meaning": "人物・数字・図の・人物・数字・図的な"
+  },
+  {
+    "id": 1761,
+    "word": "identifier",
+    "meaning": "特定すること・特定するに関するもの"
+  },
+  {
+    "id": 1762,
+    "word": "informally",
+    "meaning": "情報ように"
+  },
+  {
+    "id": 1763,
+    "word": "resolute",
+    "meaning": "再び「解決策」"
+  },
+  {
+    "id": 1764,
+    "word": "acknowledgment",
+    "meaning": "認めること・認めるに関するもの"
+  },
+  {
+    "id": 1765,
+    "word": "conversational",
+    "meaning": "会話の・会話的な"
+  },
+  {
+    "id": 1766,
+    "word": "discontinue",
+    "meaning": "反対・否定「続ける」"
+  },
+  {
+    "id": 1767,
+    "word": "observable",
+    "meaning": "観察の・観察的な"
+  },
+  {
+    "id": 1768,
+    "word": "occupant",
+    "meaning": "職業・占領の・職業・占領的な"
+  },
+  {
+    "id": 1769,
+    "word": "accountancy",
+    "meaning": "説明・口座"
+  },
+  {
+    "id": 1770,
+    "word": "actuality",
+    "meaning": "実際のこと・実際のに関するもの"
+  },
+  {
+    "id": 1771,
+    "word": "constitutionally",
+    "meaning": "憲法・構成ように"
+  },
+  {
+    "id": 1772,
+    "word": "idealism",
+    "meaning": "理想的なこと・理想的なに関するもの"
+  },
+  {
+    "id": 1773,
+    "word": "lawfully",
+    "meaning": "法律ように"
+  },
+  {
+    "id": 1774,
+    "word": "unproductive",
+    "meaning": "不・非「製品」"
+  },
+  {
+    "id": 1775,
+    "word": "complainant",
+    "meaning": "不平を言うの・不平を言う的な"
+  },
+  {
+    "id": 1776,
+    "word": "impart",
+    "meaning": "不・非「部分」"
+  },
+  {
+    "id": 1777,
+    "word": "mismanagement",
+    "meaning": "誤って「管理する・なんとかする」"
+  },
+  {
+    "id": 1778,
+    "word": "redefine",
+    "meaning": "再び「定義する」"
+  },
+  {
+    "id": 1779,
+    "word": "respondent",
+    "meaning": "反応する・答えるの・反応する・答える的な"
+  },
+  {
+    "id": 1780,
+    "word": "standardization",
+    "meaning": "標準のこと・標準のに関するもの"
+  },
+  {
+    "id": 1781,
+    "word": "unlawfully",
+    "meaning": "不・非「法律」"
+  },
+  {
+    "id": 1782,
+    "word": "unwise",
+    "meaning": "不・非「賢い」"
+  },
+  {
+    "id": 1783,
+    "word": "watchful",
+    "meaning": "見るの・見る的な"
+  },
+  {
+    "id": 1784,
+    "word": "importer",
+    "meaning": "重要性こと・重要性に関するもの"
+  },
+  {
+    "id": 1785,
+    "word": "purposefully",
+    "meaning": "目的ように"
+  },
+  {
+    "id": 1786,
+    "word": "resourceful",
+    "meaning": "資源の・資源的な"
+  },
+  {
+    "id": 1787,
+    "word": "willful",
+    "meaning": "進んで〜するの・進んで〜する的な"
+  },
+  {
+    "id": 1788,
+    "word": "competitively",
+    "meaning": "競争ように"
+  },
+  {
+    "id": 1789,
+    "word": "industrialization",
+    "meaning": "産業こと・産業に関するもの"
+  },
+  {
+    "id": 1790,
+    "word": "obtainable",
+    "meaning": "得るの・得る的な"
+  },
+  {
+    "id": 1791,
+    "word": "purposeful",
+    "meaning": "目的の・目的的な"
+  },
+  {
+    "id": 1792,
+    "word": "willfully",
+    "meaning": "進んで〜するように"
+  },
+  {
+    "id": 1793,
+    "word": "analyzer",
+    "meaning": "分析すること・分析するに関するもの"
+  },
+  {
+    "id": 1794,
+    "word": "conductive",
+    "meaning": "行う・導くの・行う・導く的な"
+  },
+  {
+    "id": 1795,
+    "word": "fateful",
+    "meaning": "運命の・運命的な"
+  },
+  {
+    "id": 1796,
+    "word": "foundational",
+    "meaning": "基礎・財団の・基礎・財団的な"
+  },
+  {
+    "id": 1797,
+    "word": "institut",
+    "meaning": "制度・機関"
+  },
+  {
+    "id": 1798,
+    "word": "marketable",
+    "meaning": "市場の・市場的な"
+  },
+  {
+    "id": 1799,
+    "word": "mistrust",
+    "meaning": "誤って「信頼する・信頼」"
+  },
+  {
+    "id": 1800,
+    "word": "regenerative",
+    "meaning": "再び「世代」"
+  },
+  {
+    "id": 1801,
+    "word": "reinvent",
+    "meaning": "再び「発明する」"
+  },
+  {
+    "id": 1802,
+    "word": "rel",
+    "meaning": "相対的な・親類の"
+  },
+  {
+    "id": 1803,
+    "word": "transferable",
+    "meaning": "移すの・移す的な"
+  },
+  {
+    "id": 1804,
+    "word": "tris",
+    "meaning": "試す"
+  },
+  {
+    "id": 1805,
+    "word": "conservancy",
+    "meaning": "保護・保存"
+  },
+  {
+    "id": 1806,
+    "word": "contentment",
+    "meaning": "内容・満足していること・内容・満足しているに関するもの"
+  },
+  {
+    "id": 1807,
+    "word": "delicately",
+    "meaning": "繊細なように"
+  },
+  {
+    "id": 1808,
+    "word": "expedite",
+    "meaning": "遠征・探検"
+  },
+  {
+    "id": 1809,
+    "word": "importation",
+    "meaning": "重要性こと・重要性に関するもの"
+  },
+  {
+    "id": 1810,
+    "word": "insistent",
+    "meaning": "主張するの・主張する的な"
+  },
+  {
+    "id": 1811,
+    "word": "intelligently",
+    "meaning": "知的なように"
+  },
+  {
+    "id": 1812,
+    "word": "materialism",
+    "meaning": "材料・物質こと・材料・物質に関するもの"
+  },
+  {
+    "id": 1813,
+    "word": "observant",
+    "meaning": "観察の・観察的な"
+  },
+  {
+    "id": 1814,
+    "word": "impossibility",
+    "meaning": "不・非「可能な」"
+  },
+  {
+    "id": 1815,
+    "word": "inconsiderate",
+    "meaning": "不・非「考慮」"
+  },
+  {
+    "id": 1816,
+    "word": "responsiveness",
+    "meaning": "返答・反応こと・返答・反応に関するもの"
+  },
+  {
+    "id": 1817,
+    "word": "civility",
+    "meaning": "文明こと・文明に関するもの"
+  },
+  {
+    "id": 1818,
+    "word": "locator",
+    "meaning": "場所こと・場所に関するもの"
+  },
+  {
+    "id": 1819,
+    "word": "modernize",
+    "meaning": "現代の"
+  },
+  {
+    "id": 1820,
+    "word": "organically",
+    "meaning": "組織ように"
+  },
+  {
+    "id": 1821,
+    "word": "regularity",
+    "meaning": "規則的なこと・規則的なに関するもの"
+  },
+  {
+    "id": 1822,
+    "word": "consequent",
+    "meaning": "結果の・結果的な"
+  },
+  {
+    "id": 1823,
+    "word": "disintegration",
+    "meaning": "反対・否定「統合する」"
+  },
+  {
+    "id": 1824,
+    "word": "inappropriately",
+    "meaning": "不・非「適切な」"
+  },
+  {
+    "id": 1825,
+    "word": "methodical",
+    "meaning": "方法の・方法的な"
+  },
+  {
+    "id": 1826,
+    "word": "populism",
+    "meaning": "人口こと・人口に関するもの"
+  },
+  {
+    "id": 1827,
+    "word": "socialization",
+    "meaning": "社会のこと・社会のに関するもの"
+  },
+  {
+    "id": 1828,
+    "word": "successively",
+    "meaning": "成功したように"
+  },
+  {
+    "id": 1829,
+    "word": "connective",
+    "meaning": "つながりの・つながり的な"
+  },
+  {
+    "id": 1830,
+    "word": "dissimilar",
+    "meaning": "反対・否定「似ている」"
+  },
+  {
+    "id": 1831,
+    "word": "financier",
+    "meaning": "財政のこと・財政のに関するもの"
+  },
+  {
+    "id": 1832,
+    "word": "ills",
+    "meaning": "病気"
+  },
+  {
+    "id": 1833,
+    "word": "inanimate",
+    "meaning": "不・非「動物」"
+  },
+  {
+    "id": 1834,
+    "word": "infield",
+    "meaning": "不・非「分野・野原」"
+  },
+  {
+    "id": 1835,
+    "word": "reappear",
+    "meaning": "再び「外見・出現」"
+  },
+  {
+    "id": 1836,
+    "word": "rearrange",
+    "meaning": "再び「整える」"
+  },
+  {
+    "id": 1837,
+    "word": "reissue",
+    "meaning": "再び「問題・発行」"
+  },
+  {
+    "id": 1838,
+    "word": "restructure",
+    "meaning": "再び「構造」"
+  },
+  {
+    "id": 1839,
+    "word": "affective",
+    "meaning": "影響するの・影響する的な"
+  },
+  {
+    "id": 1840,
+    "word": "campaigner",
+    "meaning": "運動・選挙活動こと・運動・選挙活動に関するもの"
+  },
+  {
+    "id": 1841,
+    "word": "individualism",
+    "meaning": "個々のこと・個々のに関するもの"
+  },
+  {
+    "id": 1842,
+    "word": "infrequently",
+    "meaning": "不・非「頻繁な」"
+  },
+  {
+    "id": 1843,
+    "word": "normalize",
+    "meaning": "普通の"
+  },
+  {
+    "id": 1844,
+    "word": "positional",
+    "meaning": "位置・立場の・位置・立場的な"
+  },
+  {
+    "id": 1845,
+    "word": "predictably",
+    "meaning": "予測するように"
+  },
+  {
+    "id": 1846,
+    "word": "transformational",
+    "meaning": "変えるの・変える的な"
+  },
+  {
+    "id": 1847,
+    "word": "translational",
+    "meaning": "翻訳の・翻訳的な"
+  },
+  {
+    "id": 1848,
+    "word": "uncomfortably",
+    "meaning": "不・非「慰める」"
+  },
+  {
+    "id": 1849,
+    "word": "accuser",
+    "meaning": "非難する・告発すること・非難する・告発するに関するもの"
+  },
+  {
+    "id": 1850,
+    "word": "classically",
+    "meaning": "古典的なように"
+  },
+  {
+    "id": 1851,
+    "word": "criminality",
+    "meaning": "犯罪者・犯罪のこと・犯罪者・犯罪のに関するもの"
+  },
+  {
+    "id": 1852,
+    "word": "humanism",
+    "meaning": "人間のこと・人間のに関するもの"
+  },
+  {
+    "id": 1853,
+    "word": "incomparable",
+    "meaning": "不・非「比較する」"
+  },
+  {
+    "id": 1854,
+    "word": "informer",
+    "meaning": "情報こと・情報に関するもの"
+  },
+  {
+    "id": 1855,
+    "word": "infrequent",
+    "meaning": "不・非「頻繁な」"
+  },
+  {
+    "id": 1856,
+    "word": "internment",
+    "meaning": "国際的なこと・国際的なに関するもの"
+  },
+  {
+    "id": 1857,
+    "word": "materialize",
+    "meaning": "材料・物質"
+  },
+  {
+    "id": 1858,
+    "word": "normalization",
+    "meaning": "普通のこと・普通のに関するもの"
+  },
+  {
+    "id": 1859,
+    "word": "regionally",
+    "meaning": "地域ように"
+  },
+  {
+    "id": 1860,
+    "word": "unhelpful",
+    "meaning": "不・非「助ける」"
+  },
+  {
+    "id": 1861,
+    "word": "unresponsive",
+    "meaning": "不・非「返答・反応」"
+  },
+  {
+    "id": 1862,
+    "word": "conclusively",
+    "meaning": "結論ように"
+  },
+  {
+    "id": 1863,
+    "word": "conduction",
+    "meaning": "行う・導くこと・行う・導くに関するもの"
+  },
+  {
+    "id": 1864,
+    "word": "figuratively",
+    "meaning": "人物・数字・図ように"
+  },
+  {
+    "id": 1865,
+    "word": "habitation",
+    "meaning": "習慣こと・習慣に関するもの"
+  },
+  {
+    "id": 1866,
+    "word": "impatience",
+    "meaning": "不・非「忍耐」"
+  },
+  {
+    "id": 1867,
+    "word": "instructive",
+    "meaning": "指示・教育の・指示・教育的な"
+  },
+  {
+    "id": 1868,
+    "word": "locale",
+    "meaning": "地元の"
+  },
+  {
+    "id": 1869,
+    "word": "remover",
+    "meaning": "取り除くこと・取り除くに関するもの"
+  },
+  {
+    "id": 1870,
+    "word": "uncontrollably",
+    "meaning": "不・非「支配する・管理する」"
+  },
+  {
+    "id": 1871,
+    "word": "allowable",
+    "meaning": "許すの・許す的な"
+  },
+  {
+    "id": 1872,
+    "word": "avoidable",
+    "meaning": "避けるの・避ける的な"
+  },
+  {
+    "id": 1873,
+    "word": "goode",
+    "meaning": "商品"
+  },
+  {
+    "id": 1874,
+    "word": "impossibly",
+    "meaning": "不・非「可能な」"
+  },
+  {
+    "id": 1875,
+    "word": "impressively",
+    "meaning": "印象ように"
+  },
+  {
+    "id": 1876,
+    "word": "inexperience",
+    "meaning": "不・非「実験」"
+  },
+  {
+    "id": 1877,
+    "word": "recombination",
+    "meaning": "再び「組み合わせ」"
+  },
+  {
+    "id": 1878,
+    "word": "rewatch",
+    "meaning": "再び「見る」"
+  },
+  {
+    "id": 1879,
+    "word": "thoughtfully",
+    "meaning": "思いやりのあるように"
+  },
+  {
+    "id": 1880,
+    "word": "untill",
+    "meaning": "〜まで"
+  },
+  {
+    "id": 1881,
+    "word": "waite",
+    "meaning": "待つ"
+  },
+  {
+    "id": 1882,
+    "word": "communicator",
+    "meaning": "伝達こと・伝達に関するもの"
+  },
+  {
+    "id": 1883,
+    "word": "disinformation",
+    "meaning": "反対・否定「情報」"
+  },
+  {
+    "id": 1884,
+    "word": "playfully",
+    "meaning": "遊ぶ・演じるように"
+  },
+  {
+    "id": 1885,
+    "word": "practicality",
+    "meaning": "実用的なこと・実用的なに関するもの"
+  },
+  {
+    "id": 1886,
+    "word": "expectant",
+    "meaning": "予期するの・予期する的な"
+  },
+  {
+    "id": 1887,
+    "word": "influencer",
+    "meaning": "影響を与えること・影響を与えるに関するもの"
+  },
+  {
+    "id": 1888,
+    "word": "integrative",
+    "meaning": "統合するの・統合する的な"
+  },
+  {
+    "id": 1889,
+    "word": "invisibility",
+    "meaning": "不・非「目に見える」"
+  },
+  {
+    "id": 1890,
+    "word": "marketer",
+    "meaning": "市場こと・市場に関するもの"
+  },
+  {
+    "id": 1891,
+    "word": "communicative",
+    "meaning": "伝達の・伝達的な"
+  },
+  {
+    "id": 1892,
+    "word": "dependant",
+    "meaning": "依存しているの・依存している的な"
+  },
+  {
+    "id": 1893,
+    "word": "householder",
+    "meaning": "家庭こと・家庭に関するもの"
+  },
+  {
+    "id": 1894,
+    "word": "profess",
+    "meaning": "職業"
+  },
+  {
+    "id": 1895,
+    "word": "recombinant",
+    "meaning": "再び「組み合わせ」"
+  },
+  {
+    "id": 1896,
+    "word": "sufferer",
+    "meaning": "苦しむこと・苦しむに関するもの"
+  },
+  {
+    "id": 1897,
+    "word": "unofficially",
+    "meaning": "不・非「公式の」"
+  },
+  {
+    "id": 1898,
+    "word": "animator",
+    "meaning": "動物こと・動物に関するもの"
+  },
+  {
+    "id": 1899,
+    "word": "confidant",
+    "meaning": "自信・信頼の・自信・信頼的な"
+  },
+  {
+    "id": 1900,
+    "word": "controllable",
+    "meaning": "支配する・管理するの・支配する・管理する的な"
+  },
+  {
+    "id": 1901,
+    "word": "disprove",
+    "meaning": "反対・否定「証明する」"
+  },
+  {
+    "id": 1902,
+    "word": "normality",
+    "meaning": "普通のこと・普通のに関するもの"
+  },
+  {
+    "id": 1903,
+    "word": "politeness",
+    "meaning": "政治のこと・政治のに関するもの"
+  },
+  {
+    "id": 1904,
+    "word": "separator",
+    "meaning": "分けること・分けるに関するもの"
+  },
+  {
+    "id": 1905,
+    "word": "concentric",
+    "meaning": "集中の・集中的な"
+  },
+  {
+    "id": 1906,
+    "word": "impersonal",
+    "meaning": "不・非「個性」"
+  },
+  {
+    "id": 1907,
+    "word": "incontinence",
+    "meaning": "不・非「大陸」"
+  },
+  {
+    "id": 1908,
+    "word": "refinance",
+    "meaning": "再び「資金を出す」"
+  },
+  {
+    "id": 1909,
+    "word": "unreasonably",
+    "meaning": "不・非「理由」"
+  },
+  {
+    "id": 1910,
+    "word": "admirably",
+    "meaning": "賞賛するように"
+  },
+  {
+    "id": 1911,
+    "word": "approachable",
+    "meaning": "近づく・取り組むの・近づく・取り組む的な"
+  },
+  {
+    "id": 1912,
+    "word": "generalize",
+    "meaning": "世代"
+  },
+  {
+    "id": 1913,
+    "word": "therefor",
+    "meaning": "したがってこと・したがってに関するもの"
+  },
+  {
+    "id": 1914,
+    "word": "unprofitable",
+    "meaning": "不・非「利益」"
+  },
+  {
+    "id": 1915,
+    "word": "confide",
+    "meaning": "自信・信頼"
+  },
+  {
+    "id": 1916,
+    "word": "demonstrator",
+    "meaning": "実演・証明こと・実演・証明に関するもの"
+  },
+  {
+    "id": 1917,
+    "word": "determinant",
+    "meaning": "決定するの・決定する的な"
+  },
+  {
+    "id": 1918,
+    "word": "disengage",
+    "meaning": "反対・否定「従事する・引きつける」"
+  },
+  {
+    "id": 1919,
+    "word": "eagerness",
+    "meaning": "熱望していること・熱望しているに関するもの"
+  },
+  {
+    "id": 1920,
+    "word": "incase",
+    "meaning": "不・非「場合・事例」"
+  },
+  {
+    "id": 1921,
+    "word": "indescribable",
+    "meaning": "不・非「描写する」"
+  },
+  {
+    "id": 1922,
+    "word": "motivator",
+    "meaning": "動機づけること・動機づけるに関するもの"
+  },
+  {
+    "id": 1923,
+    "word": "reevaluate",
+    "meaning": "再び「評価する」"
+  },
+  {
+    "id": 1924,
+    "word": "immaterial",
+    "meaning": "不・非「材料・物質」"
+  },
+  {
+    "id": 1925,
+    "word": "inefficiency",
+    "meaning": "不・非「効率」"
+  },
+  {
+    "id": 1926,
+    "word": "laborer",
+    "meaning": "労働こと・労働に関するもの"
+  },
+  {
+    "id": 1927,
+    "word": "naturalization",
+    "meaning": "自然・本質こと・自然・本質に関するもの"
+  },
+  {
+    "id": 1928,
+    "word": "reassignment",
+    "meaning": "再び「課題」"
+  },
+  {
+    "id": 1929,
+    "word": "rework",
+    "meaning": "再び「働く・機能する」"
+  },
+  {
+    "id": 1930,
+    "word": "dishonor",
+    "meaning": "反対・否定「名誉・尊敬する」"
+  },
+  {
+    "id": 1931,
+    "word": "disintegrate",
+    "meaning": "反対・否定「統合する」"
+  },
+  {
+    "id": 1932,
+    "word": "emotive",
+    "meaning": "感情の・感情的な"
+  },
+  {
+    "id": 1933,
+    "word": "indeterminate",
+    "meaning": "不・非「決定する」"
+  },
+  {
+    "id": 1934,
+    "word": "originator",
+    "meaning": "起源こと・起源に関するもの"
+  },
+  {
+    "id": 1935,
+    "word": "reagent",
+    "meaning": "再び「代理人・作用因子」"
+  },
+  {
+    "id": 1936,
+    "word": "resupply",
+    "meaning": "再び「供給する・供給」"
+  },
+  {
+    "id": 1937,
+    "word": "definately",
+    "meaning": "定義するように"
+  },
+  {
+    "id": 1938,
+    "word": "dislocation",
+    "meaning": "反対・否定「場所」"
+  },
+  {
+    "id": 1939,
+    "word": "distinguishable",
+    "meaning": "区別するの・区別する的な"
+  },
+  {
+    "id": 1940,
+    "word": "impersonation",
+    "meaning": "不・非「個性」"
+  },
+  {
+    "id": 1941,
+    "word": "populate",
+    "meaning": "人口"
+  },
+  {
+    "id": 1942,
+    "word": "accidently",
+    "meaning": "事故ように"
+  },
+  {
+    "id": 1943,
+    "word": "adaptability",
+    "meaning": "適応させること・適応させるに関するもの"
+  },
+  {
+    "id": 1944,
+    "word": "decider",
+    "meaning": "決めること・決めるに関するもの"
+  },
+  {
+    "id": 1945,
+    "word": "depress",
+    "meaning": "憂うつ・不況"
+  },
+  {
+    "id": 1946,
+    "word": "pollute",
+    "meaning": "汚染"
+  },
+  {
+    "id": 1947,
+    "word": "publicize",
+    "meaning": "出版物・発表"
+  },
+  {
+    "id": 1948,
+    "word": "absolution",
+    "meaning": "絶対的なこと・絶対的なに関するもの"
+  },
+  {
+    "id": 1949,
+    "word": "desertion",
+    "meaning": "砂漠・見捨てること・砂漠・見捨てるに関するもの"
+  },
+  {
+    "id": 1950,
+    "word": "immeasurable",
+    "meaning": "不・非「測る」"
+  },
+  {
+    "id": 1951,
+    "word": "overpower",
+    "meaning": "過度に「力・権力」"
+  },
+  {
+    "id": 1952,
+    "word": "predictability",
+    "meaning": "予測すること・予測するに関するもの"
+  },
+  {
+    "id": 1953,
+    "word": "reconstructive",
+    "meaning": "再び「建設する」"
+  },
+  {
+    "id": 1954,
+    "word": "commoner",
+    "meaning": "共通の・普通のこと・共通の・普通のに関するもの"
+  },
+  {
+    "id": 1955,
+    "word": "exchanger",
+    "meaning": "交換こと・交換に関するもの"
+  },
+  {
+    "id": 1956,
+    "word": "practicable",
+    "meaning": "実用的なの・実用的な的な"
+  },
+  {
+    "id": 1957,
+    "word": "refuel",
+    "meaning": "再び「燃料」"
+  },
+  {
+    "id": 1958,
+    "word": "skillfully",
+    "meaning": "技能ように"
+  },
+  {
+    "id": 1959,
+    "word": "subjectivity",
+    "meaning": "主題・科目こと・主題・科目に関するもの"
+  },
+  {
+    "id": 1960,
+    "word": "alternator",
+    "meaning": "代替の・選択肢こと・代替の・選択肢に関するもの"
+  },
+  {
+    "id": 1961,
+    "word": "enhancer",
+    "meaning": "高めること・高めるに関するもの"
+  },
+  {
+    "id": 1962,
+    "word": "indecisive",
+    "meaning": "不・非「決定」"
+  },
+  {
+    "id": 1963,
+    "word": "overestimate",
+    "meaning": "過度に「見積もる」"
+  },
+  {
+    "id": 1964,
+    "word": "physicality",
+    "meaning": "身体の・物理的なこと・身体の・物理的なに関するもの"
+  },
+  {
+    "id": 1965,
+    "word": "technicality",
+    "meaning": "技術的なこと・技術的なに関するもの"
+  },
+  {
+    "id": 1966,
+    "word": "aime",
+    "meaning": "目指す"
+  },
+  {
+    "id": 1967,
+    "word": "conservatively",
+    "meaning": "保護・保存ように"
+  },
+  {
+    "id": 1968,
+    "word": "neg",
+    "meaning": "否定的な"
+  },
+  {
+    "id": 1969,
+    "word": "overreact",
+    "meaning": "過度に「反応する」"
+  },
+  {
+    "id": 1970,
+    "word": "receivable",
+    "meaning": "受け取るの・受け取る的な"
+  },
+  {
+    "id": 1971,
+    "word": "resolutely",
+    "meaning": "再び「解決策」"
+  },
+  {
+    "id": 1972,
+    "word": "unintelligible",
+    "meaning": "不・非「知的な」"
+  },
+  {
+    "id": 1973,
+    "word": "victimization",
+    "meaning": "被害者こと・被害者に関するもの"
+  },
+  {
+    "id": 1974,
+    "word": "absorbent",
+    "meaning": "吸収するの・吸収する的な"
+  },
+  {
+    "id": 1975,
+    "word": "comforter",
+    "meaning": "慰めること・慰めるに関するもの"
+  },
+  {
+    "id": 1976,
+    "word": "divider",
+    "meaning": "分けること・分けるに関するもの"
+  },
+  {
+    "id": 1977,
+    "word": "presentable",
+    "meaning": "提示するの・提示する的な"
+  },
+  {
+    "id": 1978,
+    "word": "responder",
+    "meaning": "反応する・答えること・反応する・答えるに関するもの"
+  },
+  {
+    "id": 1979,
+    "word": "unfairness",
+    "meaning": "不・非「公正な」"
+  },
+  {
+    "id": 1980,
+    "word": "firmness",
+    "meaning": "固い・会社こと・固い・会社に関するもの"
+  },
+  {
+    "id": 1981,
+    "word": "justifiably",
+    "meaning": "正当化するように"
+  },
+  {
+    "id": 1982,
+    "word": "organics",
+    "meaning": "組織"
+  },
+  {
+    "id": 1983,
+    "word": "reassess",
+    "meaning": "再び「評価する」"
+  },
+  {
+    "id": 1984,
+    "word": "reorganize",
+    "meaning": "再び「組織」"
+  },
+  {
+    "id": 1985,
+    "word": "selectivity",
+    "meaning": "選択こと・選択に関するもの"
+  },
+  {
+    "id": 1986,
+    "word": "familiarize",
+    "meaning": "親しみ"
+  },
+  {
+    "id": 1987,
+    "word": "honorably",
+    "meaning": "名誉・尊敬するように"
+  },
+  {
+    "id": 1988,
+    "word": "incapacity",
+    "meaning": "不・非「能力・容量」"
+  },
+  {
+    "id": 1989,
+    "word": "industrious",
+    "meaning": "産業の・産業的な"
+  },
+  {
+    "id": 1990,
+    "word": "insufferable",
+    "meaning": "不・非「苦しむ」"
+  },
+  {
+    "id": 1991,
+    "word": "naturalism",
+    "meaning": "自然・本質こと・自然・本質に関するもの"
+  },
+  {
+    "id": 1992,
+    "word": "politic",
+    "meaning": "政治のの・政治の的な"
+  },
+  {
+    "id": 1993,
+    "word": "associative",
+    "meaning": "関連づけるの・関連づける的な"
+  },
+  {
+    "id": 1994,
+    "word": "constructively",
+    "meaning": "建設するように"
+  },
+  {
+    "id": 1995,
+    "word": "demonstrably",
+    "meaning": "実演・証明ように"
+  },
+  {
+    "id": 1996,
+    "word": "optionally",
+    "meaning": "選択肢ように"
+  },
+  {
+    "id": 1997,
+    "word": "warne",
+    "meaning": "警告する"
+  },
+  {
+    "id": 1998,
+    "word": "gatherer",
+    "meaning": "集めること・集めるに関するもの"
+  },
+  {
+    "id": 1999,
+    "word": "generative",
+    "meaning": "世代の・世代的な"
+  },
+  {
+    "id": 2000,
+    "word": "indecision",
+    "meaning": "不・非「決定」"
+  },
+  {
+    "id": 2001,
+    "word": "intelligible",
+    "meaning": "知的なの・知的な的な"
+  },
+  {
+    "id": 2002,
+    "word": "methodically",
+    "meaning": "方法ように"
+  },
+  {
+    "id": 2003,
+    "word": "parte",
+    "meaning": "部分"
+  },
+  {
+    "id": 2004,
+    "word": "permissive",
+    "meaning": "許可の・許可的な"
+  },
+  {
+    "id": 2005,
+    "word": "redistribute",
+    "meaning": "再び「分配」"
+  },
+  {
+    "id": 2006,
+    "word": "appropriateness",
+    "meaning": "適切なこと・適切なに関するもの"
+  },
+  {
+    "id": 2007,
+    "word": "estimator",
+    "meaning": "見積もること・見積もるに関するもの"
+  },
+  {
+    "id": 2008,
+    "word": "excellently",
+    "meaning": "優れたように"
+  },
+  {
+    "id": 2009,
+    "word": "identically",
+    "meaning": "身元・同一性ように"
+  },
+  {
+    "id": 2010,
+    "word": "inhabitant",
+    "meaning": "不・非「習慣」"
+  },
+  {
+    "id": 2011,
+    "word": "inoperable",
+    "meaning": "不・非「操作・手術」"
+  },
+  {
+    "id": 2012,
+    "word": "posit",
+    "meaning": "位置・立場"
+  },
+  {
+    "id": 2013,
+    "word": "transitive",
+    "meaning": "移行の・移行的な"
+  },
+  {
+    "id": 2014,
+    "word": "determinism",
+    "meaning": "決定すること・決定するに関するもの"
+  },
+  {
+    "id": 2015,
+    "word": "impersonate",
+    "meaning": "不・非「個性」"
+  },
+  {
+    "id": 2016,
+    "word": "infact",
+    "meaning": "不・非「事実」"
+  },
+  {
+    "id": 2017,
+    "word": "reductive",
+    "meaning": "減少の・減少的な"
+  },
+  {
+    "id": 2018,
+    "word": "reinvestment",
+    "meaning": "再び「投資」"
+  },
+  {
+    "id": 2019,
+    "word": "understudy",
+    "meaning": "不足して「勉強する・研究する」"
+  },
+  {
+    "id": 2020,
+    "word": "unscientific",
+    "meaning": "不・非「科学的な」"
+  },
+  {
+    "id": 2021,
+    "word": "domestication",
+    "meaning": "国内の・家庭のこと・国内の・家庭のに関するもの"
+  },
+  {
+    "id": 2022,
+    "word": "opportune",
+    "meaning": "機会"
+  },
+  {
+    "id": 2023,
+    "word": "projective",
+    "meaning": "計画・事業の・計画・事業的な"
+  },
+  {
+    "id": 2024,
+    "word": "unpredictability",
+    "meaning": "不・非「予測する」"
+  },
+  {
+    "id": 2025,
+    "word": "adaption",
+    "meaning": "適応させること・適応させるに関するもの"
+  },
+  {
+    "id": 2026,
+    "word": "commonality",
+    "meaning": "共通の・普通のこと・共通の・普通のに関するもの"
+  },
+  {
+    "id": 2027,
+    "word": "continuance",
+    "meaning": "続けること・続けるに関するもの"
+  },
+  {
+    "id": 2028,
+    "word": "especial",
+    "meaning": "特にの・特に的な"
+  },
+  {
+    "id": 2029,
+    "word": "impersonator",
+    "meaning": "不・非「個性」"
+  },
+  {
+    "id": 2030,
+    "word": "overrule",
+    "meaning": "過度に「規則」"
+  },
+  {
+    "id": 2031,
+    "word": "transference",
+    "meaning": "移すこと・移すに関するもの"
+  },
+  {
+    "id": 2032,
+    "word": "universality",
+    "meaning": "宇宙こと・宇宙に関するもの"
+  },
+  {
+    "id": 2033,
+    "word": "disengagement",
+    "meaning": "反対・否定「従事する・引きつける」"
+  },
+  {
+    "id": 2034,
+    "word": "expandable",
+    "meaning": "拡大するの・拡大する的な"
+  },
+  {
+    "id": 2035,
+    "word": "rearrangement",
+    "meaning": "再び「整える」"
+  },
+  {
+    "id": 2036,
+    "word": "renegotiate",
+    "meaning": "再び「交渉」"
+  },
+  {
+    "id": 2037,
+    "word": "standardize",
+    "meaning": "標準の"
+  },
+  {
+    "id": 2038,
+    "word": "unionism",
+    "meaning": "組合・結合こと・組合・結合に関するもの"
+  },
+  {
+    "id": 2039,
+    "word": "unsound",
+    "meaning": "不・非「聞こえる・音」"
+  },
+  {
+    "id": 2040,
+    "word": "absorber",
+    "meaning": "吸収すること・吸収するに関するもの"
+  },
+  {
+    "id": 2041,
+    "word": "deserter",
+    "meaning": "砂漠・見捨てること・砂漠・見捨てるに関するもの"
+  },
+  {
+    "id": 2042,
+    "word": "nationalization",
+    "meaning": "国家こと・国家に関するもの"
+  },
+  {
+    "id": 2043,
+    "word": "origination",
+    "meaning": "起源こと・起源に関するもの"
+  },
+  {
+    "id": 2044,
+    "word": "overpopulation",
+    "meaning": "過度に「人口」"
+  },
+  {
+    "id": 2045,
+    "word": "reestablish",
+    "meaning": "再び「設立・施設」"
+  },
+  {
+    "id": 2046,
+    "word": "reintroduce",
+    "meaning": "再び「紹介する・導入する」"
+  },
+  {
+    "id": 2047,
+    "word": "reintroduction",
+    "meaning": "再び「紹介・導入」"
+  },
+  {
+    "id": 2048,
+    "word": "reposition",
+    "meaning": "再び「位置・立場」"
+  },
+  {
+    "id": 2049,
+    "word": "miscommunication",
+    "meaning": "誤って「伝達」"
+  },
+  {
+    "id": 2050,
+    "word": "operationally",
+    "meaning": "操作・手術ように"
+  },
+  {
+    "id": 2051,
+    "word": "overthink",
+    "meaning": "過度に「考える」"
+  },
+  {
+    "id": 2052,
+    "word": "reproducible",
+    "meaning": "再び「生産する」"
+  },
+  {
+    "id": 2053,
+    "word": "untoward",
+    "meaning": "不・非「〜の方へ」"
+  },
+  {
+    "id": 2054,
+    "word": "bears",
+    "meaning": "耐える・産む"
+  },
+  {
+    "id": 2055,
+    "word": "bearing",
+    "meaning": "耐える・産むこと・耐える・産むしている"
+  },
+  {
+    "id": 2056,
+    "word": "describes",
+    "meaning": "描写する"
+  },
+  {
+    "id": 2057,
+    "word": "fictions",
+    "meaning": "小説・作り話"
+  },
+  {
+    "id": 2058,
+    "word": "issues",
+    "meaning": "問題・発行"
+  },
+  {
+    "id": 2059,
+    "word": "needs",
+    "meaning": "必要"
+  },
+  {
+    "id": 2060,
+    "word": "needed",
+    "meaning": "必要された・必要した"
+  },
+  {
+    "id": 2061,
+    "word": "needing",
+    "meaning": "必要こと・必要している"
+  },
+  {
+    "id": 2062,
+    "word": "characters",
+    "meaning": "性格・登場人物"
+  },
+  {
+    "id": 2063,
+    "word": "engines",
+    "meaning": "エンジン"
+  },
+  {
+    "id": 2064,
+    "word": "engineers",
+    "meaning": "エンジン"
+  },
+  {
+    "id": 2065,
+    "word": "photographs",
+    "meaning": "写真"
+  },
+  {
+    "id": 2066,
+    "word": "photographed",
+    "meaning": "写真された・写真した"
+  },
+  {
+    "id": 2067,
+    "word": "photographing",
+    "meaning": "写真こと・写真している"
+  },
+  {
+    "id": 2068,
+    "word": "photographers",
+    "meaning": "写真"
+  },
+  {
+    "id": 2069,
+    "word": "results",
+    "meaning": "結果"
+  },
+  {
+    "id": 2070,
+    "word": "resulted",
+    "meaning": "結果された・結果した"
+  },
+  {
+    "id": 2071,
+    "word": "resulting",
+    "meaning": "結果こと・結果している"
+  },
+  {
+    "id": 2072,
+    "word": "drives",
+    "meaning": "運転する・推進する"
+  },
+  {
+    "id": 2073,
+    "word": "deserts",
+    "meaning": "砂漠・見捨てる"
+  },
+  {
+    "id": 2074,
+    "word": "deserted",
+    "meaning": "砂漠・見捨てるされた・砂漠・見捨てるした"
+  },
+  {
+    "id": 2075,
+    "word": "deserting",
+    "meaning": "砂漠・見捨てること・砂漠・見捨てるしている"
+  },
+  {
+    "id": 2076,
+    "word": "deserters",
+    "meaning": "砂漠・見捨てる"
+  },
+  {
+    "id": 2077,
+    "word": "complains",
+    "meaning": "不平を言う"
+  },
+  {
+    "id": 2078,
+    "word": "complained",
+    "meaning": "不平を言うされた・不平を言うした"
+  },
+  {
+    "id": 2079,
+    "word": "complaining",
+    "meaning": "不平を言うこと・不平を言うしている"
+  },
+  {
+    "id": 2080,
+    "word": "complainer",
+    "meaning": "不平を言うこと・不平を言うに関するもの"
+  },
+  {
+    "id": 2081,
+    "word": "complainers",
+    "meaning": "不平を言う"
+  },
+  {
+    "id": 2082,
+    "word": "automobiles",
+    "meaning": "自動車"
+  },
+  {
+    "id": 2083,
+    "word": "participants",
+    "meaning": "参加者"
+  },
+  {
+    "id": 2084,
+    "word": "gives",
+    "meaning": "与える"
+  },
+  {
+    "id": 2085,
+    "word": "wonders",
+    "meaning": "不思議に思う"
+  },
+  {
+    "id": 2086,
+    "word": "wondered",
+    "meaning": "不思議に思うされた・不思議に思うした"
+  },
+  {
+    "id": 2087,
+    "word": "wondering",
+    "meaning": "不思議に思うこと・不思議に思うしている"
+  },
+  {
+    "id": 2088,
+    "word": "sounds",
+    "meaning": "聞こえる・音"
+  },
+  {
+    "id": 2089,
+    "word": "sounded",
+    "meaning": "聞こえる・音された・聞こえる・音した"
+  },
+  {
+    "id": 2090,
+    "word": "sounding",
+    "meaning": "聞こえる・音こと・聞こえる・音している"
+  },
+  {
+    "id": 2091,
+    "word": "soundness",
+    "meaning": "聞こえる・音こと・聞こえる・音に関するもの"
+  },
+  {
+    "id": 2092,
+    "word": "drugs",
+    "meaning": "薬・薬物"
+  },
+  {
+    "id": 2093,
+    "word": "internationals",
+    "meaning": "国際的な"
+  },
+  {
+    "id": 2094,
+    "word": "normals",
+    "meaning": "普通の"
+  },
+  {
+    "id": 2095,
+    "word": "investigations",
+    "meaning": "調査"
+  },
+  {
+    "id": 2096,
+    "word": "pushed",
+    "meaning": "押すされた・押すした"
+  },
+  {
+    "id": 2097,
+    "word": "pushing",
+    "meaning": "押すこと・押すしている"
+  },
+  {
+    "id": 2098,
+    "word": "apartments",
+    "meaning": "アパート"
+  },
+  {
+    "id": 2099,
+    "word": "surfaces",
+    "meaning": "表面"
+  },
+  {
+    "id": 2100,
+    "word": "documents",
+    "meaning": "文書"
+  },
+  {
+    "id": 2101,
+    "word": "documented",
+    "meaning": "文書された・文書した"
+  },
+  {
+    "id": 2102,
+    "word": "documenting",
+    "meaning": "文書こと・文書している"
+  },
+  {
+    "id": 2103,
+    "word": "records",
+    "meaning": "記録する"
+  },
+  {
+    "id": 2104,
+    "word": "recorded",
+    "meaning": "記録するされた・記録するした"
+  },
+  {
+    "id": 2105,
+    "word": "recording",
+    "meaning": "記録すること・記録するしている"
+  },
+  {
+    "id": 2106,
+    "word": "recorders",
+    "meaning": "記録する"
+  },
+  {
+    "id": 2107,
+    "word": "faults",
+    "meaning": "欠点・責任"
+  },
+  {
+    "id": 2108,
+    "word": "faulted",
+    "meaning": "欠点・責任された・欠点・責任した"
+  },
+  {
+    "id": 2109,
+    "word": "faulting",
+    "meaning": "欠点・責任こと・欠点・責任している"
+  },
+  {
+    "id": 2110,
+    "word": "moves",
+    "meaning": "動く・感動させる"
+  },
+  {
+    "id": 2111,
+    "word": "earthquakes",
+    "meaning": "地震"
+  },
+  {
+    "id": 2112,
+    "word": "attitudes",
+    "meaning": "態度"
+  },
+  {
+    "id": 2113,
+    "word": "leads",
+    "meaning": "導く"
+  },
+  {
+    "id": 2114,
+    "word": "leaded",
+    "meaning": "導くされた・導くした"
+  },
+  {
+    "id": 2115,
+    "word": "leading",
+    "meaning": "導くこと・導くしている"
+  },
+  {
+    "id": 2116,
+    "word": "residents",
+    "meaning": "住民"
+  },
+  {
+    "id": 2117,
+    "word": "floods",
+    "meaning": "洪水・殺到する"
+  },
+  {
+    "id": 2118,
+    "word": "flooded",
+    "meaning": "洪水・殺到するされた・洪水・殺到するした"
+  },
+  {
+    "id": 2119,
+    "word": "flooding",
+    "meaning": "洪水・殺到すること・洪水・殺到するしている"
+  },
+  {
+    "id": 2120,
+    "word": "barriers",
+    "meaning": "障壁"
+  },
+  {
+    "id": 2121,
+    "word": "frees",
+    "meaning": "自由な・無料の"
+  },
+  {
+    "id": 2122,
+    "word": "freeing",
+    "meaning": "自由な・無料のこと・自由な・無料のしている"
+  },
+  {
+    "id": 2123,
+    "word": "selections",
+    "meaning": "選択"
+  },
+  {
+    "id": 2124,
+    "word": "powers",
+    "meaning": "力・権力"
+  },
+  {
+    "id": 2125,
+    "word": "powered",
+    "meaning": "力・権力された・力・権力した"
+  },
+  {
+    "id": 2126,
+    "word": "powering",
+    "meaning": "力・権力こと・力・権力している"
+  },
+  {
+    "id": 2127,
+    "word": "divides",
+    "meaning": "分ける"
+  },
+  {
+    "id": 2128,
+    "word": "individuals",
+    "meaning": "個々の"
+  },
+  {
+    "id": 2129,
+    "word": "mentions",
+    "meaning": "言及する"
+  },
+  {
+    "id": 2130,
+    "word": "mentioned",
+    "meaning": "言及するされた・言及するした"
+  },
+  {
+    "id": 2131,
+    "word": "mentioning",
+    "meaning": "言及すること・言及するしている"
+  },
+  {
+    "id": 2132,
+    "word": "thinks",
+    "meaning": "考える"
+  },
+  {
+    "id": 2133,
+    "word": "thoughtfulness",
+    "meaning": "思いやりのあること・思いやりのあるに関するもの"
+  },
+  {
+    "id": 2134,
+    "word": "markets",
+    "meaning": "市場"
+  },
+  {
+    "id": 2135,
+    "word": "marketed",
+    "meaning": "市場された・市場した"
+  },
+  {
+    "id": 2136,
+    "word": "marketing",
+    "meaning": "市場こと・市場している"
+  },
+  {
+    "id": 2137,
+    "word": "marketers",
+    "meaning": "市場"
+  },
+  {
+    "id": 2138,
+    "word": "publications",
+    "meaning": "出版物・発表"
+  },
+  {
+    "id": 2139,
+    "word": "reacts",
+    "meaning": "反応する"
+  },
+  {
+    "id": 2140,
+    "word": "reacted",
+    "meaning": "反応するされた・反応するした"
+  },
+  {
+    "id": 2141,
+    "word": "reacting",
+    "meaning": "反応すること・反応するしている"
+  },
+  {
+    "id": 2142,
+    "word": "criminals",
+    "meaning": "犯罪者・犯罪の"
+  },
+  {
+    "id": 2143,
+    "word": "citizens",
+    "meaning": "市民"
+  },
+  {
+    "id": 2144,
+    "word": "moderns",
+    "meaning": "現代の"
+  },
+  {
+    "id": 2145,
+    "word": "improvements",
+    "meaning": "改善"
+  },
+  {
+    "id": 2146,
+    "word": "risks",
+    "meaning": "危険を冒す"
+  },
+  {
+    "id": 2147,
+    "word": "risked",
+    "meaning": "危険を冒すされた・危険を冒すした"
+  },
+  {
+    "id": 2148,
+    "word": "risking",
+    "meaning": "危険を冒すこと・危険を冒すしている"
+  },
+  {
+    "id": 2149,
+    "word": "feels",
+    "meaning": "感じる"
+  },
+  {
+    "id": 2150,
+    "word": "ambitions",
+    "meaning": "野心"
+  },
+  {
+    "id": 2151,
+    "word": "worlds",
+    "meaning": "世界"
+  },
+  {
+    "id": 2152,
+    "word": "progressed",
+    "meaning": "進歩された・進歩した"
+  },
+  {
+    "id": 2153,
+    "word": "progressing",
+    "meaning": "進歩こと・進歩している"
+  },
+  {
+    "id": 2154,
+    "word": "materials",
+    "meaning": "材料・物質"
+  },
+  {
+    "id": 2155,
+    "word": "abandons",
+    "meaning": "捨てる・放棄する"
+  },
+  {
+    "id": 2156,
+    "word": "abandoned",
+    "meaning": "捨てる・放棄するされた・捨てる・放棄するした"
+  },
+  {
+    "id": 2157,
+    "word": "abandoning",
+    "meaning": "捨てる・放棄すること・捨てる・放棄するしている"
+  },
+  {
+    "id": 2158,
+    "word": "systems",
+    "meaning": "制度・体系"
+  },
+  {
+    "id": 2159,
+    "word": "solves",
+    "meaning": "解く"
+  },
+  {
+    "id": 2160,
+    "word": "unions",
+    "meaning": "組合・結合"
+  },
+  {
+    "id": 2161,
+    "word": "persuades",
+    "meaning": "説得する"
+  },
+  {
+    "id": 2162,
+    "word": "distinguished",
+    "meaning": "区別するされた・区別するした"
+  },
+  {
+    "id": 2163,
+    "word": "distinguishing",
+    "meaning": "区別すること・区別するしている"
+  },
+  {
+    "id": 2164,
+    "word": "dreams",
+    "meaning": "夢を見る"
+  },
+  {
+    "id": 2165,
+    "word": "dreamed",
+    "meaning": "夢を見るされた・夢を見るした"
+  },
+  {
+    "id": 2166,
+    "word": "dreaming",
+    "meaning": "夢を見ること・夢を見るしている"
+  },
+  {
+    "id": 2167,
+    "word": "concepts",
+    "meaning": "概念"
+  },
+  {
+    "id": 2168,
+    "word": "fails",
+    "meaning": "失敗する"
+  },
+  {
+    "id": 2169,
+    "word": "failed",
+    "meaning": "失敗するされた・失敗するした"
+  },
+  {
+    "id": 2170,
+    "word": "failing",
+    "meaning": "失敗すること・失敗するしている"
+  },
+  {
+    "id": 2171,
+    "word": "favors",
+    "meaning": "好意・支持"
+  },
+  {
+    "id": 2172,
+    "word": "favored",
+    "meaning": "好意・支持された・好意・支持した"
+  },
+  {
+    "id": 2173,
+    "word": "favoring",
+    "meaning": "好意・支持こと・好意・支持している"
+  },
+  {
+    "id": 2174,
+    "word": "confusions",
+    "meaning": "混乱"
+  },
+  {
+    "id": 2175,
+    "word": "grows",
+    "meaning": "成長する"
+  },
+  {
+    "id": 2176,
+    "word": "growing",
+    "meaning": "成長すること・成長するしている"
+  },
+  {
+    "id": 2177,
+    "word": "ensures",
+    "meaning": "確実にする"
+  },
+  {
+    "id": 2178,
+    "word": "fields",
+    "meaning": "分野・野原"
+  },
+  {
+    "id": 2179,
+    "word": "fielded",
+    "meaning": "分野・野原された・分野・野原した"
+  },
+  {
+    "id": 2180,
+    "word": "fielding",
+    "meaning": "分野・野原こと・分野・野原している"
+  },
+  {
+    "id": 2181,
+    "word": "alarms",
+    "meaning": "警報・不安"
+  },
+  {
+    "id": 2182,
+    "word": "alarmed",
+    "meaning": "警報・不安された・警報・不安した"
+  },
+  {
+    "id": 2183,
+    "word": "alarming",
+    "meaning": "警報・不安こと・警報・不安している"
+  },
+  {
+    "id": 2184,
+    "word": "transports",
+    "meaning": "輸送する・輸送"
+  },
+  {
+    "id": 2185,
+    "word": "transported",
+    "meaning": "輸送する・輸送された・輸送する・輸送した"
+  },
+  {
+    "id": 2186,
+    "word": "transporting",
+    "meaning": "輸送する・輸送こと・輸送する・輸送している"
+  },
+  {
+    "id": 2187,
+    "word": "transporters",
+    "meaning": "輸送する・輸送"
+  },
+  {
+    "id": 2188,
+    "word": "trades",
+    "meaning": "貿易・取引"
+  },
+  {
+    "id": 2189,
+    "word": "formers",
+    "meaning": "前の"
+  },
+  {
+    "id": 2190,
+    "word": "enhances",
+    "meaning": "高める"
+  },
+  {
+    "id": 2191,
+    "word": "wants",
+    "meaning": "欲する"
+  },
+  {
+    "id": 2192,
+    "word": "wanted",
+    "meaning": "欲するされた・欲するした"
+  },
+  {
+    "id": 2193,
+    "word": "wanting",
+    "meaning": "欲すること・欲するしている"
+  },
+  {
+    "id": 2194,
+    "word": "manufacturers",
+    "meaning": "製造業者"
+  },
+  {
+    "id": 2195,
+    "word": "instances",
+    "meaning": "例"
+  },
+  {
+    "id": 2196,
+    "word": "assistants",
+    "meaning": "助手"
+  },
+  {
+    "id": 2197,
+    "word": "processed",
+    "meaning": "処理するされた・処理するした"
+  },
+  {
+    "id": 2198,
+    "word": "processing",
+    "meaning": "処理すること・処理するしている"
+  },
+  {
+    "id": 2199,
+    "word": "missions",
+    "meaning": "任務"
+  },
+  {
+    "id": 2200,
+    "word": "audiences",
+    "meaning": "聴衆"
+  },
+  {
+    "id": 2201,
+    "word": "companys",
+    "meaning": "会社・仲間"
+  },
+  {
+    "id": 2202,
+    "word": "articles",
+    "meaning": "記事・品物"
+  },
+  {
+    "id": 2203,
+    "word": "forces",
+    "meaning": "強制する"
+  },
+  {
+    "id": 2204,
+    "word": "reflections",
+    "meaning": "反映・熟考"
+  },
+  {
+    "id": 2205,
+    "word": "constants",
+    "meaning": "絶え間ない"
+  },
+  {
+    "id": 2206,
+    "word": "scenes",
+    "meaning": "場面"
+  },
+  {
+    "id": 2207,
+    "word": "consists",
+    "meaning": "成り立つ"
+  },
+  {
+    "id": 2208,
+    "word": "consisted",
+    "meaning": "成り立つされた・成り立つした"
+  },
+  {
+    "id": 2209,
+    "word": "consisting",
+    "meaning": "成り立つこと・成り立つしている"
+  },
+  {
+    "id": 2210,
+    "word": "chooses",
+    "meaning": "選ぶ"
+  },
+  {
+    "id": 2211,
+    "word": "instructions",
+    "meaning": "指示・教育"
+  },
+  {
+    "id": 2212,
+    "word": "manages",
+    "meaning": "管理する・なんとかする"
+  },
+  {
+    "id": 2213,
+    "word": "budgets",
+    "meaning": "予算"
+  },
+  {
+    "id": 2214,
+    "word": "budgeted",
+    "meaning": "予算された・予算した"
+  },
+  {
+    "id": 2215,
+    "word": "budgeting",
+    "meaning": "予算こと・予算している"
+  },
+  {
+    "id": 2216,
+    "word": "expeditions",
+    "meaning": "遠征・探検"
+  },
+  {
+    "id": 2217,
+    "word": "strengths",
+    "meaning": "強さ"
+  },
+  {
+    "id": 2218,
+    "word": "relying",
+    "meaning": "頼ること・頼るしている"
+  },
+  {
+    "id": 2219,
+    "word": "controls",
+    "meaning": "支配する・管理する"
+  },
+  {
+    "id": 2220,
+    "word": "affairs",
+    "meaning": "事柄・出来事"
+  },
+  {
+    "id": 2221,
+    "word": "employees",
+    "meaning": "従業員"
+  },
+  {
+    "id": 2222,
+    "word": "neighborhoods",
+    "meaning": "近所"
+  },
+  {
+    "id": 2223,
+    "word": "permissions",
+    "meaning": "許可"
+  },
+  {
+    "id": 2224,
+    "word": "expressions",
+    "meaning": "表現"
+  },
+  {
+    "id": 2225,
+    "word": "appeals",
+    "meaning": "訴える・魅力"
+  },
+  {
+    "id": 2226,
+    "word": "appealed",
+    "meaning": "訴える・魅力された・訴える・魅力した"
+  },
+  {
+    "id": 2227,
+    "word": "appealing",
+    "meaning": "訴える・魅力こと・訴える・魅力している"
+  },
+  {
+    "id": 2228,
+    "word": "rules",
+    "meaning": "規則"
+  },
+  {
+    "id": 2229,
+    "word": "foreigners",
+    "meaning": "外国の"
+  },
+  {
+    "id": 2230,
+    "word": "revolutions",
+    "meaning": "革命"
+  },
+  {
+    "id": 2231,
+    "word": "obtains",
+    "meaning": "得る"
+  },
+  {
+    "id": 2232,
+    "word": "obtained",
+    "meaning": "得るされた・得るした"
+  },
+  {
+    "id": 2233,
+    "word": "obtaining",
+    "meaning": "得ること・得るしている"
+  },
+  {
+    "id": 2234,
+    "word": "allows",
+    "meaning": "許す"
+  },
+  {
+    "id": 2235,
+    "word": "allowed",
+    "meaning": "許すされた・許すした"
+  },
+  {
+    "id": 2236,
+    "word": "allowing",
+    "meaning": "許すこと・許すしている"
+  },
+  {
+    "id": 2237,
+    "word": "balances",
+    "meaning": "均衡・釣り合う"
+  },
+  {
+    "id": 2238,
+    "word": "lectures",
+    "meaning": "講義"
+  },
+  {
+    "id": 2239,
+    "word": "proposals",
+    "meaning": "提案"
+  },
+  {
+    "id": 2240,
+    "word": "fairs",
+    "meaning": "公正な"
+  },
+  {
+    "id": 2241,
+    "word": "fairing",
+    "meaning": "公正なこと・公正なしている"
+  },
+  {
+    "id": 2242,
+    "word": "contacts",
+    "meaning": "接触・連絡"
+  },
+  {
+    "id": 2243,
+    "word": "contacted",
+    "meaning": "接触・連絡された・接触・連絡した"
+  },
+  {
+    "id": 2244,
+    "word": "contacting",
+    "meaning": "接触・連絡こと・接触・連絡している"
+  },
+  {
+    "id": 2245,
+    "word": "connections",
+    "meaning": "つながり"
+  },
+  {
+    "id": 2246,
+    "word": "conditions",
+    "meaning": "状態・条件"
+  },
+  {
+    "id": 2247,
+    "word": "conditioned",
+    "meaning": "状態・条件された・状態・条件した"
+  },
+  {
+    "id": 2248,
+    "word": "conditioning",
+    "meaning": "状態・条件こと・状態・条件している"
+  },
+  {
+    "id": 2249,
+    "word": "shows",
+    "meaning": "示す"
+  },
+  {
+    "id": 2250,
+    "word": "showed",
+    "meaning": "示すされた・示すした"
+  },
+  {
+    "id": 2251,
+    "word": "showing",
+    "meaning": "示すこと・示すしている"
+  },
+  {
+    "id": 2252,
+    "word": "confirms",
+    "meaning": "確認する"
+  },
+  {
+    "id": 2253,
+    "word": "confirmed",
+    "meaning": "確認するされた・確認するした"
+  },
+  {
+    "id": 2254,
+    "word": "confirming",
+    "meaning": "確認すること・確認するしている"
+  },
+  {
+    "id": 2255,
+    "word": "vehicles",
+    "meaning": "乗り物"
+  },
+  {
+    "id": 2256,
+    "word": "challenges",
+    "meaning": "挑戦する"
+  },
+  {
+    "id": 2257,
+    "word": "supposes",
+    "meaning": "思う・仮定する"
+  },
+  {
+    "id": 2258,
+    "word": "experts",
+    "meaning": "専門家・熟練した"
+  },
+  {
+    "id": 2259,
+    "word": "factors",
+    "meaning": "要因"
+  },
+  {
+    "id": 2260,
+    "word": "factored",
+    "meaning": "要因された・要因した"
+  },
+  {
+    "id": 2261,
+    "word": "factoring",
+    "meaning": "要因こと・要因している"
+  },
+  {
+    "id": 2262,
+    "word": "medicines",
+    "meaning": "薬・医学"
+  },
+  {
+    "id": 2263,
+    "word": "notions",
+    "meaning": "考え"
+  },
+  {
+    "id": 2264,
+    "word": "fates",
+    "meaning": "運命"
+  },
+  {
+    "id": 2265,
+    "word": "gestures",
+    "meaning": "身ぶり"
+  },
+  {
+    "id": 2266,
+    "word": "serves",
+    "meaning": "仕える・役立つ"
+  },
+  {
+    "id": 2267,
+    "word": "constitutions",
+    "meaning": "憲法・構成"
+  },
+  {
+    "id": 2268,
+    "word": "affords",
+    "meaning": "余裕がある"
+  },
+  {
+    "id": 2269,
+    "word": "afforded",
+    "meaning": "余裕があるされた・余裕があるした"
+  },
+  {
+    "id": 2270,
+    "word": "affording",
+    "meaning": "余裕があること・余裕があるしている"
+  },
+  {
+    "id": 2271,
+    "word": "clears",
+    "meaning": "明らかな"
+  },
+  {
+    "id": 2272,
+    "word": "cleared",
+    "meaning": "明らかなされた・明らかなした"
+  },
+  {
+    "id": 2273,
+    "word": "clearing",
+    "meaning": "明らかなこと・明らかなしている"
+  },
+  {
+    "id": 2274,
+    "word": "clearness",
+    "meaning": "明らかなこと・明らかなに関するもの"
+  },
+  {
+    "id": 2275,
+    "word": "achieves",
+    "meaning": "達成する"
+  },
+  {
+    "id": 2276,
+    "word": "socials",
+    "meaning": "社会の"
+  },
+  {
+    "id": 2277,
+    "word": "versions",
+    "meaning": "版・型"
+  },
+  {
+    "id": 2278,
+    "word": "influences",
+    "meaning": "影響を与える"
+  },
+  {
+    "id": 2279,
+    "word": "particulars",
+    "meaning": "特定の"
+  },
+  {
+    "id": 2280,
+    "word": "pressures",
+    "meaning": "圧力"
+  },
+  {
+    "id": 2281,
+    "word": "conducts",
+    "meaning": "行う・導く"
+  },
+  {
+    "id": 2282,
+    "word": "conducted",
+    "meaning": "行う・導くされた・行う・導くした"
+  },
+  {
+    "id": 2283,
+    "word": "conducting",
+    "meaning": "行う・導くこと・行う・導くしている"
+  },
+  {
+    "id": 2284,
+    "word": "natures",
+    "meaning": "自然・本質"
+  },
+  {
+    "id": 2285,
+    "word": "temperatures",
+    "meaning": "温度"
+  },
+  {
+    "id": 2286,
+    "word": "speaks",
+    "meaning": "話す"
+  },
+  {
+    "id": 2287,
+    "word": "speaking",
+    "meaning": "話すこと・話すしている"
+  },
+  {
+    "id": 2288,
+    "word": "carrying",
+    "meaning": "運ぶこと・運ぶしている"
+  },
+  {
+    "id": 2289,
+    "word": "suggests",
+    "meaning": "提案する・示唆する"
+  },
+  {
+    "id": 2290,
+    "word": "suggested",
+    "meaning": "提案する・示唆するされた・提案する・示唆するした"
+  },
+  {
+    "id": 2291,
+    "word": "suggesting",
+    "meaning": "提案する・示唆すること・提案する・示唆するしている"
+  },
+  {
+    "id": 2292,
+    "word": "holds",
+    "meaning": "持つ・開催する"
+  },
+  {
+    "id": 2293,
+    "word": "holding",
+    "meaning": "持つ・開催すること・持つ・開催するしている"
+  },
+  {
+    "id": 2294,
+    "word": "administrations",
+    "meaning": "管理・行政"
+  },
+  {
+    "id": 2295,
+    "word": "frequents",
+    "meaning": "頻繁な"
+  },
+  {
+    "id": 2296,
+    "word": "frequented",
+    "meaning": "頻繁なされた・頻繁なした"
+  },
+  {
+    "id": 2297,
+    "word": "frequenting",
+    "meaning": "頻繁なこと・頻繁なしている"
+  },
+  {
+    "id": 2298,
+    "word": "planets",
+    "meaning": "惑星"
+  },
+  {
+    "id": 2299,
+    "word": "customers",
+    "meaning": "客"
+  },
+  {
+    "id": 2300,
+    "word": "responses",
+    "meaning": "返答・反応"
+  }
+]
